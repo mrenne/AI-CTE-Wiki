@@ -2,9 +2,9 @@
 
 **Summary**: The accumulation of long-term cognitive costs — diminished critical inquiry, reduced creativity, narrowed thinking, impaired recall — resulting from habitual reliance on AI tools that defer the effortful cognitive processes required for durable learning and independent thought.
 
-**Sources**: `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/PDF/Building AI Companions.pdf`, `raw/blog/The _Cognitive Offloading_ Paradox.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/Agentivism.pdf`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`
+**Sources**: `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/PDF/Building AI Companions.pdf`, `raw/blog/The _Cognitive Offloading_ Paradox.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/Agentivism.pdf`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-04
 
 ---
 
@@ -177,6 +177,10 @@ The concept is theoretically well-grounded but empirically nascent.
 
 [[experience-debt-dayforce]] describes "experience debt," the future capability cost when AI removes the learning-by-doing that builds expertise; 65% of Dayforce's survey respondents say their people are losing the ability to do tasks AI now does for them (source: Is your organisation at risk of 'experience debt' from AI_.md). It shares cognitive debt's structure (short-term gain, deferred capability cost) at the level of organizations. But it is a self-reported survey perception, not a measured neurological effect, so it is a parallel concept rather than corroborating evidence.
 
+## Employers See Skill Erosion but Rarely Act (December 2026)
+
+The WEF's 2027 employer survey treats workforce skill erosion as an AI risk: 53% of employers expect to observe it and only 29% plan to mitigate it (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). The report adds that whether AI builds or erodes unaided skills "depends on workers' prior expertise and on how AI is used," the same condition this page's evidence points to.
+
 ## Related pages
 
 - [[your-brain-on-chatgpt]]
@@ -198,3 +202,4 @@ The concept is theoretically well-grounded but empirically nascent.
 - [[graduating-into-disruption-census]]
 - [[experience-debt-dayforce]]
 - [[learning-performance-paradox]]
+- [[wef-future-of-jobs-2027]]

@@ -2,9 +2,9 @@
 
 **Summary**: An HCA Magazine report (October 2026) on Dayforce's 17th annual Pulse of Talent survey of nearly 7,000 respondents in six countries. It introduces "experience debt," the future capability cost when AI removes the learning-by-doing that builds expertise. Two-thirds of respondents say their people are losing the ability to do tasks AI now does for them. The idea names, at the scale of a whole organization, the training-ground erosion the wiki documents elsewhere; the evidence is self-reported perception from an interested vendor.
 
-**Sources**: `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`
+**Sources**: `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-04
 
 ---
 
@@ -79,6 +79,10 @@ AI can remove repetitive work, but in doing so it can also remove "the repetitio
 
 [[ai-rebounding-boomerang-employees]] describes the same capability problem on a shorter timescale. Firms that cut experienced staff for AI found they had removed the "contextual intelligence" that makes AI productive; Joseph Fuller (Harvard Business School): "The more you know about important processes, the more value you can extract from the AI" (source: AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md). Experience debt is the slow version (expertise not built); rebounding is the fast version (expertise removed, then rehired). Both sources are vendor surveys of self-reported perceptions.
 
+## The Action Gap in a Larger Survey (December 2026)
+
+The WEF's 2027 survey of 1,568 large employers finds the same concern at scale: 53% expect to observe workforce skill erosion from AI, but only 29% plan to actively mitigate it, the widest gap between recognition and action of any AI risk it asked about. In the electricity sector, 71% observe the risk against 14% mitigating it (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]).
+
 ---
 
 ## Related pages
@@ -96,3 +100,4 @@ AI can remove repetitive work, but in doing so it can also remove "the repetitio
 - [[cte-and-ai]]
 - [[learning-performance-paradox]]
 - [[ai-rebounding-boomerang-employees]]
+- [[wef-future-of-jobs-2027]]

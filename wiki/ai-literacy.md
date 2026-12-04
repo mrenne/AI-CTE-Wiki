@@ -2,9 +2,9 @@
 
 **Summary**: Concept page for "AI literacy," the most widely used and least consistently defined term in the wiki. It compares the seven definitions the sources use, including the Department of Labor's official framework, sets out what they agree and disagree on, and notes that almost no evidence shows how to teach it or whether teaching it works.
 
-**Sources**: `raw/PDF/ai_index_report_2026_chapter_7_education.pdf`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/video/The Job Market Is Going Away (Here’s What’s Replacing It).md`, `raw/blog/Why the Middle Path of AI Literacy May Be the Future of English Class.md`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/blog/Applied Co-Intelligence_ How Three CTE Programs Keep Humans at the Center of AI.md`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/blog/‘The reality, for better or worse’_ Columbia computer science students and faculty grapple with AI’s disruption of the field.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/blog/Preparing Students for AI & Data Careers.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`
+**Sources**: `raw/PDF/ai_index_report_2026_chapter_7_education.pdf`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/video/The Job Market Is Going Away (Here’s What’s Replacing It).md`, `raw/blog/Why the Middle Path of AI Literacy May Be the Future of English Class.md`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/blog/Applied Co-Intelligence_ How Three CTE Programs Keep Humans at the Center of AI.md`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/blog/‘The reality, for better or worse’_ Columbia computer science students and faculty grapple with AI’s disruption of the field.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/blog/Preparing Students for AI & Data Careers.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-04
 
 ---
 
@@ -75,6 +75,10 @@ These are the wiki's inferences, not claims made by the sources.
 4. **Do not oversell certificates.** Employer-provided AI certificates are a baseline in hiring; programs should not present them as a differentiator.
 5. **Watch the equity gap.** Students arriving from schools without AI instruction start behind; CTE programs may need to provide the baseline, not assume it ([[cte-and-ai]]).
 
+## Employers Rank AI Literacy First (December 2026)
+
+In the WEF's 2027 employer survey, AI literacy is the leading core skill (53% of employers) and the fastest-rising one (82% expect its use to grow); employers usually pair it with AI application skills (64% overlap) (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). Coursera data in the report estimates about seven hours to reach beginner AI literacy, against about 136 hours to reach beginner level in applying AI and automation (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). That fits the Department of Labor's split between a quick baseline and slower proficiency ([[dol-ai-literacy-framework]]), but sits uneasily with the evidence that evaluating AI output, the core every definition shares, is hard to learn ([[illusion-of-understanding]]). Hours of coursework measure exposure, not that skill (wiki inference).
+
 ## Related pages
 
 - [[ai-mastery-continuum]]
@@ -99,3 +103,4 @@ These are the wiki's inferences, not claims made by the sources.
 - [[ai-in-k12-education]]
 - [[cte-and-ai]]
 - [[dol-ai-literacy-framework]]
+- [[wef-future-of-jobs-2027]]

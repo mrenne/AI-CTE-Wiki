@@ -2,9 +2,9 @@
 
 **Summary**: BCG Henderson Institute (April 2026) provides the most granular occupational taxonomy of AI's labor market impact to date — a six-segment framework applied to 165 million US jobs — finding that 50–55% of roles will be substantially reshaped within 2–3 years, while only 10–15% face elimination in 4–5 years.
 
-**Sources**: `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`
+**Sources**: `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-04
 
 ---
 
@@ -95,6 +95,10 @@ BCG explicitly notes what this analysis does *not* do:
 
 (source: ai-will-reshape-more-jobs-than-it-replaces.pdf)
 
+## A Global Employer View of the Same Split (December 2026)
+
+The WEF's 2027 employer survey reaches a similar picture with different methods: AI as the largest driver of job churn but nearly zero net effect, clerical and customer-facing roles declining most, and physical, care and specialist technical roles growing (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). It also expects declining roles to lean toward end-to-end automation (48%) and growing roles toward human-supervised augmentation (44%), close to BCG's Substituted and Amplified/Rebalanced segments ([[ai-labor-disruption-segments]]).
+
 ## Related pages
 
 - [[ai-labor-disruption-segments]]
@@ -111,3 +115,4 @@ BCG explicitly notes what this analysis does *not* do:
 - [[ai-labor-demand-41-countries]]
 - [[employment-at-anthropic]]
 - [[jevons-paradox]]
+- [[wef-future-of-jobs-2027]]

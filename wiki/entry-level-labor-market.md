@@ -1,10 +1,10 @@
 # Entry-Level Labor Market Disruption
 
-**Summary**: Synthesis page for the wiki's densest evidence thread: the decline in early-career hiring and job quality in AI-exposed fields since late 2022. It brings together fifteen labor-market sources, sets out what is settled and what is contested (especially the AI-versus-work-from-home attribution debate), and draws out the implications for CTE.
+**Summary**: Synthesis page for the wiki's densest evidence thread: the decline in early-career hiring and job quality in AI-exposed fields since late 2022. It brings together sixteen labor-market sources, sets out what is settled and what is contested (especially the AI-versus-work-from-home attribution debate), and draws out the implications for CTE.
 
-**Sources**: `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/The Broken Ladder.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/Goldman studied where AI is squeezing labor markets. Here's what it found.md`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/misc/A.I. Is Reshaping the Economy. Good Luck Measuring How.md`, `raw/blog/AI, jobs, and the next generation.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/video/New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`
+**Sources**: `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/The Broken Ladder.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/Goldman studied where AI is squeezing labor markets. Here's what it found.md`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/misc/A.I. Is Reshaping the Economy. Good Luck Measuring How.md`, `raw/blog/AI, jobs, and the next generation.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/video/New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-04
 
 ---
 
@@ -33,6 +33,7 @@ Since late 2022, workers at the start of their careers in AI-exposed fields have
 | [[goldman-ai-displacement-cyclical]] (Oct 2026) | Goldman Sachs note via Fortune; historical occupation data | Forecast: up to 9% of workers displaced over the AI transition, concentrated in recessions; current headwind modest (AI-exposed industries ~10,000 below trend) (source: AI could displace one in 11 workers, Goldman says, but the layoffs ar….md) |
 | [[stanford-del-ai-economic-indicators]] (Nov 2026 update) | ADP payroll, data through Oct 2026 | 22–25-year-olds in most AI-exposed jobs −4.2% year over year (from −3.3% six months earlier), below year-earlier levels every month since Oct 2023; under-35s −2.2%, 35+ +0.4% (source: AIEI_MU_Nov26.pdf) |
 | [[ny-fed-recent-grads-labor-market]] (Q3 2026) | NY Fed tracker, ages 22–27, bachelor's or higher | Unemployment 5.2% (lowest in over a year, down from 5.6% in Q2); underemployment up to 42.5% (source: The Labor Market for Recent College Graduates.md) |
+| [[wef-future-of-jobs-2027]] (Dec 2026) | Survey of 1,568 large employers, 55 economies; expectations for 2027–2032 | Early-career talent the most-cited pool of rising importance (49%); most AI-exposed US occupations mention training in only ~4% of postings vs ~10% for low-exposure; web developers and software testers among fastest-declining roles (source: WEF_Future_of_Jobs_Report_2027.pdf) |
 
 ---
 
@@ -148,6 +149,10 @@ The NY Fed's underlying data ([[ny-fed-recent-grads-labor-market]]) add three th
 - **Underemployment up nearly 4 points** since December 2024 (38.6% → 42.5%), though below its 2005–2015 level.
 - **Computing paradox.** Computer engineering (7.8%, 2nd of 73) and computer science (7.0%, 4th) have some of the highest unemployment but some of the lowest underemployment and the highest starting pay: those who get hired get good jobs. This fits an entry-level hiring squeeze (wiki inference).
 
+## December 2026: Employers Want Young Talent but Don't Plan to Train It
+
+The WEF's 2027 employer survey names early-career talent the pool of growing strategic importance most often (49% of employers), and describes "low-hire, low-fire" labor markets that reduce opportunities for new entrants (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). Yet Indeed data in the same report shows the most AI-exposed US occupations mention on-the-job training in only about 4% of postings, against about 10% for low-exposure ones, and employers expect 14 of every 100 workers to go without the training they need (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). Employers' stated interest in young workers and their training plans point in different directions.
+
 ---
 
 ## Related pages
@@ -185,3 +190,4 @@ The NY Fed's underlying data ([[ny-fed-recent-grads-labor-market]]) add three th
 - [[ai-rebounding-boomerang-employees]]
 - [[jevons-paradox]]
 - [[ny-fed-recent-grads-labor-market]]
+- [[wef-future-of-jobs-2027]]

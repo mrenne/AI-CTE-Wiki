@@ -2,9 +2,9 @@
 
 **Summary**: BCG Henderson Institute's six-category framework for classifying all US jobs by their exposure to AI — the most granular occupational taxonomy currently available, distinguishing between roles that will be amplified, rebalanced, diverged, substituted, enabled, or left with limited AI exposure.
 
-**Sources**: `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/Gradiating into Disruption.pdf`
+**Sources**: `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-04
 
 ---
 
@@ -137,6 +137,10 @@ BCG's Divergent segment was a projection in April 2026. Three later sources meas
 
 Two refinements to BCG's framing. First, the 41-country study finds junior employment *barely falls* at adopting firms; the junior share drops mostly because senior hiring grows (source: HowDoesAIChangeLaborDemand.pdf). Divergence can come from the top as well as the bottom. Second, the same occupation can sit in different segments for different workers: software may be Amplified for experienced engineers and Divergent for new entrants (wiki inference). See [[entry-level-labor-market]] for the full evidence.
 
+## Automation for Declining Roles, Augmentation for Growing Ones (December 2026)
+
+The WEF's 2027 employer survey expects 79% of roles to have some workplace AI by 2032. Declining roles lean toward end-to-end automation (48%), while growing and stable roles lean toward task- or workflow-level augmentation under human oversight (44% and 49%) (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). This is consistent with BCG's distinction between Substituted roles and the Amplified and Rebalanced segments (wiki inference).
+
 ## Related pages
 
 - [[bcg-ai-reshapes-jobs]]
@@ -154,3 +158,4 @@ Two refinements to BCG's framing. First, the 41-country study finds junior emplo
 - [[entry-level-labor-market]]
 - [[jevons-paradox]]
 - [[ai-literacy]]
+- [[wef-future-of-jobs-2027]]

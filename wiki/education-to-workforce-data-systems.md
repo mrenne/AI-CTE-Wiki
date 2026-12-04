@@ -2,9 +2,9 @@
 
 **Summary**: Concept page for data systems that link students' education records to their later employment and earnings records. The wiki's sources show what such linkage makes possible (the Census study of 6.7 million graduates), what its absence costs (Nebraska's CTE evaluation could not measure earnings), and why the wider data used to measure AI's labor-market effects is fragmented and often contradictory.
 
-**Sources**: `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/A.I. Is Reshaping the Economy. Good Luck Measuring How.md`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/misc/The Labor Market for Recent College Graduates.md`
+**Sources**: `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/A.I. Is Reshaping the Economy. Good Luck Measuring How.md`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-04
 
 ---
 
@@ -80,6 +80,10 @@ These are the wiki's inferences, not claims made by the sources.
 
 The NY Fed's tracker, the most widely cited public measure of how new graduates are doing, covers only people with a bachelor's degree or higher: "this analysis only pertains to those with at least a bachelor's degree" (source: The Labor Market for Recent College Graduates.md; see [[ny-fed-recent-grads-labor-market]]). Associate-degree and certificate completers, the group most CTE programs produce, have no equivalent national, quarterly series in the wiki's sources.
 
+## Employers Call for Connected Labor-Market Intelligence (December 2026)
+
+The WEF's 2027 report names "more connected labour-market intelligence, linking skills, jobs and worker movement" as the first element of a new workforce approach, and combines its employer survey with platform data from LinkedIn, Indeed, Coursera, Handshake, and ADP (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). Its own data, however, measures large employers' expectations rather than worker outcomes; it does not fill the gap this page describes.
+
 ## Related pages
 
 - [[career-pathways-evidence-gap]]
@@ -97,3 +101,4 @@ The NY Fed's tracker, the most widely cited public measure of how new graduates 
 - [[anthropic-labor-market-index]]
 - [[cte-and-ai]]
 - [[ny-fed-recent-grads-labor-market]]
+- [[wef-future-of-jobs-2027]]

@@ -2,9 +2,9 @@
 
 **Summary**: Durable, human-centered competencies — critical thinking, ethical reasoning, empathy, collaboration, problem-solving — that AI cannot yet replicate and that research shows are increasingly critical to long-term career mobility.
 
-**Sources**: `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/blog/What will be scarce_.md`, `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/blog/Why the Middle Path of AI Literacy May Be the Future of English Class.md`, `raw/video/The Job Market Is Going Away (Here’s What’s Replacing It).md`, `raw/blog/AI, jobs, and the next generation.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/blog/The secret to human ‘brilliance’ that AI just can’t match.md`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`
+**Sources**: `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/blog/What will be scarce_.md`, `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/blog/Why the Middle Path of AI Literacy May Be the Future of English Class.md`, `raw/video/The Job Market Is Going Away (Here’s What’s Replacing It).md`, `raw/blog/AI, jobs, and the next generation.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/blog/The secret to human ‘brilliance’ that AI just can’t match.md`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-04
 
 ---
 
@@ -24,7 +24,7 @@ As AI automates routine technical tasks, the primary differentiator between work
 - **Dr. Katie Graham** (Nebraska State CTE Director): "AI can do all the 'stuff', but if you don't have a human who can understand it and then communicate it effectively, everything else fails."
 - **Lisa Gevelder** (Grow with Google): "The difference between school and work is that all work is teamwork."
 
-The World Economic Forum estimates that 44% of core labor skills will evolve within a few years — with creative thinking, data literacy, executive function, and lifelong learning becoming newly critical (source: Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf).
+The World Economic Forum estimates that 44% of core labor skills will evolve within a few years (the 2023 survey figure; the 2027 edition puts it at 40% for 2027–2032, after 39% in 2025, (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]])) — with creative thinking, data literacy, executive function, and lifelong learning becoming newly critical (source: Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf).
 
 ## Research Evidence
 
@@ -208,6 +208,10 @@ In SHL's survey of US workers ([[ai-rebounding-boomerang-employees]]), responden
 
 The Department of Labor's AI Literacy Framework makes "build complementary human skills" one of its seven delivery principles: AI tools "are amplifiers of human input," and training should pair AI use with critical thinking, creativity, communication, values-based decisions, and domain expertise (source: DOL AI Litreacy Framework.pdf; see [[dol-ai-literacy-framework]]). This is the first government source in the wiki to state this page's thesis as program guidance.
 
+## The WEF 2027 Survey: Human Skills as the Bridge (December 2026)
+
+Seven of the top 10 core skills in the WEF's 2027 employer survey are non-technical: agility and resilience, analytical thinking, creative thinking, leadership, curiosity and lifelong learning, collaboration, and customer service (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). Its new job-transitions analysis finds that the skills most likely to bring declining roles closer to growing ones are analytical thinking, curiosity and lifelong learning, and creative thinking, while growing roles more often combine three or more skill groups (over half, against 14% of declining roles) (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]).
+
 ## Related pages
 
 - [[applied-co-intelligence-report]]
@@ -238,3 +242,4 @@ The Department of Labor's AI Literacy Framework makes "build complementary human
 - [[ai-literacy]]
 - [[ai-rebounding-boomerang-employees]]
 - [[dol-ai-literacy-framework]]
+- [[wef-future-of-jobs-2027]]

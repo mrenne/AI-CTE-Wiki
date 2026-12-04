@@ -1245,3 +1245,27 @@ Added inline `(source: filename)` citations to the 13 pages that relied only on 
 **Tension flagged**: DOL makes prompting techniques a foundational content area; Senate witnesses and IBM treated prompt tactics as not the goal (noted on `dol-ai-literacy-framework` and `ai-literacy`, not resolved)
 
 **Total pages created**: 1 | **Total pages updated**: 10
+
+---
+
+## 2026-12-04 — Ingestion (1 source: WEF Future of Jobs Report 2027)
+
+**Source ingested**: `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf` — World Economic Forum, *Future of Jobs Report 2027* (December 2026), 345 pages. Sixth Future of Jobs Survey (May–September 2026; 1,568 employers with 500+ staff; 28 industries; 55 economies; 24M+ workers) plus partner data (ADP, BetterUp, Coursera, Handshake, Indeed, LinkedIn, NVIDIA, Workhuman). Read in full for Part I (chapters 1–5, conclusion, methodology); from Part II, the US economy profile and the education-sector profile. Employer expectations for 2027–2032, not forecasts; large formal employers only; job estimates cover ~48% of global employment
+
+**Pages created**:
+- `wiki/wef-future-of-jobs-2027.md` — Caveats, jobs outlook (churn, drivers, largest and fastest growth/decline tables), skills outlook, training gap, job-transition chapter, workforce strategies, US and education profiles, relationship table, CTE implications
+
+**Pages updated**:
+- `wiki/cte-and-ai.md` — Physical and care job gains; degrees down to 23%, apprenticeships and vocational pathways up; North American maker-skills caveat
+- `wiki/entry-level-labor-market.md` — Evidence-table row (now sixteen sources); early-career talent wanted but training rarely offered in AI-exposed postings
+- `wiki/ai-literacy.md` — Top core skill; 7 vs. 136 hours; exposure vs. evaluation skill (wiki inference)
+- `wiki/transferable-skills.md` — Outdated WEF "44%" figure dated (2023 survey) with 2027 figure (40%); human skills as bridges between roles
+- `wiki/jevons-paradox.md` — Third view on the contested software example (web developers and testers declining); global churn pattern
+- `wiki/bcg-ai-reshapes-jobs.md`, `wiki/ai-labor-disruption-segments.md` — Automation for declining roles, augmentation for growing ones
+- `wiki/work-based-learning.md` — Apprenticeships back to 20%, degrees 23%
+- `wiki/experience-debt-dayforce.md`, `wiki/cognitive-debt.md` — Skill-erosion action gap (53% observe, 29% mitigate)
+- `wiki/employment-at-anthropic.md`, `wiki/ai-mastery-continuum.md` — Emerging AI tasks; Handshake graduate AI skills
+- `wiki/education-to-workforce-data-systems.md` — Call for connected labor-market intelligence; survey is not outcome data
+- `wiki/index.md` — Source and concept rows, entry-level count, Key Theme; `README.md` — counts and paragraph
+
+**Total pages created**: 1 | **Total pages updated**: 15

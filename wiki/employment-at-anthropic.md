@@ -2,9 +2,9 @@
 
 **Summary**: An October 2026 Anthropic Institute report (Wilmers, Catipon, Massenkoff & McCrory) on how deep AI-agent adoption has reshaped work inside Anthropic. The junior share of technical hires fell from 27% to 9%. Agent hours outnumber employee hours 6 to 1. Output per person rose sharply, human attention became the bottleneck, and hiring managers now prize autonomy and judgment over domain expertise. It is the wiki's most detailed single-firm case study, and an interested source, since it is Anthropic studying itself.
 
-**Sources**: `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`
+**Sources**: `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-04
 
 ---
 
@@ -124,6 +124,10 @@ The authors highlight three Anthropic practices (source: How employment is chang
 - **Experience debt.** [[experience-debt-dayforce]] gives a name, from a cross-company survey, to this report's admission that employees are "removed from the object-level work that originally built their skills": 65% of Dayforce's respondents say their people are losing the ability to do tasks AI now does (source: Is your organisation at risk of 'experience debt' from AI_.md).
 - **Amodei's changed tone.** [[goldman-ai-displacement-cyclical]] reports that Anthropic CEO Dario Amodei moved from warning about losing half of entry-level white-collar jobs (2025) to invoking the Jevons paradox (May 2026) (source: AI could displace one in 11 workers, Goldman says, but the layoffs ar….md). This report's internal data, showing the junior share of technical hires falling from 27% to 9%, sit alongside that more optimistic public framing.
 
+## The Same Emerging Tasks Across Employers (December 2026)
+
+Asked in their own words what new tasks AI will bring by 2032, employers in the WEF's 2027 survey most often describe exploiting AI output (44% of responses), running AI, such as directing agents and hybrid teams (30%), shaping AI (28%), and assuring AI output through verification and governance (28%) (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). That is the meta-work this page documents inside Anthropic, now expected across large employers.
+
 ---
 
 ## Related pages
@@ -146,3 +150,4 @@ The authors highlight three Anthropic practices (source: How employment is chang
 - [[experience-debt-dayforce]]
 - [[goldman-ai-displacement-cyclical]]
 - [[jevons-paradox]]
+- [[wef-future-of-jobs-2027]]

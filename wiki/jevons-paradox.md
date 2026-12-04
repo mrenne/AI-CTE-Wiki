@@ -2,9 +2,9 @@
 
 **Summary**: Concept page for the idea that when technology makes something cheaper, total demand for it can rise rather than fall. It is the main argument in the wiki for why AI may expand rather than shrink employment in exposed occupations; this page sets out the argument, the evidence for and against it, and why demand expansion does not guarantee jobs for new entrants.
 
-**Sources**: `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/blog/Apocalypse No.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/blog/AI, jobs, and the next generation.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/misc/Goldman studied where AI is squeezing labor markets. Here's what it found.md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/misc/College-labor-data.xlsx`
+**Sources**: `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/blog/Apocalypse No.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/blog/AI, jobs, and the next generation.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/misc/Goldman studied where AI is squeezing labor markets. Here's what it found.md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-04
 
 ---
 
@@ -45,7 +45,7 @@ Software engineering is the paradox's showcase case in the wiki, but the sources
 - BCG: software engineer headcount rose after ChatGPT (source: ai-will-reshape-more-jobs-than-it-replaces.pdf).
 - Goldman: employment in the software publishing *industry* has fallen sharply below trend across developed markets (source: Goldman studied where AI is squeezing labor markets. Here's what it found.md).
 
-These measure different things. BCG counts an occupation, whose workers are spread across every industry; Goldman counts one industry. Both can be true if software engineering jobs are growing outside software publishers. Neither source reconciles them, so the wiki flags the disagreement rather than resolving it.
+These measure different things. BCG counts an occupation, whose workers are spread across every industry; Goldman counts one industry. Both can be true if software engineering jobs are growing outside software publishers. Neither source reconciles them, so the wiki flags the disagreement rather than resolving it. The WEF's 2027 employer survey adds a third view: employers expect web developers (−22%) and software testers (−16%) to be among the fastest-declining roles by 2032, while AI, data, and security specialist roles grow fastest (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). That suggests a split inside software work rather than a single trend (wiki inference).
 
 ## What the paradox does not say
 
@@ -70,6 +70,10 @@ These are the wiki's inferences, not claims made by the sources.
 2. **Expansion helps those who can get in.** Even in growing occupations, entry-level hiring is where the squeeze shows. Programs should focus on what gets graduates through the door: credentials, work-based learning, and demonstrated skill ([[work-based-learning]]).
 3. **Treat Jevons as a possibility, not a promise.** The historical examples played out over decades. Students entering the labor market now face the transition, not the long-run outcome.
 
+## The Pattern at Global Scale (December 2026)
+
+The WEF's 2027 survey of large employers expects generative and agentic AI to create about 19 million jobs and displace about 18 million by 2032: the largest churn of any trend, with almost no net change (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). That is the paradox's signature, large reallocation with small net effect, but the report shows reallocation does not mean easy moves: 44% of the roles closest to a declining role are themselves expected to decline.
+
 ## Related pages
 
 - [[bcg-ai-reshapes-jobs]]
@@ -90,3 +94,4 @@ These are the wiki's inferences, not claims made by the sources.
 - [[work-based-learning]]
 - [[cte-and-ai]]
 - [[ny-fed-recent-grads-labor-market]]
+- [[wef-future-of-jobs-2027]]

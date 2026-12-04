@@ -2,9 +2,9 @@
 
 **Summary**: A four-level developmental framework from the Applied Co-Intelligence report for tracking a CTE learner's progression from basic AI awareness to the ability to critique, adapt, and innovate with AI tools within an occupational context.
 
-**Sources**: `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`
+**Sources**: `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-04
 
 ---
 
@@ -86,6 +86,10 @@ Employer sources point the same way from the other end. IBM's global chief impac
 
 The Department of Labor's AI Literacy Framework uses two levels: "AI literacy," a baseline for every worker, and "AI proficiency," which includes "more directly managing complex AI systems" (source: DOL AI Litreacy Framework.pdf; see [[dol-ai-literacy-framework]]). Mapped onto this continuum, DOL's literacy covers roughly the Literacy level plus the evaluative core of Fluency (its fourth content area is "evaluate AI outputs"), while its proficiency resembles Agency and Mastery (wiki inference). DOL's framework details only the baseline; this continuum is more specific about the upper levels, and about developing them inside an occupation.
 
+## Employer-Described Upper-Level Tasks and Graduates' AI Skills (December 2026)
+
+The WEF's 2027 survey lists the tasks employers expect AI to create (running, shaping and assuring AI), which resemble this continuum's Agency and Mastery levels (wiki inference). Handshake data in the report shows the share of US graduating seniors listing an AI capability on their résumés rising from 5% (class of 2022) to 14% (class of 2026), with "build" the most common and "use" spreading fastest (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]).
+
 ## Related pages
 
 - [[applied-co-intelligence-report]]
@@ -97,3 +101,4 @@ The Department of Labor's AI Literacy Framework uses two levels: "AI literacy," 
 - [[berwick-employers-ai-education-gap]]
 - [[ai-literacy]]
 - [[dol-ai-literacy-framework]]
+- [[wef-future-of-jobs-2027]]
