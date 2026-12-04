@@ -2,9 +2,9 @@
 
 **Summary**: A Forbes contributor piece (August 2026) naming 15 college majors considered relatively AI-resistant — nursing, computer science, accounting, civil/mechanical/electrical engineering, physical therapy, cybersecurity, data science, K-12 education, finance, healthcare administration, HR management, construction management, and social work — built on BLS growth projections and an "AI-Resistant Careers Index," alongside a durable-skills list nearly identical to the wiki's existing transferable-skills framework.
 
-**Sources**: `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`
+**Sources**: `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-04
 
 ---
 
@@ -14,7 +14,7 @@ Forbes contributor piece by Sarah Hernholm (August 17, 2026), aimed at students 
 
 ## The headline statistic
 
-**Recent-graduate unemployment reached 5.6% in Q2 2026** (Federal Reserve Bank of New York), above the overall workforce rate of 4.2%. **Caution on interpretation**: this compares young graduates with workers of *all* ages, and young workers always have higher unemployment than the workforce as a whole, so it does not by itself show that a degree has become a job-security liability. Age-matched data in [[no-country-young-grads-burning-glass]] show 20–24-year-old bachelor's holders still below high-school-only peers — the degree's unemployment advantage has **narrowed to its smallest margin in 30 years**, not reversed (source: No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf). This is a new, citable, precisely-dated figure for the wiki's broken-ladder evidence thread — more specific than the "8-11 percentage point decline in junior-hire share" language already in [[broken-ladder]], and a good complement to the "80% drop in entry-level hiring" and "9 million jobs displaced by 2030" figures the article also cites from Forbes' own reporting and the World Economic Forum's Future of Jobs Report 2025.
+**Recent-graduate unemployment reached 5.6% in Q2 2026** (Federal Reserve Bank of New York), above the overall workforce rate of 4.2%. **Caution on interpretation**: this compares young graduates with workers of *all* ages, and young workers always have higher unemployment than the workforce as a whole, so it does not by itself show that a degree has become a job-security liability. Age-matched data in [[no-country-young-grads-burning-glass]] show 20–24-year-old bachelor's holders still below high-school-only peers — the degree's unemployment advantage has **narrowed to its smallest margin in 30 years**, not reversed (source: No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf). This is a new, citable, precisely-dated figure for the wiki's broken-ladder evidence thread — more specific than the "8-11 percentage point decline in junior-hire share" language already in [[broken-ladder]], and a good complement to the "80% drop in entry-level hiring" and "9 million jobs displaced by 2030" figures the article also cites from Forbes' own reporting and the World Economic Forum's Future of Jobs Report 2025. *Update (December 2026)*: the WEF's 2027 edition, now in the wiki, expects generative and agentic AI to displace about 18 million jobs and create about 19 million between 2027 and 2032, so its net effect is close to zero; the period and scope differ from the 2025 figure cited here (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]).
 
 ## What makes a degree "safe" — the article's framework
 
@@ -86,3 +86,4 @@ The NY Fed's data file puts all-worker unemployment at 4.07% in June 2026, not t
 - [[no-country-young-grads-burning-glass]]
 - [[entry-level-labor-market]]
 - [[ny-fed-recent-grads-labor-market]]
+- [[wef-future-of-jobs-2027]]

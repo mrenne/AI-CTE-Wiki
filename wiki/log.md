@@ -1269,3 +1269,13 @@ Added inline `(source: filename)` citations to the 13 pages that relied only on 
 - `wiki/index.md` — Source and concept rows, entry-level count, Key Theme; `README.md` — counts and paragraph
 
 **Total pages created**: 1 | **Total pages updated**: 15
+
+---
+
+## 2026-12-04 — Lint fixes (items 1-3)
+
+1. **WEF trades caveat added** to `wiki/meta-workforce-academy.md`, `wiki/nyt-teens-trade-classes.md`, and `wiki/nber-data-centers-local-economies.md`: North American employers expect a net decline in manual/trade skills overall while the WEF acknowledges localized trade shortages tied to the AI/data-center buildout; construction trades still +10M globally. Context, not contradiction
+2. `wiki/safest-college-degrees-forbes.md` — WEF 2025 "9 million displaced by 2030" figure (verified in the Forbes source) linked to the 2027 edition (AI ~18M displaced, ~19M created, 2027–2032; different period and scope)
+3. **Citation pass on eight thin pages** (ai-delusional-spirals, small-language-models-k12, co-intelligence, senate-hearing-ai-k12-education, ai-token-costs-throttling, quanthub-data-scholars-2026-update, small-models-big-support, satisficing-and-tolerance-principle): 50 citations added, each paragraph attributed to the page's own source. Skipped: implications, relationship and comparison sections, cross-references to other sources, and wiki commentary (paragraphs that "resonate with" or "operationalize" other wiki concepts)
+
+**Total pages updated**: 12

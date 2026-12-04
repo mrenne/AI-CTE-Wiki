@@ -2,9 +2,9 @@
 
 **Summary**: A May 2026 NBER working paper using shift-share instrumental variables to causally identify how data center construction affects local employment, income, house prices, and electricity prices across 3,100+ US counties from 1995–2020.
 
-**Sources**: `raw/PDF/DATA CENTERS AND LOCAL ECONOMIES IN THE AGE OF AI.pdf`, `raw/misc/Mark Zuckerberg Says America Needs 'Hundreds Of Thousands' Of Skilled Tradespeople As Meta Launches Workforce Academy To Provide 'Free Training'.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`
+**Sources**: `raw/PDF/DATA CENTERS AND LOCAL ECONOMIES IN THE AGE OF AI.pdf`, `raw/misc/Mark Zuckerberg Says America Needs 'Hundreds Of Thousands' Of Skilled Tradespeople As Meta Launches Workforce Academy To Provide 'Free Training'.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-04
 
 ---
 
@@ -112,6 +112,10 @@ This paper provides three things the wiki previously lacked:
 
 [[goldman-ai-displacement-cyclical]] reports that job growth in the most AI-exposed industries ran about 10,000 below its long-run trend over three months in 2026, "roughly offset by hiring for AI-related construction" (source: AI could displace one in 11 workers, Goldman says, but the layoffs ar….md). This is national-level confirmation that AI infrastructure construction, the local effect this paper documents, is currently a meaningful labor-market counterweight.
 
+## Context: Local Booms Within a Flat Regional Outlook (December 2026)
+
+The World Economic Forum's 2027 survey of large employers adds context. North American employers expect a net decline in demand for manual and trade skills overall (about two in 10 more expect a decrease than an increase), even as the report acknowledges reported US shortages of electricians, HVAC technicians, and other trades linked to the data-center and AI infrastructure buildout. It reconciles the two: acute shortages can persist locally even where the regional outlook is one of decline, and shortages can worsen if experienced workers retire faster than demand falls (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). Globally, construction trades workers are still expected to add about 10 million jobs by 2032, the second-largest gain of any role (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). This fits this paper's finding that data-center construction gains are front-loaded and geographically concentrated (wiki inference).
+
 ## Related pages
 
 - [[cte-and-ai]]
@@ -123,3 +127,4 @@ This paper provides three things the wiki previously lacked:
 - [[anthropic-labor-market-index]]
 - [[transferable-skills]]
 - [[goldman-ai-displacement-cyclical]]
+- [[wef-future-of-jobs-2027]]

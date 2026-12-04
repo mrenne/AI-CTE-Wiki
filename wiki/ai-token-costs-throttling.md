@@ -4,7 +4,7 @@
 
 **Sources**: `raw/misc/Companies Are Throttling Employees’ AI Use Because It’s Too Expensive.md`
 
-**Last updated**: 2026-07-02
+**Last updated**: 2026-12-04
 
 ---
 
@@ -18,7 +18,7 @@ Joseph Cox's reporting, based on leaked Slack messages, internal dashboards, and
 - **Citi**: Disabled access to Claude Opus 4.6/4.7 and GPT-5.5 entirely from June 24 to July 1, 2026, in response to what an internal email called "elevated enterprise consumption" from the highest-tier models. Citi publicly denied disabling models or rationing tokens to 404 Media despite the leaked email and screenshots showing otherwise.
 - **Adobe**: Ending unlimited Claude access on June 30, 2026; employees were told to finish what they could before the cutoff.
 - **Amazon**: Shut down an internal leaderboard that had ranked employees by AI tool usage (previously reported by 404 Media as ending due to "gaming" the leaderboard) and, within two weeks, introduced actual per-employee token limits — a reversal employees described in leaked Slack messages as going from "no more leaderboard to actual usage limits in two weeks."
-- **An unnamed entertainment company**: Hit its monthly ChatGPT token limit for the first time; one developer alone used nearly half the company's allocated pool "with no obvious ROI."
+- **An unnamed entertainment company**: Hit its monthly ChatGPT token limit for the first time; one developer alone used nearly half the company's allocated pool "with no obvious ROI." (source: Companies Are Throttling Employees’ AI Use Because It’s Too Expensive.md)
 
 ## The Accenture Irony
 

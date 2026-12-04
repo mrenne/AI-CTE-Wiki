@@ -4,7 +4,7 @@
 
 **Sources**: `raw/blog/Preparing Students for AI & Data Careers.md`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-04
 
 ---
 
@@ -18,11 +18,11 @@ This is an update to the Alabama Data Scholars program already documented in [[s
 
 ## Curriculum Built From Employer Demand, Not Assumptions
 
-QuantHub analyzed internship postings across dozens of participating organizations to identify which technical and professional skills appeared most frequently, then built the curriculum directly from that analysis — rather than starting from a generic data-science syllabus and hoping it matched employer need. The result: a curriculum mapped to 43 internship roles across 20 industries, organized into 17 major skill categories.
+QuantHub analyzed internship postings across dozens of participating organizations to identify which technical and professional skills appeared most frequently, then built the curriculum directly from that analysis — rather than starting from a generic data-science syllabus and hoping it matched employer need. The result: a curriculum mapped to 43 internship roles across 20 industries, organized into 17 major skill categories. (source: Preparing Students for AI & Data Careers.md)
 
-**Top employer-demanded skill categories** (number of employers requesting): Data Analytics & Business Intelligence (25), Data Visualization & Dashboards (18), Automation & AI Workflows (17), Generative AI & AI Tools (16), Storytelling & Stakeholder Communication (14), SQL & Database Skills (12), Excel (9), AI Agents & Chatbots (8), Python (5), Machine Learning & Predictive AI (4).
+**Top employer-demanded skill categories** (number of employers requesting): Data Analytics & Business Intelligence (25), Data Visualization & Dashboards (18), Automation & AI Workflows (17), Generative AI & AI Tools (16), Storytelling & Stakeholder Communication (14), SQL & Database Skills (12), Excel (9), AI Agents & Chatbots (8), Python (5), Machine Learning & Predictive AI (4). (source: Preparing Students for AI & Data Careers.md)
 
-**Share of employer internship projects requesting each skill area**: Data Analytics & Business Intelligence 74%, AI & Emerging Technologies 65%, Data Visualization & Storytelling 42%, Python & SQL 35%, Database Management 26%, Generative AI Tools 26%, Dashboards 23%, Excel & Data Wrangling 19%, Machine Learning 16%, Task Automation 16%.
+**Share of employer internship projects requesting each skill area**: Data Analytics & Business Intelligence 74%, AI & Emerging Technologies 65%, Data Visualization & Storytelling 42%, Python & SQL 35%, Database Management 26%, Generative AI Tools 26%, Dashboards 23%, Excel & Data Wrangling 19%, Machine Learning 16%, Task Automation 16%. (source: Preparing Students for AI & Data Careers.md)
 
 ## Shared Foundation, Then Specialization
 
@@ -31,7 +31,7 @@ Every Data Scholar completes **Advanced AI Foundations** in the first two weeks 
 Students then choose between:
 
 - **Track A: AI & Technology** — algorithmic thinking, Python, SQL, data wrangling, AI output evaluation, critical thinking for AI, prompt engineering, reasoning strategies, context engineering, human-AI collaboration, descriptive statistics, Excel analysis, visualization. Prepares students for software development, technical AI applications, automation, and emerging-technology internships.
-- **Track B: Data & Business Analytics** — Excel workspaces, descriptive statistics, advanced formulas, pivot tables, nested logic, AI-assisted data analysis, project planning, prompt engineering, context engineering, AI tool evaluation, business intelligence. Prepares students for analytics, operations, finance, marketing, consulting, and organizational decision-support internships.
+- **Track B: Data & Business Analytics** — Excel workspaces, descriptive statistics, advanced formulas, pivot tables, nested logic, AI-assisted data analysis, project planning, prompt engineering, context engineering, AI tool evaluation, business intelligence. Prepares students for analytics, operations, finance, marketing, consulting, and organizational decision-support internships. (source: Preparing Students for AI & Data Careers.md)
 
 This two-track structure operationalizes the "half supply chain, half AI" idea Dr. Kourosh Bahrami described in [[cems-augmented-leadership]] — occupation-specific AI fluency built on top of a shared literacy foundation, rather than either a generic "AI class" or a fully bespoke curriculum per role.
 

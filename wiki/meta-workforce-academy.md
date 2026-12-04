@@ -2,9 +2,9 @@
 
 **Summary**: A June 2026 news report (Benzinga/Yahoo Finance) on Meta's $115 million "America's Workforce Academy" — free training for data center construction and operations with NCCER credentials — the most concrete Big Tech investment in CTE-aligned workforce development tied directly to AI infrastructure demand.
 
-**Sources**: `raw/misc/Mark Zuckerberg Says America Needs 'Hundreds Of Thousands' Of Skilled Tradespeople As Meta Launches Workforce Academy To Provide 'Free Training'.md`
+**Sources**: `raw/misc/Mark Zuckerberg Says America Needs 'Hundreds Of Thousands' Of Skilled Tradespeople As Meta Launches Workforce Academy To Provide 'Free Training'.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-06-14
+**Last updated**: 2026-12-04
 
 ---
 
@@ -74,6 +74,10 @@ This is exactly the dynamic Brad Smith ([[brad-smith-ai-jobs-next-generation]]) 
 | Corporate headcount cuts and AI capex are simultaneous ([[brad-smith-ai-jobs-next-generation]]) | Meta cutting 8,000 employees while spending $600B on infrastructure — the "perfect storm" made concrete at a single company |
 | Latent demand for trades training with pathways is high ([[nyt-teens-trade-classes]]) | 35,000 Level-Up applications in first week demonstrates demand exists at scale if cost barriers are removed |
 
+## Context: The Broader Outlook for Trade Skills (December 2026)
+
+The World Economic Forum's 2027 survey of large employers adds context. North American employers expect a net decline in demand for manual and trade skills overall (about two in 10 more expect a decrease than an increase), even as the report acknowledges reported US shortages of electricians, HVAC technicians, and other trades linked to the data-center and AI infrastructure buildout. It reconciles the two: acute shortages can persist locally even where the regional outlook is one of decline, and shortages can worsen if experienced workers retire faster than demand falls (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). Globally, construction trades workers are still expected to add about 10 million jobs by 2032, the second-largest gain of any role (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). Meta's demand signal is real, but it is concentrated in specific projects and regions (wiki inference).
+
 ---
 
 ## Related pages
@@ -85,3 +89,4 @@ This is exactly the dynamic Brad Smith ([[brad-smith-ai-jobs-next-generation]]) 
 - [[nyt-teens-trade-classes]]
 - [[transferable-skills]]
 - [[work-based-learning]]
+- [[wef-future-of-jobs-2027]]

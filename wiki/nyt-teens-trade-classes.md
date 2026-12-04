@@ -2,9 +2,9 @@
 
 **Summary**: A June 2026 New York Times video report documenting Bay Area high school seniors explicitly choosing trades as an AI hedge — the first primary journalistic source in the wiki showing student-level behavioral response to AI anxiety in the class of 2026.
 
-**Sources**: `raw/video/These Teens Are Choosing Trade Classes to AI-Proof Their Futures.md`, `raw/misc/Mark Zuckerberg Says America Needs 'Hundreds Of Thousands' Of Skilled Tradespeople As Meta Launches Workforce Academy To Provide 'Free Training'.md`, `raw/misc/Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs.md`, `raw/blog/AI, jobs, and the next generation.md`
+**Sources**: `raw/video/These Teens Are Choosing Trade Classes to AI-Proof Their Futures.md`, `raw/misc/Mark Zuckerberg Says America Needs 'Hundreds Of Thousands' Of Skilled Tradespeople As Meta Launches Workforce Academy To Provide 'Free Training'.md`, `raw/misc/Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs.md`, `raw/blog/AI, jobs, and the next generation.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-04
 
 ---
 
@@ -143,6 +143,10 @@ The two sources are methodologically complementary rather than duplicative: this
 | California state investment in CTE infrastructure ([[nber-data-centers-local-economies]]) | 2021 grant doubling created the programs students are now entering |
 | "No path is safe" — COVID generation risk orientation ([[sinead-bovell-job-market]]) | Students express pervasive economic anxiety, not trade enthusiasm |
 
+## Context: Trades Are Not Uniformly Safe (December 2026)
+
+The World Economic Forum's 2027 survey of large employers adds context. North American employers expect a net decline in demand for manual and trade skills overall (about two in 10 more expect a decrease than an increase), even as the report acknowledges reported US shortages of electricians, HVAC technicians, and other trades linked to the data-center and AI infrastructure buildout. It reconciles the two: acute shortages can persist locally even where the regional outlook is one of decline, and shortages can worsen if experienced workers retire faster than demand falls (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). Globally, construction trades workers are still expected to add about 10 million jobs by 2032, the second-largest gain of any role (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). For students choosing trades as an AI hedge, local labor demand matters more than the national narrative (wiki inference).
+
 ---
 
 ## Related pages
@@ -164,3 +168,4 @@ The two sources are methodologically complementary rather than duplicative: this
 - [[pew-young-adults-ai-anxiety]]
 - [[safest-college-degrees-forbes]]
 - [[ai-literacy]]
+- [[wef-future-of-jobs-2027]]
