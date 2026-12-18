@@ -1279,3 +1279,26 @@ Added inline `(source: filename)` citations to the 13 pages that relied only on 
 3. **Citation pass on eight thin pages** (ai-delusional-spirals, small-language-models-k12, co-intelligence, senate-hearing-ai-k12-education, ai-token-costs-throttling, quanthub-data-scholars-2026-update, small-models-big-support, satisficing-and-tolerance-principle): 50 citations added, each paragraph attributed to the page's own source. Skipped: implications, relationship and comparison sections, cross-references to other sources, and wiki commentary (paragraphs that "resonate with" or "operationalize" other wiki concepts)
 
 **Total pages updated**: 12
+
+---
+
+## 2026-12-18 — Ingestion (2 sources; 1 skipped)
+
+**Sources ingested**:
+1. `raw/misc/MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible.md` — Futurism (Wilkins, December 9, 2026) on a study by MIT PhD students Ramani and Zhang; not peer-reviewed; secondhand summary, paper not in the wiki
+2. `raw/misc/The most in-demand jobs in North Carolina for 2027.md` — Cardinal & Pine (Desai, December 18, 2026), republished from Good Info News Wire; seven occupations, 2024–2034 projections; no selection criteria given
+
+**Skipped at the user's request**: `raw/PDF/walkme-ai-at-work-pulse-press-kit.pdf` (WalkMe vendor survey press kit, Q4 2026). Read but not ingested; does not count as an ingested source
+
+**Pages created**: `wiki/ai-hiring-signal-erosion-mit.md`, `wiki/north-carolina-in-demand-jobs-2027.md`
+
+**Pages updated**:
+- `wiki/entry-level-labor-market.md` — Evidence row (now seventeen sources); mechanism 6, breakdown of hiring signals
+- `wiki/graduating-into-disruption-census.md`, `wiki/broken-ladder.md`, `wiki/canaries-coal-mine-brynjolfsson.md`, `wiki/work-based-learning.md` — MIT cross-references
+- `wiki/wef-future-of-jobs-2027.md` — Possible credentials tension; North Carolina comparison
+- `wiki/cte-and-ai.md` — Both sources
+- `wiki/index.md`, `README.md` — Rows, Key Theme, counts
+
+**Possible tension flagged**: WEF (degrees losing weight as a hiring signal) vs. MIT (firms reverting to traditional credentials). The article's examples are referrals and background checks, not degrees, so the two may not conflict
+
+**Total pages created**: 2 | **Total pages updated**: 7

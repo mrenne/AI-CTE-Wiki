@@ -2,9 +2,9 @@
 
 **Summary**: Concept page for work-based learning (WBL): internships, apprenticeships, co-ops, and employer-embedded training. Across the wiki's labor-market evidence it has become the most frequently proposed answer to AI eroding the entry-level "training ground." This page gathers what the wiki's sources say about why WBL matters more in the AI era, the models in the evidence base, the design problem AI creates *inside* WBL, and how thin the evidence on WBL's effectiveness still is.
 
-**Sources**: `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/PDF/CEMS AI Report_ Augmented leadership_2026.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/blog/Preparing Students for AI & Data Careers.md`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/misc/Mark Zuckerberg Says America Needs 'Hundreds Of Thousands' Of Skilled Tradespeople As Meta Launches Workforce Academy To Provide 'Free Training'.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/PDF/Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/video/New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
+**Sources**: `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/PDF/CEMS AI Report_ Augmented leadership_2026.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/blog/Preparing Students for AI & Data Careers.md`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/misc/Mark Zuckerberg Says America Needs 'Hundreds Of Thousands' Of Skilled Tradespeople As Meta Launches Workforce Academy To Provide 'Free Training'.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/PDF/Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/video/New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/misc/MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible.md`
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-18
 
 ---
 
@@ -87,6 +87,10 @@ The Department of Labor's AI Literacy Framework recommends delivering AI literac
 
 In the WEF's 2027 employer survey, 20% of employers name completed apprenticeships as a relevant way to assess skills, back to the 2023 level after dipping to 17% in 2025, while university degrees fell to 23% from 45% in 2023. Work experience (64%) and in-house skills assessments (52%) lead. Only 12% of employers think traditional recruitment pipelines will be enough (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]).
 
+## Referrals Matter More (December 2026)
+
+An MIT study, not yet peer-reviewed, finds firms relying more on traditional hiring channels as AI floods online applications, and advises entry-level workers to put more effort into referrals (source: MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible.md; see [[ai-hiring-signal-erosion-mit]]). Work-based learning puts students in direct contact with employers who can vouch for them, which may make it more valuable as a hiring route (wiki inference).
+
 ---
 
 ## Related pages
@@ -119,3 +123,4 @@ In the WEF's 2027 employer survey, 20% of employers name completed apprenticeshi
 - [[dol-ai-literacy-framework]]
 - [[ai-literacy]]
 - [[wef-future-of-jobs-2027]]
+- [[ai-hiring-signal-erosion-mit]]

@@ -2,9 +2,9 @@
 
 **Summary**: A September 2026 U.S. Census Bureau working paper (Orr, Tucker & Warren, CES 26-56) linking 6.7 million bachelor's graduates to administrative earnings records. Graduates in the most AI-exposed decile of majors saw a 5-percentage-point drop in initial employment and a 13% drop in initial earnings after ChatGPT — recession-scale — with about half the earnings loss coming from displacement into lower-paying sectors like retail and food service. The result is robust to the work-from-home confound and to graduate-supply explanations.
 
-**Sources**: `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`
+**Sources**: `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`, `raw/misc/MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible.md`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-18
 
 ---
 
@@ -136,6 +136,10 @@ The NY Fed's national tracker shows the pattern this paper identifies: in 2026:Q
 
 **A contrast by major.** The NY Fed's one-year table shows computer science and computer engineering with high unemployment (7.0% and 7.8%) but low underemployment (19.1% and 15.8%) (source: College-labor-data.xlsx). That differs from this paper's finding that the most-exposed graduates increasingly start in retail and food service. The two are not directly comparable: the NY Fed table is a cross-section of levels among 22- to 27-year-olds, while this paper measures changes in first jobs after ChatGPT. Noted, not resolved.
 
+## Firms Responding to Weaker Signals (December 2026)
+
+This paper proposed signal erosion as a possible mechanism. An MIT study of about 10,000 firms, not yet peer-reviewed, reports firms acting on a similar problem: they "defend against signal erosion by reverting to traditional credentials and hiring channels," and entry-level hiring declines (source: MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible.md; see [[ai-hiring-signal-erosion-mit]]). The signals differ (applications there, grades and work samples here), so it supports the general mechanism rather than this paper's specific version.
+
 ---
 
 ## Related pages
@@ -163,3 +167,4 @@ The NY Fed's national tracker shows the pattern this paper identifies: in 2026:Q
 - [[education-to-workforce-data-systems]]
 - [[work-based-learning]]
 - [[ny-fed-recent-grads-labor-market]]
+- [[ai-hiring-signal-erosion-mit]]
