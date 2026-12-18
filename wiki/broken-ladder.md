@@ -2,7 +2,7 @@
 
 **Summary**: A May 2026 working paper (Lambert & Schindler, Warwick/LSE and Ellison Institute Oxford) arguing that the widely cited decline in early-career hiring has been misattributed to generative AI — and that work-from-home adoption is the more robust predictor once both shocks are estimated jointly.
 
-**Sources**: `raw/PDF/The Broken Ladder.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/misc/Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/misc/MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible.md`
+**Sources**: `raw/PDF/The Broken Ladder.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/misc/Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`
 
 **Last updated**: 2026-12-18
 
@@ -190,7 +190,7 @@ This makes Census LEHD data the **second independent dataset**, after ADP, in wh
 
 ## A Third Explanation: The Hiring Process (December 2026)
 
-An MIT study, not yet peer-reviewed, attributes part of the entry-level decline to neither remote work nor task automation, but to AI making applications less trustworthy, which raises screening costs and reduces hiring (source: MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible.md; see [[ai-hiring-signal-erosion-mit]]). The news summary does not say whether the study controls for remote-work exposure, so it does not settle this page's debate.
+An MIT working paper attributes about one-fifth of the relative entry-level hiring decline to neither remote work nor task automation, but to AI making applications less informative. Its measure of exposure is unrelated to remote-work exposure, and its results hold when remote work and AI exposure are both controlled for (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]). It does not settle this page's debate: it adds a separate cause and leaves most of the decline to others.
 
 ## Related pages
 

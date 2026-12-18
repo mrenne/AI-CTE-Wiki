@@ -2,7 +2,7 @@
 
 **Summary**: The World Economic Forum's sixth employer survey (December 2026; 1,568 large employers, 55 economies, fielded May–September 2026) on expected job, skill, and workforce changes for 2027–2032. Employers expect net growth of 89 million jobs, with AI the largest driver of churn but nearly zero net effect; AI literacy now tops core skills; degrees are losing ground as hiring signals while apprenticeships and vocational pathways gain.
 
-**Sources**: `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/misc/MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible.md`, `raw/misc/The most in-demand jobs in North Carolina for 2027.md`
+**Sources**: `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/misc/The most in-demand jobs in North Carolina for 2027.md`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`
 
 **Last updated**: 2026-12-18
 
@@ -95,9 +95,9 @@ These are the wiki's inferences, not claims made by the source.
 4. **Teach the bridging skills.** Analytical thinking, curiosity, and creative thinking are what open pathways from declining into growing roles; growing roles also require more skills, at higher proficiency.
 5. **AI literacy is quick to start, slow to apply.** Seven hours buys awareness; applying AI takes about 136 hours. CTE's occupational setting is where the longer investment happens.
 
-## ⚠ Possible Tension: Are Credentials Losing or Gaining Weight? (December 2026)
+## ⚠ Tension: Are Credentials Losing or Gaining Weight? (December 2026)
 
-This report finds employers giving university degrees less weight in assessing skills (45% in 2023, 23% now). An MIT study of about 10,000 US firms, not yet peer-reviewed, finds firms "reverting to traditional credentials and hiring channels" because AI has made applications less trustworthy (source: MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible.md; see [[ai-hiring-signal-erosion-mit]]). The WEF asks large global employers what they expect to use by 2032; the MIT study examines US hiring. The news summary's examples of firmer credentials are personal referrals and background checks, not degrees, so the two findings may not conflict. The wiki does not have the paper to check.
+This report finds employers giving university degrees less weight in assessing skills (45% in 2023, 23% now). An MIT working paper finds the reverse direction in US hiring: where AI eroded application signals most, entry-level hires shifted toward more education (+0.9%) and more experience (+2.6%) (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]). The education shift is small, and the two measure different things: what large global employers say they expect to use, against who US firms actually hired. Both give work experience a leading role. Noted, not resolved.
 
 ## A State-Level Comparison: North Carolina
 

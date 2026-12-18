@@ -1302,3 +1302,20 @@ Added inline `(source: filename)` citations to the 13 pages that relied only on 
 **Possible tension flagged**: WEF (degrees losing weight as a hiring signal) vs. MIT (firms reverting to traditional credentials). The article's examples are referrals and background checks, not degrees, so the two may not conflict
 
 **Total pages created**: 2 | **Total pages updated**: 7
+
+---
+
+## 2026-12-18 — Ingestion (1 source) and corrections: MIT hiring paper
+
+**Source ingested**: `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf` — Ramani & Zhang, "Adversarial Hiring," MIT, December 7, 2026, 126 pages. Copied from the user's Downloads folder at their request. Read: introduction, data, generative-AI results, aggregate effects, conclusion. Not reviewed: appendices, and parts of the model and assessment-tool sections. Primary source for the Futurism article ingested earlier today
+
+**Page rewritten**: `wiki/ai-hiring-signal-erosion-mit.md` — now based on the paper; article kept as a secondary source
+
+**Corrections to statements made earlier today from the article alone**:
+- Credentials: the WEF tension was softened on the grounds that the article's examples were referrals and background checks. The paper counts education and finds entry-level hires shifting toward it (+0.9%); tension reinstated, with the small size noted
+- `wiki/broken-ladder.md` said it was unknown whether the study controls for remote work; it does
+- Effect size was described as unreported; the paper estimates about one-fifth of the relative entry-level decline
+
+**Pages updated**: entry-level-labor-market, graduating-into-disruption-census, broken-ladder, canaries-coal-mine-brynjolfsson, wef-future-of-jobs-2027, work-based-learning, cte-and-ai (legibility ranking); `wiki/index.md`; `README.md`
+
+**Total pages created**: 0 | **Total pages updated**: 8
