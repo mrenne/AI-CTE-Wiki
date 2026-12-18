@@ -1319,3 +1319,15 @@ Added inline `(source: filename)` citations to the 13 pages that relied only on 
 **Pages updated**: entry-level-labor-market, graduating-into-disruption-census, broken-ladder, canaries-coal-mine-brynjolfsson, wef-future-of-jobs-2027, work-based-learning, cte-and-ai (legibility ranking); `wiki/index.md`; `README.md`
 
 **Total pages created**: 0 | **Total pages updated**: 8
+
+---
+
+## 2026-12-18 — Lint fixes: MIT paper follow-through (items 1-5)
+
+1. `wiki/entry-level-labor-market.md` — Signal erosion added to "What is contested" (separate cause) and "Magnitude" (about one-fifth)
+2. `wiki/anthropic-labor-market-index.md`, `wiki/labor-market-polarization.md` — Dated notes: a third cause beside WFH and GenAI
+3. `wiki/career-clusters-financial-business-digital.md` — New section: legibility ranks for these occupation groups; Anthropic's clerical-light growth
+4. `wiki/entry-level-labor-market.md`, `wiki/cte-and-ai.md` — "Hard-to-fake credentials" advice now cites the MIT paper, noting it did not test industry certifications directly
+5. `wiki/labor-market-polarization.md` — Outdated "eight sources" count removed
+
+**Total pages updated**: 5

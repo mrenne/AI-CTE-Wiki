@@ -2,9 +2,9 @@
 
 **Summary**: An Anthropic research report (Massenkoff & McCrory, 2026) introducing *observed exposure* — a new metric combining theoretical LLM capability with actual Claude usage data — and finding no detectable unemployment impact so far, but suggestive evidence that hiring of young workers into AI-exposed occupations has slowed by 14%.
 
-**Sources**: `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/The Broken Ladder.pdf`
+**Sources**: `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/The Broken Ladder.pdf`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-18
 
 ---
 
@@ -117,6 +117,8 @@ The Massenkoff & McCrory paper uses a different design (unemployment stocks via 
 
 **Working synthesis**: The early-career hiring slowdown is empirically real and documented in multiple data sources. Whether WFH or GenAI (or both) is the primary driver remains actively contested. The Lambert & Schindler finding is cause for optimism — WFH's organizational frictions around junior development are surmountable through better management practice, whereas a GenAI-driven effect would require more structural policy remedies. (source: The Broken Ladder.pdf)
 
+**Update (December 2026)**: the question is no longer only WFH or GenAI. An MIT working paper identifies a third cause, AI making job applications less informative, and estimates it explains about one-fifth of the relative entry-level hiring decline. It uses this paper's AI exposure measure as a control, and the result holds (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]).
+
 ## The Canaries Dashboard: Corroboration and a Mechanism-Level Extension
 
 Stanford Digital Economy Lab's Canaries Dashboard (Brynjolfsson et al., June 2026) provides the most current and largest-sample corroboration of this paper's early-career finding — 4.6 million workers in a live ADP payroll panel — while adding a critical mechanism-level insight this paper's design cannot produce. See [[stanford-del-ai-economic-indicators]] for the full treatment.
@@ -148,3 +150,4 @@ Massenkoff and McCrory, authors of this paper, co-wrote [[employment-at-anthropi
 - [[goldman-sachs-ai-labor-squeeze]]
 - [[entry-level-labor-market]]
 - [[employment-at-anthropic]]
+- [[ai-hiring-signal-erosion-mit]]

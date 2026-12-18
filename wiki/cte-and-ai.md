@@ -258,7 +258,7 @@ A useful contrast arrives the same month from an unrelated, far more rigorous so
 
 Three implications for CTE:
 - **IT and Digital Technology pathways** should not promise the pre-2022 software-career pipeline; the hardest-hit majors are exactly the ones K-12 computing pathways feed.
-- **Hard-to-fake credentials gain value.** The Census paper's proposed "signal erosion" mechanism — AI inflating grades and work samples so employers can't read skill from them — favors industry credentials, performance assessments, and work-based learning.
+- **Hard-to-fake credentials gain value.** The Census paper's proposed "signal erosion" mechanism — AI inflating grades and work samples so employers can't read skill from them — favors industry credentials, performance assessments, and work-based learning. An MIT working paper has since measured a related effect in job applications, with firms turning to experience, credentials, and referrals (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]).
 - **If firms stop training juniors** (Burning Glass's "Flipped Pyramid"), work-based learning and apprenticeships become a replacement for the disappearing junior rung (see [[work-based-learning]]).
 
 ## September 2026: Seniority Recomposition, an Unemployment Null, and the CTE Evidence Gap

@@ -2,9 +2,9 @@
 
 **Summary**: The wiki's first coverage of the Financial Services, Management & Entrepreneurship, Marketing & Sales, and Digital Technology Career Clusters — the "Investing in the Future" and "Connecting & Supporting Success" groupings not yet reached by the quantitative Fostering AI-Ready CTE Pipelines series.
 
-**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`
+**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/blog/How employment is changing at Anthropic.md`
 
-**Last updated**: 2026-09-23
+**Last updated**: 2026-12-18
 
 ---
 
@@ -40,6 +40,26 @@ The four "Fostering AI-Ready CTE Pipelines" reports ([[ai-occupational-exposure-
 
 Note the naming tension with [[cte-and-ai]]'s prior description of Digital Technology as a **crosscutting** cluster (alongside Health Science and Education) that integrates across every pathway rather than standing as its own track — see [[responsive-by-design-career-clusters]]'s "framework-naming discrepancy" section for the full discussion. This report treats Digital Technology as one of three ordinary clusters within Connecting & Supporting Success, which is at minimum a difference in framing from the February 2026 webinar account, and may reflect an actual revision to the National Career Clusters Framework's structure. (source: Responsive_By_Design_August_26_FINAL.pdf; Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md)
 
+## Entry-level hiring risk in these clusters (December 2026)
+
+Two sources bear on entry-level prospects here, though neither studied these clusters as such.
+
+**How easily employers can judge applicants.** An MIT working paper ranks 23 occupation groups by how well education and job history identify an entry-level applicant's occupation. Low-ranked groups are more exposed as AI makes written applications less informative (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]):
+
+| Occupation group | Rank of 23 (1 = most legible) |
+|---|---|
+| Computer and mathematical | 7 |
+| Business and financial | 14 |
+| Management | 15 |
+| Office and administrative | 21 |
+| Sales | 22 |
+
+A good rank does not mean plentiful jobs: computing graduates have some of the highest unemployment of any major ([[ny-fed-recent-grads-labor-market]]).
+
+**Growth without administrative hiring.** Anthropic grew rapidly while staying "clerical-light": administrative functions that usually scale with a company did not (source: How employment is changing at Anthropic.md; see [[employment-at-anthropic]]). It is one unusual, AI-native firm.
+
+**For CTE (wiki inference).** Administrative and sales pathways face pressure from two directions: fewer routine tasks, and applicants who are harder to tell apart. Recognized certifications, documented work experience, and employer contacts are the signals most likely to help. Finance and computing pathways are better placed on the second point, not necessarily the first.
+
 ## What's missing
 
 Because this content is illustrative rather than measured, it does **not** yet provide:
@@ -60,3 +80,6 @@ This page should be revisited and expanded if/when Advance CTE, ERO, or another 
 - [[fostering-ai-ready-cultivating-resources]]
 - [[fostering-ai-ready-caring-communities]]
 - [[fostering-ai-ready-creating-experiencing]]
+- [[ai-hiring-signal-erosion-mit]]
+- [[employment-at-anthropic]]
+- [[entry-level-labor-market]]
