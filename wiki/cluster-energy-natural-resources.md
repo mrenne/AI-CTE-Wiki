@@ -2,7 +2,7 @@
 
 **Summary**: Energy & Natural Resources is a new cluster whose line, plant and field jobs are little exposed to AI and whose science roles score high. Forecasts link AI's data center boom to more demand for energy work, but the wiki has no measured US job data for the cluster, and more than half its occupations are shared with other clusters.
 
-**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/advance-cte/guidebook/Guidebook-National-Career-Clusters-Framework.pdf`, `raw/advance-cte/crosswalk/Full_Framework_Crosswalk.xlsx`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/PDF/DATA CENTERS AND LOCAL ECONOMIES IN THE AGE OF AI.pdf`, `raw/misc/The most in-demand jobs in North Carolina for 2027.md`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/AIEI_MU_Dec26.pdf`
+**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/advance-cte/guidebook/Guidebook-National-Career-Clusters-Framework.pdf`, `raw/advance-cte/crosswalk/Full_Framework_Crosswalk.xlsx`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/PDF/DATA CENTERS AND LOCAL ECONOMIES IN THE AGE OF AI.pdf`, `raw/misc/The most in-demand jobs in North Carolina for 2027.md`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/AIEI_MU_Dec26.pdf`, `raw/bls/Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md`
 
 **Last updated**: 2026-12-21
 
@@ -61,6 +61,7 @@
 | US projections to 2034 | Electrical and electronics engineers grow 7%, with about 17,500 openings a year. Electronics engineers earned a median $127,590 in May 2024 (source: The College Degrees Considered Safest From AI Disruption.md; see [[safest-college-degrees-forbes]]) |
 | New York Fed, recent graduates | Environmental studies majors: 6.3% unemployment, 50.5% underemployment, $50,000 median early-career pay. Earth sciences majors: 3.8%, 31.4%, $50,000. All majors: 4.2%, 39.4%, $58,000 (source: College-labor-data.xlsx; see [[ny-fed-recent-grads-labor-market]]) |
 | MIT hiring study | Construction and extraction ranks 5th of 23 job groups for "legibility" (how well applicants' education and work history predict their occupation), and installation and repair 6th (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]) |
+| BLS projections, 2023–33 (a forecast; research as of June 2024) | Electronics engineers +9.1%; electrical and electronic engineering technologists and technicians +3.0%. BLS cites demand from grid updates and electric vehicles (source: Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md; see [[bls-ai-impacts-employment-projections]]) |
 
 **How the wiki reads this.** In the wiki's sources, AI's clearest effect on this cluster is indirect. Data centers use more electricity, and that adds demand for grid and generation work (wiki inference). The evidence for that demand is forecasts and employer reports, not measured hiring. The graduate data points the other way for one degree route: environmental studies majors have 6.3% unemployment, against 4.2% for all majors in the same table (source: College-labor-data.xlsx).
 
@@ -106,3 +107,4 @@
 - [[meta-workforce-academy]]
 - [[perkins-v-and-clna]]
 - [[cte-and-ai]]
+- [[bls-ai-impacts-employment-projections]]

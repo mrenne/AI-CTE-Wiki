@@ -2,7 +2,7 @@
 
 **Summary**: Digital Technology has the wiki's strongest evidence of entry-level harm from AI, concentrated in routine coding, while security, data and AI roles grow. Almost all of that evidence is about bachelor's graduates, not CTE completers.
 
-**Sources**: `raw/advance-cte/guidebook/Guidebook-National-Career-Clusters-Framework.pdf`, `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/advance-cte/crosswalk/Full_Framework_Crosswalk.xlsx`, `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/PDF/The Broken Ladder.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`, `raw/misc/A.I. Is Slowing the Hiring of Young Workers.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`
+**Sources**: `raw/advance-cte/guidebook/Guidebook-National-Career-Clusters-Framework.pdf`, `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/advance-cte/crosswalk/Full_Framework_Crosswalk.xlsx`, `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/PDF/The Broken Ladder.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`, `raw/misc/A.I. Is Slowing the Hiring of Young Workers.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/bls/Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md`
 
 **Last updated**: 2026-12-21
 
@@ -49,6 +49,7 @@
 | Anthropic's own hiring | Junior share of technical hires fell from 27% to 9% while technical hiring grew (source: How employment is changing at Anthropic.md) |
 | Employer survey, outlook to 2032 | Web developers (−22%) and software testers (−16%) are among the fastest-declining roles. Security management (+44%) and AI specialists (+38%) are among the fastest-growing (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]) |
 | US projections to 2034 | Data science (34%) and information security (29%) are projected to grow faster than software development (15%) (source: The College Degrees Considered Safest From AI Disruption.md; see [[safest-college-degrees-forbes]]) |
+| BLS projections, 2023–33 (a forecast; research as of June 2024) | Software developers +17.9%, against 4.0% for all occupations; database architects +10.8%; database administrators +8.2%. BLS reasons that cheaper software may raise demand for it. The projection covers total jobs, not entry-level hiring (source: Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md; see [[bls-ai-impacts-employment-projections]]) |
 
 **How the wiki reads this.** The cluster is splitting (wiki inference). Routine coding, testing and web work are shrinking. Security, data and AI roles are growing. Total software employment has held up while the entry point has narrowed.
 
@@ -83,3 +84,4 @@ These are wiki inferences except where a source is cited.
 - [[jevons-paradox]]
 - [[columbia-cs-ai-disruption]]
 - [[cte-and-ai]]
+- [[bls-ai-impacts-employment-projections]]

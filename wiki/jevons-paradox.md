@@ -2,7 +2,7 @@
 
 **Summary**: Concept page for the idea that when technology makes something cheaper, total demand for it can rise rather than fall. It is the main argument in the wiki for why AI may expand rather than shrink employment in exposed occupations; this page sets out the argument, the evidence for and against it, and why demand expansion does not guarantee jobs for new entrants.
 
-**Sources**: `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/blog/Apocalypse No.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/blog/AI, jobs, and the next generation.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/misc/Goldman studied where AI is squeezing labor markets. Here's what it found.md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`
+**Sources**: `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/blog/Apocalypse No.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/blog/AI, jobs, and the next generation.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/misc/Goldman studied where AI is squeezing labor markets. Here's what it found.md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`, `raw/bls/Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md`
 
 **Last updated**: 2026-12-21
 
@@ -76,6 +76,12 @@ These are the wiki's inferences, not claims made by the sources.
 
 The WEF's 2027 survey of large employers expects generative and agentic AI to create about 19 million jobs and displace about 18 million by 2032: the largest churn of any trend, with almost no net change (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). That is the paradox's signature, large reallocation with small net effect, but the report shows reallocation does not mean easy moves: 44% of the roles closest to a declining role are themselves expected to decline.
 
+## The Official Forecaster Uses the Same Reasoning (added December 2026)
+
+The Bureau of Labor Statistics applied this logic in its 2023–33 projections. It projected 17.9% growth for software developers, reasoning that AI-driven productivity "may lower prices and increase demand for software products," and that AI systems themselves need developers. It added that productivity gains could still outweigh demand, but saw "no clear evidence" for that (source: Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md; see [[bls-ai-impacts-employment-projections]]).
+
+This is a forecast built on the paradox, not a test of it. It also concerns total employment: it says nothing about entry-level hiring, where the wiki's measured evidence for software points down ([[cluster-digital-technology]]).
+
 ## Related pages
 
 - [[bcg-ai-reshapes-jobs]]
@@ -98,3 +104,4 @@ The WEF's 2027 survey of large employers expects generative and agentic AI to cr
 - [[ny-fed-recent-grads-labor-market]]
 - [[wef-future-of-jobs-2027]]
 - [[fewer-rungs-new-bridges-burning-glass]]
+- [[bls-ai-impacts-employment-projections]]

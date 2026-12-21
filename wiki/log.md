@@ -1532,3 +1532,22 @@ Both report opinions and advice. Neither has new data.
 **Flagged, not resolved**: which of the two duplicated tables is correct; paramedics are listed under Public Service & Safety in the Caring for Communities report but mapped only to Healthcare & Human Services in the crosswalk; several ranks on the new pages are wiki counts from the order of a figure and are labeled as such.
 
 **Total pages created**: 11 | **Total pages updated**: 14 (plus index and README)
+
+---
+
+## 2026-12-21 — Ingest: BLS Monthly Labor Review, "Incorporating AI impacts in BLS employment projections"
+
+**Source**: `raw/bls/Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md` — Machovec, Rieley and Rolen, *Monthly Labor Review*, February 2025. Clipped by the user. The clip contains the article text twice and has no author or date in its header; details were taken from the article's citation line.
+
+**Page created**: `wiki/bls-ai-impacts-employment-projections.md`
+
+**Pages updated**: nine cluster pages each gained a row in the jobs table (digital-technology, financial-services, public-service-safety, marketing-sales, supply-chain-transportation, healthcare-human-services, construction, advanced-manufacturing, energy-natural-resources), with occupations matched to clusters through the Advance CTE crosswalk; bcg-ai-reshapes-jobs; jevons-paradox; entry-level-labor-market; career-clusters-overview; index; README counts.
+
+**Flagged, not resolved**:
+- BLS calls financial and investment analysts "more protected" and projects growth; BCG names certain financial-analyst roles as "Substituted".
+- BLS's projected 5.0% decline for customer service representatives is milder than declines already measured in the wiki.
+- The article uses the 2023–33 projections. BLS's website listed 2025–35 projections on 2026-12-21; those are not in the wiki.
+
+**Not done**: the five BLS data files approved for download could not be fetched. bls.gov refused automated retrieval with an "Access Denied" page, and no workaround was attempted. Five empty folders under `raw/bls/` are ready if the user downloads the files.
+
+**Total pages created**: 1 | **Total pages updated**: 13 (plus index and README)

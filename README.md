@@ -16,7 +16,7 @@ The human curates sources and asks questions. Claude handles the work that cause
 
 ## What the research actually shows
 
-Seventy-eight source documents ingested so far (77 distinct works, with the Canaries paper in two versions), producing 114 interlinked wiki pages. Three further files in `raw/` are not counted: an unreadable web-clipper capture of the Department of Labor AI literacy framework (the framework itself is ingested from its PDF), a WalkMe press kit that was skipped, and a duplicate copy of the Census paper. The picture that emerges is more nuanced — and more actionable — than either the AI-will-take-all-jobs or AI-changes-nothing narratives.
+Seventy-nine source documents ingested so far (78 distinct works, with the Canaries paper in two versions), producing 115 interlinked wiki pages. Three further files in `raw/` are not counted: an unreadable web-clipper capture of the Department of Labor AI literacy framework (the framework itself is ingested from its PDF), a WalkMe press kit that was skipped, and a duplicate copy of the Census paper. The picture that emerges is more nuanced — and more actionable — than either the AI-will-take-all-jobs or AI-changes-nothing narratives.
 
 ### On learning and cognition
 

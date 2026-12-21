@@ -2,7 +2,7 @@
 
 **Summary**: BCG Henderson Institute (April 2026) provides the most granular occupational taxonomy of AI's labor market impact to date — a six-segment framework applied to 165 million US jobs — finding that 50–55% of roles will be substantially reshaped within 2–3 years, while only 10–15% face elimination in 4–5 years.
 
-**Sources**: `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
+**Sources**: `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/bls/Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md`
 
 **Last updated**: 2026-12-21
 
@@ -112,6 +112,12 @@ Earlier versions of this page gave example occupations for each segment that BCG
 
 The wiki's argument that hands-on CTE occupations sit in the two lower-automation segments is an inference from BCG's definitions. Pages that stated it as a BCG finding were corrected on the same date: [[ai-labor-disruption-segments]], [[cte-and-ai]], [[cluster-construction]] and [[cluster-healthcare-human-services]].
 
+## A Disagreement With BLS on Financial Analysts (added December 2026)
+
+⚠ BCG names certain financial-analyst roles as "Substituted": the volume of analysis is tied to reporting cycles and mandates, so productivity gains reduce the number of analysts needed (source: ai-will-reshape-more-jobs-than-it-replaces.pdf). The Bureau of Labor Statistics reads the same occupation differently. It calls financial and investment analysts "more protected," because final investment decisions stay with people, and projected 9.5% growth for 2023–33 (source: Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md; see [[bls-ai-impacts-employment-projections]]).
+
+The two may be describing different parts of the occupation: BCG says "certain" roles, and BLS notes that tolerance for automation varies by employer. Both are forecasts, and the wiki has no measured data that settles it.
+
 ## Related pages
 
 - [[ai-labor-disruption-segments]]
@@ -129,3 +135,4 @@ The wiki's argument that hands-on CTE occupations sit in the two lower-automatio
 - [[employment-at-anthropic]]
 - [[jevons-paradox]]
 - [[wef-future-of-jobs-2027]]
+- [[bls-ai-impacts-employment-projections]]

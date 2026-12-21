@@ -2,7 +2,7 @@
 
 **Summary**: This cluster combines highly exposed legal and office work with hands-on protective work that scores well below average. Job evidence is thin: employers expect postal and legal support roles to shrink, and the wiki has nothing on police, fire, corrections or military jobs.
 
-**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/advance-cte/guidebook/Guidebook-National-Career-Clusters-Framework.pdf`, `raw/advance-cte/crosswalk/Full_Framework_Crosswalk.xlsx`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/AIEI_MU_Dec26.pdf`
+**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/advance-cte/guidebook/Guidebook-National-Career-Clusters-Framework.pdf`, `raw/advance-cte/crosswalk/Full_Framework_Crosswalk.xlsx`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/AIEI_MU_Dec26.pdf`, `raw/bls/Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md`
 
 **Last updated**: 2026-12-21
 
@@ -59,6 +59,7 @@ The crosswalk places paramedics and emergency medical technicians in Healthcare 
 | New York Fed, recent graduates | Criminal justice majors: 3.6% unemployment, but the highest underemployment of 73 majors (65.8%) and $50,000 early-career median pay. Public policy and law majors: 2.2%, 45.5% and $55,000 (source: College-labor-data.xlsx; see [[ny-fed-recent-grads-labor-market]]) |
 | Census study of graduates | After ChatGPT's release, employment in the first quarter after graduation fell about 2 percentage points for majors in exposure tenths 7 and 8, which include political science and public policy. The figure is for the whole group, not for those majors alone (source: Gradiating into Disruption.pdf) |
 | MIT hiring study | Legal ranks 3rd and military 4th of 23 job groups for "legibility" (how well applicants' education and work history predict their occupation). Protective service ranks 9th, a wiki count from the paper's figure (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]) |
+| BLS projections, 2023–33 (a forecast; research as of June 2024) | Lawyers +5.2%; paralegals and legal assistants +1.2%, the legal occupation BLS expects AI to affect most; the legal services industry +1.6%, against 4.0% for all occupations; budget analysts +3.9% (source: Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md; see [[bls-ai-impacts-employment-projections]]) |
 
 **How the wiki reads this.** There are two stories in this cluster. For legal and clerical work, early signs point to fewer junior and support roles. For hands-on protective work, exposure scores are low and the wiki has no job evidence at all (wiki inference).
 
@@ -103,3 +104,4 @@ The crosswalk places paramedics and emergency medical technicians in Healthcare 
 - [[entry-level-labor-market]]
 - [[perkins-v-and-clna]]
 - [[cte-and-ai]]
+- [[bls-ai-impacts-employment-projections]]

@@ -2,7 +2,7 @@
 
 **Summary**: The hub for the wiki's cluster-by-cluster evidence on how AI is affecting careers. Three pilot cluster pages exist; the other eleven clusters have only grouping-level exposure scores or nothing measured.
 
-**Sources**: `raw/PDF/Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`, `raw/blog/3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md`, `raw/blog/AI Changes the Game for CTE - National School Boards Association.md`, `raw/advance-cte/crosswalk/Full_Framework_Crosswalk.xlsx`
+**Sources**: `raw/PDF/Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`, `raw/blog/3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md`, `raw/blog/AI Changes the Game for CTE - National School Boards Association.md`, `raw/advance-cte/crosswalk/Full_Framework_Crosswalk.xlsx`, `raw/bls/Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md`
 
 **Last updated**: 2026-12-21
 
@@ -93,6 +93,10 @@ None of these is in the wiki yet. They are plans, not findings.
 | CTE enrollment and credentials by cluster | Federal Perkins data; Advance CTE's employer-requested credentials dashboard |
 | Thin clusters | One or two industry studies each for supply chain, hospitality, agriculture, public safety and manufacturing |
 
+**A caution before using BLS projections.** BLS says its projection methods assume gradual change and "are not designed to capture extremely rapid technological change" (source: Incorporating AI impacts in BLS employment projections_ occupational case studies _ Monthly Labor Review _ U.S. Bureau of Labor Statistics.md; see [[bls-ai-impacts-employment-projections]]). On this wiki's scale a projection is weak evidence about AI's effect. The same files are still the best source for each occupation's size, pay and usual entry education, which are measurements.
+
+**Status (2026-12-21).** Five BLS files were identified as the first set: the 2025–35 occupational projections, the education tables, the May 2025 national wage file, the 2025 table of employment by occupation and age, and a code crosswalk. None is in the wiki yet.
+
 ## Open decisions
 
 - **Which occupations to report.** Clusters include lawyers and engineers alongside aides and trades. The plan is to report each cluster twice: all occupations, and those reachable without a bachelor's degree. This needs the education-level data above.
@@ -122,3 +126,4 @@ None of these is in the wiki yet. They are plans, not findings.
 - [[cluster-financial-services]]
 - [[cluster-management-entrepreneurship]]
 - [[cluster-marketing-sales]]
+- [[bls-ai-impacts-employment-projections]]
