@@ -2,6 +2,8 @@
 
 A personal knowledge base on generative AI and its impact on K–12 education, with a specific focus on Career and Technical Education (CTE). Built and maintained using [Andrej Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
 
+**Key findings on one page:** [AI and Careers: Evidence for Career and Technical Education](https://mrenne.github.io/AI-CTE-Wiki/)
+
 ---
 
 ## How this wiki works
@@ -117,6 +119,7 @@ raw/        ← Source documents (immutable — never modified)
 wiki/       ← LLM-maintained markdown pages
   index.md  ← Full table of contents
   log.md    ← Append-only record of all ingestions and changes
+docs/       ← One-page summary of key findings, published with GitHub Pages
 CLAUDE.md   ← LLM instructions: page format, ingest workflow, citation rules
 ```
 

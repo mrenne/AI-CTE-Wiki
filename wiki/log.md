@@ -1493,3 +1493,18 @@ Both report opinions and advice. Neither has new data.
 - The Atlanta school example is mostly augmented and virtual reality, with a small stated role for AI.
 
 **Total pages created**: 2 | **Total pages updated**: 11 (plus index and README)
+
+---
+
+## 2026-12-21 — Publish: one-page summary of key findings (GitHub Pages)
+
+**What**: `docs/index.html`, a single static page titled "AI and Careers: Evidence for Career and Technical Education", published at https://mrenne.github.io/AI-CTE-Wiki/ from the `master` branch, `/docs` folder.
+
+**Content**: six findings drawn from the wiki, each with a note on how strong the evidence is and links to the original publications, plus a "What CTE programs can do now" section of wiki inferences. The page carries a short AI disclosure and links back to `wiki/index.md`. It does not yet cover the Career Cluster pages.
+
+**Approved by the user** before publishing (title, tone and suggestions).
+
+**Other changes**: README links to the page and lists `docs/` in the repository structure.
+
+**Maintenance note**: the page is not generated from the wiki. When a finding it cites is corrected in the wiki, the page must be updated by hand.
+
