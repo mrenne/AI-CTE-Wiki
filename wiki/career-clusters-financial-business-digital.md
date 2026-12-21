@@ -2,9 +2,9 @@
 
 **Summary**: The wiki's first coverage of the Financial Services, Management & Entrepreneurship, Marketing & Sales, and Digital Technology Career Clusters — the "Investing in the Future" and "Connecting & Supporting Success" groupings not yet reached by the quantitative Fostering AI-Ready CTE Pipelines series.
 
-**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/blog/How employment is changing at Anthropic.md`
+**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/A.I. Is Slowing the Hiring of Young Workers.md`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`
 
-**Last updated**: 2026-12-18
+**Last updated**: 2026-12-21
 
 ---
 
@@ -42,7 +42,7 @@ Note the naming tension with [[cte-and-ai]]'s prior description of Digital Techn
 
 ## Entry-level hiring risk in these clusters (December 2026)
 
-Two sources bear on entry-level prospects here, though neither studied these clusters as such.
+Several sources bear on entry-level prospects here, though none studied these clusters as such.
 
 **How easily employers can judge applicants.** An MIT working paper ranks 23 occupation groups by how well education and job history identify an entry-level applicant's occupation. Low-ranked groups are more exposed as AI makes written applications less informative (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]):
 
@@ -57,6 +57,10 @@ Two sources bear on entry-level prospects here, though neither studied these clu
 A good rank does not mean plentiful jobs: computing graduates have some of the highest unemployment of any major ([[ny-fed-recent-grads-labor-market]]).
 
 **Growth without administrative hiring.** Anthropic grew rapidly while staying "clerical-light": administrative functions that usually scale with a company did not (source: How employment is changing at Anthropic.md; see [[employment-at-anthropic]]). It is one unusual, AI-native firm.
+
+**Which jobs are growing.** Between 2023 and 2025, office and administrative support lost 780,000 jobs while management, business and financial jobs grew by more than a million. Computer programmers fell 12.5% a year while data scientists rose 16.7% (source: 6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf; see [[fewer-rungs-new-bridges-burning-glass]]). These cover all workers, not only new entrants.
+
+**Coding roles.** A study reported by the *New York Times* found technical hiring fell 29% at firms adopting AI coding tools, mostly in entry-level coding jobs, with less effect on roles that mix coding with other tasks (source: A.I. Is Slowing the Hiring of Young Workers.md; see [[nyt-ai-slowing-young-worker-hiring]]).
 
 **For CTE (wiki inference).** Administrative and sales pathways face pressure from two directions: fewer routine tasks, and applicants who are harder to tell apart. Recognized certifications, documented work experience, and employer contacts are the signals most likely to help. Finance and computing pathways are better placed on the second point, not necessarily the first.
 
@@ -83,3 +87,5 @@ This page should be revisited and expanded if/when Advance CTE, ERO, or another 
 - [[ai-hiring-signal-erosion-mit]]
 - [[employment-at-anthropic]]
 - [[entry-level-labor-market]]
+- [[nyt-ai-slowing-young-worker-hiring]]
+- [[fewer-rungs-new-bridges-burning-glass]]

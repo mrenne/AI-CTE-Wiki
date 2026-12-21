@@ -2,9 +2,9 @@
 
 **Summary**: An Ars Technica report (September 2026) on a CESifo working paper (Fairlie & Wu) finding that summer 2026 unemployment among recent US college graduates, 7.3%, was within the normal 2022–2024 range and not significantly different from non-college peers, older graduates, or less AI-exposed groups. It is the wiki's clearest counter-signal to the entry-level disruption thesis, though it measures unemployment, a different outcome from the studies it appears to contradict.
 
-**Sources**: `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/misc/The Labor Market for Recent College Graduates.md`
+**Sources**: `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/PDF/ec 202626 Job Finding and Unemployment in the Age of AI.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-21
 
 ---
 
@@ -61,6 +61,10 @@ On its face this conflicts with [[canaries-coal-mine-brynjolfsson]] (19% employm
 
 [[goldman-ai-displacement-cyclical]] offers a reason recent-graduate unemployment could stay normal even if AI is reducing labor demand. Historically, "automation-related labor disruption is limited when the overall economy is healthy but accelerates during cyclical slowdowns," and Goldman attributes the limited impact so far partly to the economy's resilience in 2026 (source: AI could displace one in 11 workers, Goldman says, but the layoffs ar….md). If so, the CESifo authors' caution that later graduating classes "might be more affected" could depend as much on the business cycle as on rising AI use.
 
+## A Conflicting Result from the Cleveland Fed (December 2026)
+
+**⚠ Contradiction.** A Cleveland Fed study finds unemployment rose about 2 points more in the most AI-exposed occupations than in the least for workers aged 23–30 (source: ec 202626 Job Finding and Unemployment in the Age of AI.pdf; see [[cleveland-fed-job-finding-ai]]). This page's source found no significant difference by exposure. Both use the Current Population Survey, but the Cleveland study compares with 2015–2019, includes workers without degrees, and leaves out first-time job seekers. The wiki does not resolve the difference.
+
 ---
 
 ## Related pages
@@ -77,3 +81,4 @@ On its face this conflicts with [[canaries-coal-mine-brynjolfsson]] (19% employm
 - [[goldman-ai-displacement-cyclical]]
 - [[education-to-workforce-data-systems]]
 - [[ny-fed-recent-grads-labor-market]]
+- [[cleveland-fed-job-finding-ai]]

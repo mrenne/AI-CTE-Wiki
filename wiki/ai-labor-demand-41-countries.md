@@ -2,9 +2,9 @@
 
 **Summary**: A September 2026 working paper (Chandar & Klein Teeselink, Stanford/King's College London) that measures actual company AI adoption from 1.25 billion job postings and 154 million employment records across 41 countries. Adopting firms shift their workforce from juniors to seniors: the junior share falls 1.9 points, driven mainly by 6.7% senior growth rather than junior cuts. The shift appears in 23 of 31 countries, with no significant fall in total employment anywhere. AI so far *recomposes* workforces more than it *resizes* them.
 
-**Sources**: `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`
+**Sources**: `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/A.I. Is Slowing the Hiring of Young Workers.md`
 
-**Last updated**: 2026-10-18
+**Last updated**: 2026-12-21
 
 ---
 
@@ -129,6 +129,10 @@ The core result holds across many checks (source: HowDoesAIChangeLaborDemand.pdf
 
 [[employment-at-anthropic]] shows the same seniority shift inside one heavy AI adopter, at a much steeper rate: the junior share of technical hires fell from 27% to 9% while technical hiring still grew in absolute terms (source: How employment is changing at Anthropic.md). It also documents the "labor expanding" channel this paper's model describes. Non-engineers took up coding (agent coding sessions rose from 2 to 90 a month), and a writing team moved into prompting and model evaluation (source: How employment is changing at Anthropic.md). It is a single, interested case study, not a matched comparison.
 
+## Another Adoption-Based Study (December 2026)
+
+Raymond and Dillon, as reported by the *New York Times*, also measure actual adoption. Across more than 5,000 multinationals, technical hiring fell 29% after firms adopted AI coding tools, mostly at entry level, with no fall in senior hiring (source: A.I. Is Slowing the Hiring of Young Workers.md; see [[nyt-ai-slowing-young-worker-hiring]]). Both studies find juniors losing ground relative to seniors. The figures are not comparable: one covers hiring for technical roles, the other the junior share of all employment. The wiki has not reviewed the Raymond and Dillon paper itself.
+
 ---
 
 ## Related pages
@@ -147,3 +151,4 @@ The core result holds across many checks (source: HowDoesAIChangeLaborDemand.pdf
 - [[fostering-ai-ready-building-moving]]
 - [[work-based-learning]]
 - [[employment-at-anthropic]]
+- [[nyt-ai-slowing-young-worker-hiring]]

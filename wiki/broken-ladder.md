@@ -2,9 +2,9 @@
 
 **Summary**: A May 2026 working paper (Lambert & Schindler, Warwick/LSE and Ellison Institute Oxford) arguing that the widely cited decline in early-career hiring has been misattributed to generative AI — and that work-from-home adoption is the more robust predictor once both shocks are estimated jointly.
 
-**Sources**: `raw/PDF/The Broken Ladder.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/misc/Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`
+**Sources**: `raw/PDF/The Broken Ladder.pdf`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/misc/Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/misc/A.I. Is Slowing the Hiring of Young Workers.md`, `raw/PDF/ec 202626 Job Finding and Unemployment in the Age of AI.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`
 
-**Last updated**: 2026-12-18
+**Last updated**: 2026-12-21
 
 ---
 
@@ -192,6 +192,10 @@ This makes Census LEHD data the **second independent dataset**, after ADP, in wh
 
 An MIT working paper attributes about one-fifth of the relative entry-level hiring decline to neither remote work nor task automation, but to AI making applications less informative. Its measure of exposure is unrelated to remote-work exposure, and its results hold when remote work and AI exposure are both controlled for (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]). It does not settle this page's debate: it adds a separate cause and leaves most of the decline to others.
 
+## Opinion Shifts, but the Question Is Not Retested (December 2026)
+
+The *New York Times* reports that alternative explanations, including remote work, have become less convincing on their own now that most workers are back in the office (source: A.I. Is Slowing the Hiring of Young Workers.md; see [[nyt-ai-slowing-young-worker-hiring]]). It does not mention this paper. Two new studies do not settle the matter either: the Cleveland Fed does not test remote work (source: ec 202626 Job Finding and Unemployment in the Age of AI.pdf; see [[cleveland-fed-job-finding-ai]]), and Burning Glass says its data cannot separate AI from it (source: 6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf; see [[fewer-rungs-new-bridges-burning-glass]]).
+
 ## Related pages
 
 - [[anthropic-labor-market-index]]
@@ -216,3 +220,6 @@ An MIT working paper attributes about one-fifth of the relative entry-level hiri
 - [[ai-labor-demand-41-countries]]
 - [[ny-fed-recent-grads-labor-market]]
 - [[ai-hiring-signal-erosion-mit]]
+- [[nyt-ai-slowing-young-worker-hiring]]
+- [[cleveland-fed-job-finding-ai]]
+- [[fewer-rungs-new-bridges-burning-glass]]

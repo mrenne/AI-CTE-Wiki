@@ -1331,3 +1331,26 @@ Added inline `(source: filename)` citations to the 13 pages that relied only on 
 5. `wiki/labor-market-polarization.md` — Outdated "eight sources" count removed
 
 **Total pages updated**: 5
+
+---
+
+## 2026-12-21 — Ingestion (3 sources): NYT, Cleveland Fed, Burning Glass
+
+**Sources ingested**:
+- `raw/misc/A.I. Is Slowing the Hiring of Young Workers.md` — Casselman & Ember, *New York Times*, December 21, 2026
+- `raw/PDF/ec 202626 Job Finding and Unemployment in the Age of AI.pdf` — Cline & Kaymak, Cleveland Fed *Economic Commentary* 2026-26
+- `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf` — Carr et al., *Fewer Rungs, New Bridges*, Burning Glass Institute and RAISE US, November 2026
+
+The two PDFs were read in full as text; figures shown only in charts were not extracted.
+
+**Not ingested**: `raw/PDF/CES-WP-26-56.pdf` — byte-identical copy of `raw/PDF/Gradiating into Disruption.pdf`, already ingested. Not counted as a source.
+
+**Not available**: Raymond & Dillon (November 2026), cited secondhand from the *Times* and labeled as such.
+
+**Pages created**: `wiki/nyt-ai-slowing-young-worker-hiring.md`, `wiki/cleveland-fed-job-finding-ai.md`, `wiki/fewer-rungs-new-bridges-burning-glass.md`
+
+**Pages updated**: entry-level-labor-market (three evidence rows, now twenty; cause, magnitude and December section), cte-and-ai, work-based-learning, career-clusters-financial-business-digital, cesifo-recent-grads-unemployment, anthropic-labor-market-index, broken-ladder, ai-labor-demand-41-countries, no-country-young-grads-burning-glass, labor-market-polarization; `wiki/index.md`; `README.md`
+
+**Contradictions flagged**: Cleveland Fed vs. CESifo and Anthropic on unemployment; Burning Glass developer growth vs. declines for young workers in exposed jobs
+
+**Total pages created**: 3 | **Total pages updated**: 10

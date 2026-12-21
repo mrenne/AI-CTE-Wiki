@@ -2,9 +2,9 @@
 
 **Summary**: A July 2025 Burning Glass Institute report arguing that the bachelor's degree is failing to deliver access to professional work for young graduates, driven by four interlocking forces — AI's "Expertise Upheaval," post-pandemic lean staffing, employer risk aversion, and a growing "Graduate Glut." An early, descriptive framing piece that predates most of the wiki's causal labor-market evidence.
 
-**Sources**: `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`
+**Sources**: `raw/PDF/No+Country+for+Young+Grads+V_Final7.29.25+(1).pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-21
 
 ---
 
@@ -90,6 +90,13 @@ This report's 52% underemployment figure (Class of 2023, one year after graduati
 
 **The 30-year-low finding, confirmed.** The NY Fed's data file shows recent graduates' unemployment advantage over young workers generally at 1.75 points in 2026, the smallest annual gap since its series begins in 1990 (4.3 points in 1990, 2.6 in 2019) (source: College-labor-data.xlsx; see [[ny-fed-recent-grads-labor-market]]). Its underemployment series also gives long-run context: today's 42.5% is up sharply since late 2024 but below the 2005–2015 level of about 45% (source: College-labor-data.xlsx).
 
+## The Follow-Up Report (November 2026)
+
+The institute's next report, with RAISE US, updates this one (source: 6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf; see [[fewer-rungs-new-bridges-burning-glass]]):
+- **Growth without hiring continues.** White-collar industries are about 1.5 million jobs below their 2005–2019 trend while output keeps rising.
+- **Layoffs are near normal** in those industries. This page's report stressed rising layoff rates for young graduates; the follow-up puts the weight on missing hiring.
+- **The entry-level decline is concentrated** in industries using AI heavily; the overall share of entry-level postings is nearly flat.
+
 ---
 
 ## Related pages
@@ -109,3 +116,4 @@ This report's 52% underemployment figure (Class of 2023, one year after graduati
 - [[entry-level-labor-market]]
 - [[work-based-learning]]
 - [[ny-fed-recent-grads-labor-market]]
+- [[fewer-rungs-new-bridges-burning-glass]]
