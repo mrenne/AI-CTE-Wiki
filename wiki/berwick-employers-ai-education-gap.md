@@ -4,7 +4,7 @@
 
 **Sources**: `raw/misc/Employers step in to fill the AI education gap.md`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-21
 
 ---
 
@@ -22,7 +22,7 @@ The UK government's **Milburn Review** interim report (published the month befor
 
 > "There are fewer entry-level roles than there were, while competition for them has intensified. Meanwhile, 'artificial intelligence and automation are likely to add further pressure to the entry-level labour market'."
 
-The Milburn Review is the UK government's official confirmation of what the research in this wiki has established empirically ([[broken-ladder]], [[anthropic-labor-market-index]], [[stanford-del-ai-economic-indicators]]): the entry-level labour market is under pressure, and AI is an explicitly named driver. This is the first government-sourced statement in the wiki naming AI as an entry-level labour market risk factor. (source: Employers step in to fill the AI education gap.md)
+The review agrees with research in this wiki that entry-level hiring has weakened ([[broken-ladder]], [[anthropic-labor-market-index]], [[stanford-del-ai-economic-indicators]]). On AI it is forward-looking: AI is "likely to add further pressure," which is not a finding that AI caused the decline so far. The cause is contested, and [[broken-ladder]] mainly blames remote work (see [[entry-level-labor-market]]). When ingested, this was the first government-sourced statement in the wiki naming AI as an entry-level risk. (source: Employers step in to fill the AI education gap.md)
 
 The article's diagnosis: "There's currently a lag between what's needed by employers and what the education system provides." School and university curricula cannot update fast enough to match the pace of AI capability change.
 
@@ -92,7 +92,7 @@ Other free AI training resources mentioned: Anthropic Academy, Google AI Pro stu
 | K-12 AI policy gap leaves students without AI literacy frameworks ([[stanford-ai-index-education-2026]]) | Employer response is the early-stage market response to the gap; still in infancy; IBM and Google are early movers |
 | AI literacy differs by level — prompt engineering is baseline ([[ai-mastery-continuum]]) | IBM explicitly names prompt engineering as the floor employers have already moved past; "beyond prompt engineering" as the quality standard |
 | Transferable skills are the human differentiator ([[transferable-skills]]) | AI certificates don't move the needle on trust, rapport, making interviewers "feel seen" — the human factor still drives hiring at the margin |
-| Entry-level labour market under pressure from AI ([[broken-ladder]], [[stanford-del-ai-economic-indicators]]) | UK government (Milburn Review) officially names AI as a driver of entry-level pressure — first government-sourced confirmation in the wiki |
+| Entry-level labour market under pressure ([[broken-ladder]], [[stanford-del-ai-economic-indicators]]); AI's role contested | UK government (Milburn Review) reports fewer entry-level roles and expects AI to add further pressure; it does not say AI caused the decline |
 | Employer-aligned CTE design ([[applied-co-intelligence-model]], [[cte-futures-aci-webinar]]) | IBM model: partner with educational and non-profit institutions; skills teachers; provide hands-on access — consistent with ACI employer partnership logic |
 
 ---

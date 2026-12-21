@@ -191,30 +191,32 @@ This is a practitioner-level observation rather than published research, but it 
 
 ## The Canaries Dashboard: Live Employment Data Through April 2026
 
-Stanford Digital Economy Lab's Canaries Dashboard ([[stanford-del-ai-economic-indicators]], Brynjolfsson et al., June 2026) provides the most current and largest-sample corroboration of the early-career divergence finding — and introduces the most important new mechanism-level result in the wiki's labor market analysis.
+Stanford Digital Economy Lab's Canaries Dashboard ([[stanford-del-ai-economic-indicators]], Brynjolfsson et al., June 2026) corroborates the early-career divergence finding and adds evidence on how the type of AI use matters. Monthly updates now run through November 2026, and larger datasets have since been added to the wiki ([[ai-labor-demand-41-countries]], [[graduating-into-disruption-census]]).
 
 **Scale**: 25,000 firms, 4.6 million workers, 730+ occupations, live ADP payroll data through April 2026.
 
-**Quantified divergence** (annual rate since ChatGPT, November 2022):
+**Quantified divergence** (average annual rate, November 2022 to April 2026):
 - Early-career (22–25), most AI-exposed: **−3.8%/year**
 - Early-career (22–25), least AI-exposed: **+2.0%/year**
 
 **YoY as of April 2026** (most vs. least exposed, early-career):
 - Most exposed: −4.2% / Least exposed: −1.7%
 
-The aggregate (all-ages) divergence is modest (−0.2% vs. +0.1% YoY). The early-career divergence is the signal — and it has been compounding for over three years.
+**YoY as of November 2026**: −4.2% / −1.3% (source: AIEI_RN01_Jun26.pdf; AIEI_MU_Dec26.pdf). Both groups are now shrinking year over year, so the +2.0% average is not current growth.
+
+The aggregate (all-ages) divergence is modest (−0.2% vs. +0.1% YoY). The early-career divergence is the signal.
 
 **The automation/augmentation finding — the key new result**: Decomposing AI usage at the occupation level using the Anthropic Economic Index:
-- **Automation ratio** (AI replaces worker involvement): clear *negative* correlation with early-career employment — more automation → worse outcomes
+- **Automation ratio** (AI replaces worker involvement): "declines or more muted increases" in early-career employment
 - **Augmentation ratio** (AI assists workers who remain in the loop): *no clear relationship* with employment trends
 
-The mechanism the debate has been missing: it is not AI exposure per se that matters for labor market outcomes. It is whether the AI in an occupation is automating tasks or augmenting workers. Automation displaces; augmentation does not. (source: AIEI_RN01_Jun26.pdf)
+This suggests that whether AI automates tasks or assists workers may matter more than exposure alone. It is a correlation; the authors say only that usage type "could influence" labor market effects. (source: AIEI_RN01_Jun26.pdf)
 
 **Occupation examples (named, live 2026 data)**:
 - Declining: early-career software developers; customer service representatives
 - Growing: home health aides (least AI-exposed, youngest workers)
 
-**Macroeconomic Takeoff Tracker** (12 indicators, May 2026): 7 neutral, 3 mild, 2 strong evidence. TFP growth is neutral — no break from recent levels. Capital share is rising (strong evidence). The overall verdict: "We do not see decisive evidence of takeoff in these indicators." The early-career divergence in the Canaries Dashboard is real and compounding; the aggregate productivity transformation is not yet visible in macro data. (source: AIEI_RN01_Jun26.pdf)
+**Macroeconomic Takeoff Tracker** (12 indicators, May 2026): 7 neutral, 3 mild, 2 strong evidence. TFP growth is neutral — no break from recent levels. Capital share is rising (strong evidence). The overall verdict: "We do not see decisive evidence of takeoff in these indicators." The early-career divergence in the Canaries Dashboard persists; the aggregate productivity transformation is not yet visible in macro data. (source: AIEI_RN01_Jun26.pdf)
 
 **Implications for the WFH confound debate**: Lambert & Schindler ([[broken-ladder]]) use total AI exposure measures that conflate automation and augmentation. The Canaries Dashboard's decomposition is a mechanism handle the WFH confound critique does not directly address — it is possible that the employment-contracting occupations are the automation-heavy ones specifically, independent of WFH exposure.
 

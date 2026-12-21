@@ -4,7 +4,7 @@
 
 **Sources**: `raw/blog/AI is making you faster AND slower, better AND worse at your job.md`, `raw/blog/How employment is changing at Anthropic.md`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-21
 
 ---
 
@@ -87,7 +87,7 @@ The most strategic finding in this source, drawn directly from Demirer et al.:
 
 For L&D and educational AI, this reframes the entire deployment question. The move is not "generate more content, faster" — that's pouring water into the widest part of a funnel that narrows to nothing. The move is to aim AI at the higher layers, nearer to behaviour change: diagnosis, feedback, coaching, reinforcement, application support.
 
-This principle directly validates [[building-ai-companions]]' architectural argument: prompt-level guardrails on a general-purpose content generator enter low in the chain and drain their gains through every human review stage. A purpose-built learning AI (metacognitive calibration, adaptive learner modeling, Socratic scaffolding) enters high — at the stages where behavior change actually lives. (source: AI is making you faster AND slower, better AND worse at your job.md)
+By analogy (it comes from coding data, not learning data), this principle supports [[building-ai-companions]]' architectural argument: prompt-level guardrails on a general-purpose content generator enter low in the chain and drain their gains through every human review stage. A purpose-built learning AI (metacognitive calibration, adaptive learner modeling, Socratic scaffolding) enters high — at the stages where behavior change actually lives. (source: AI is making you faster AND slower, better AND worse at your job.md)
 
 ---
 

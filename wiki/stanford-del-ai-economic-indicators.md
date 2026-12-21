@@ -37,22 +37,24 @@ Year-over-year employment changes as of April 2026:
 | Developing (31–34) | −1.7% YoY | — |
 | Mid-career (35–40) | +2.0% YoY | — |
 
-Annual growth rate since ChatGPT introduction (November 2022):
+Average annual growth rate from ChatGPT's introduction (November 2022) to April 2026:
 - Early-career, most exposed: **−3.8%/year**
 - Early-career, least exposed: **+2.0%/year**
 
-The aggregate (all-ages) divergence is modest. The early-career divergence is the key signal — and it has been compounding since November 2022. At −3.8%/year, the most AI-exposed early-career occupations have been contracting for over three years, while the least-exposed early-career occupations have continued to grow. (source: AIEI_RN01_Jun26.pdf)
+The aggregate (all-ages) divergence is modest. The early-career divergence is the key signal — and it has been compounding since November 2022. At −3.8%/year, the most AI-exposed early-career occupations have been contracting for over three years, while the least-exposed early-career occupations grew on average over the period. (source: AIEI_RN01_Jun26.pdf)
 
-### Finding 2: Automation Predicts Decline; Augmentation Does Not
+**The average hides a recent turn.** Year over year, early-career employment in the least exposed jobs was *down* 1.7% in April 2026 (table above) and 1.3% in November 2026 (source: AIEI_RN01_Jun26.pdf; AIEI_MU_Dec26.pdf). The +2.0% should not be read as current growth. Lower exposure has recently meant smaller losses, not gains.
+
+### Finding 2: Declines Track Automation Use, Not Augmentation
 
 The most significant new contribution of the Canaries Dashboard is decomposing AI usage at the occupation level using the **Anthropic Economic Index** (the same methodology introduced in [[anthropic-labor-market-index]]):
 
 - **Automation ratio**: the share of AI usage within an occupation that is automation-type — AI delegating tasks away from workers, reducing human involvement
 - **Augmentation ratio**: the share of AI usage that is augmentation-type — AI assisting workers who remain in the loop and exercise judgment
 
-**The finding**: occupations with higher automation ratios show a clear negative correlation with early-career employment trends — more automation usage → worse employment outcomes. Occupations with higher augmentation ratios show **no clear relationship** with employment trends.
+**The finding**: occupations with higher automation ratios show "declines or more muted increases" in early-career employment. Occupations with higher augmentation ratios show **no clear relationship** with employment trends.
 
-This is the mechanism-level insight the broader debate on AI and labor markets has been missing. It is not AI exposure per se that determines employment outcomes — it is *how* AI is used in an occupation. Automation displaces; augmentation does not. (source: AIEI_RN01_Jun26.pdf)
+This suggests that *how* AI is used in an occupation may matter more than exposure alone. It is a correlation, not proof of cause: the authors say the type of usage "could influence the labor market effects of AI" (source: AIEI_RN01_Jun26.pdf).
 
 The automation/augmentation distinction is relevant to the WFH confound debate ([[broken-ladder]]): Lambert & Schindler use total AI exposure measures, which conflate automation and augmentation usage. The Canaries Dashboard's decomposition offers a mechanism handle that pure exposure rankings cannot provide — and one the WFH confound critique does not directly address.
 
@@ -146,7 +148,7 @@ The November update is a one-page dashboard rather than a research note (source:
 
 **No economy-wide transformation yet.** GDP and productivity are growing at their usual pace. The three indicators above trend all measure capital: IT's share of business equipment, software and R&D's share of business capital, and capital's share of national income (41.7% in 2024) (source: AIEI_MU_Nov26.pdf). This matches the June note's finding of strong signals only in capital share and IP equipment investment.
 
-**A new measure of value outside GDP.** The GDP-B Surplus Observer estimates consumer value from free and low-cost AI tools, which "add little to GDP even when people value them highly" (source: AIEI_MU_Nov26.pdf). It offers one answer to why the productivity statistics look ordinary while use keeps growing ([[ai-economy-measurement-2026]]).
+**A new measure of value outside GDP.** The GDP-B Surplus Observer estimates consumer value from free and low-cost AI tools, which "add little to GDP even when people value them highly" (source: AIEI_MU_Nov26.pdf). It offers one answer to why the productivity statistics look ordinary even though many people use AI ([[ai-economy-measurement-2026]]).
 
 **A change from the June note.** The June note described "some recent reversals in *workplace* AI adoption" (source: AIEI_RN01_Jun26.pdf). The November update shows steady growth in work use: 35% a year earlier, 43% three months earlier, 45% in May 2026 (source: AIEI_MU_Nov26.pdf). The two may describe different series; neither note reconciles them. The December update below shows the same survey falling to 40.5% in August.
 

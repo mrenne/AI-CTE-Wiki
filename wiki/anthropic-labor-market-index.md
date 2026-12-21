@@ -2,7 +2,7 @@
 
 **Summary**: An Anthropic research report (Massenkoff & McCrory, 2026) introducing *observed exposure* — a new metric combining theoretical LLM capability with actual Claude usage data — and finding no detectable unemployment impact so far, but suggestive evidence that hiring of young workers into AI-exposed occupations has slowed by 14%.
 
-**Sources**: `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/The Broken Ladder.pdf`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/PDF/ec 202626 Job Finding and Unemployment in the Age of AI.pdf`
+**Sources**: `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/The Broken Ladder.pdf`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/PDF/ec 202626 Job Finding and Unemployment in the Age of AI.pdf`, `raw/PDF/AIEI_MU_Dec26.pdf`
 
 **Last updated**: 2026-12-21
 
@@ -121,9 +121,9 @@ The Massenkoff & McCrory paper uses a different design (unemployment stocks via 
 
 ## The Canaries Dashboard: Corroboration and a Mechanism-Level Extension
 
-Stanford Digital Economy Lab's Canaries Dashboard (Brynjolfsson et al., June 2026) provides the most current and largest-sample corroboration of this paper's early-career finding — 4.6 million workers in a live ADP payroll panel — while adding a critical mechanism-level insight this paper's design cannot produce. See [[stanford-del-ai-economic-indicators]] for the full treatment.
+Stanford Digital Economy Lab's Canaries Dashboard (Brynjolfsson et al., June 2026) corroborates this paper's early-career finding with 4.6 million workers in a live ADP payroll panel, and adds evidence on type of AI use that this paper's design cannot produce. Larger datasets have since been added to the wiki ([[ai-labor-demand-41-countries]], [[graduating-into-disruption-census]]). See [[stanford-del-ai-economic-indicators]] for the full treatment.
 
-**Corroboration**: Early-career (22–25) workers in the most AI-exposed occupations are contracting at −3.8%/year since ChatGPT, while the least-exposed are growing at +2.0%/year. The pattern is directionally consistent with this paper's 14% job-finding-rate slowdown and with the Brynjolfsson/Chandar/Chen parallel finding. The live 2026 ADP data confirm the signal has not reversed.
+**Corroboration**: From ChatGPT's launch to April 2026, early-career (22–25) employment shrank 3.8% a year on average in the most AI-exposed occupations and grew 2.0% a year in the least exposed. Year over year, both are now falling: −4.2% and −1.3% in November 2026 (source: AIEI_RN01_Jun26.pdf; AIEI_MU_Dec26.pdf). The pattern is directionally consistent with this paper's 14% job-finding-rate slowdown and with the Brynjolfsson/Chandar/Chen parallel finding. The signal has not reversed.
 
 **The mechanism extension**: The Canaries Dashboard decomposes AI usage at the occupation level using the Anthropic Economic Index (the same source underlying this paper's observed-exposure measure). The finding: occupations with higher **automation**-type AI usage show a clear negative correlation with early-career employment; occupations with higher **augmentation**-type usage show **no relationship**. This is the mechanism the observed-exposure measure cannot distinguish — it matters not just which occupations AI touches, but whether AI is replacing workers' tasks or assisting workers who remain in the loop.
 

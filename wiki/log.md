@@ -1410,3 +1410,21 @@ The wiki had treated Hardman's "Zone 2 / Zone 3" reading of Wang & Zhang (2026) 
 **Flagged**: Stanford changes past figures between updates without comment. This may explain the April 2026 mismatch but does not settle it
 
 **Total pages created**: 0 | **Total pages updated**: 8
+
+---
+
+## 2026-12-21 — Lint fixes (items 1-9)
+
+1. **Correction**: +2.0% a year for young workers in low-exposure jobs is an average from late 2022 to April 2026, not current growth. Year over year they fell 1.7% (April 2026) and 1.3% (November 2026). Fixed in README, index, cte-and-ai, entry-level-labor-market, labor-market-polarization, anthropic-labor-market-index, broken-ladder and stanford-del-ai-economic-indicators
+2. **Correction**: "Automation displaces; augmentation does not" restated as a correlation, matching Stanford's wording
+3. entry-level-labor-market: "every" source finds the decline changed to "most," naming CESifo as the exception
+4. entry-level-labor-market: notes that one of the two replications is by the Canaries authors
+5. berwick-employers-ai-education-gap: the Milburn Review expects AI to add pressure; it does not confirm AI as a cause
+6. building-ai-companions and hardman-ai-faster-slower: coding-productivity evidence relabeled as an analogy, not validation
+7. entry-level-labor-market: "The Decline Deepens" heading renamed
+8. entry-level-labor-market: post-ChatGPT data span corrected from under three years to about four
+9. Outdated "most current and largest" and "use keeps growing" wording removed. broken-ladder: wrong "three-plus years since" its study period corrected
+
+**Not done**: possible link between token-cost limits and falling work use; four older pages; four files with a byte-order mark
+
+**Total pages updated**: 9
