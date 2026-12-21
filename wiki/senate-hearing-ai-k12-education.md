@@ -2,7 +2,7 @@
 
 **Summary**: A June 2026 Senate subcommittee hearing on AI in K-12 education, with testimony from Joshua Jones (QuantHub), Erin Mote (InnovateEDU) and Delaware education secretary Cindy Marten. It covered cognitive surrender, the lack of long-term causal research, and state policy models in Delaware and Alabama.
 
-**Sources**: `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md` (C-SPAN, event date June 16, 2026; auto-generated closed-captioning transcript), `raw/PDF/One Click Away.pdf`
+**Sources**: `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md` (C-SPAN, event date June 16, 2026; auto-generated closed-captioning transcript), `raw/PDF/One Click Away.pdf`, `raw/PDF/The Evidence Base on AI in K-12 November 2026 Review.pdf`
 
 **Last updated**: 2026-12-21
 
@@ -26,7 +26,7 @@ The June 16, 2026 hearing was held by a subcommittee of the Senate Health, Educa
 
 Erin Mote, under direct questioning from Sen. Tuberville: "there is currently no high-quality causal studies on the long-term effects of A.I. on student learning, equity, or social emotional development... What we have is a number of studies that are short-term and tool based." This independently corroborates [[evidence-base-ai-k12]]'s Stanford SCALE finding (818 papers reviewed, only 20 causal, zero high-quality US K-12 student studies) — via congressional testimony rather than academic synthesis, adding a second, differently-sourced confirmation of the same evidence gap. (source: Senate Hearing on Artificial Intelligence and K-12 Education.md)
 
-**Later update (August 2026)**: Two months after this testimony, [[one-click-away-khanmigo-rct]] reported a two-year, 18-school randomized trial of an AI tutor in Tennessee public middle schools — a high-quality causal U.S. K-12 study of student learning. It does not fully contradict Mote's statement, which concerned *long-term* effects and also equity and social-emotional development; two years is still short-term by that standard. But the claim that no high-quality causal U.S. K-12 evidence exists at all is no longer accurate (source: One Click Away.pdf).
+**Later update (August 2026)**: Two months after this testimony, [[one-click-away-khanmigo-rct]] reported a two-year, 18-school randomized trial of an AI tutor in Tennessee public middle schools — a high-quality causal U.S. K-12 study of student learning. It does not fully contradict Mote's statement, which concerned *long-term* effects and also equity and social-emotional development; two years is still short-term by that standard. Stanford's November 2026 review adds five US K-12 student studies (source: The Evidence Base on AI in K-12 November 2026 Review.pdf; see [[evidence-base-ai-k12-november-2026]]). The claim that no high-quality causal U.S. K-12 evidence exists at all is no longer accurate (source: One Click Away.pdf).
 
 ### Cognitive Surrender
 
@@ -116,3 +116,4 @@ Florida was cited as a leading state example on the legislative response side, h
 - [[one-click-away-khanmigo-rct]]
 - [[ai-literacy]]
 - [[work-based-learning]]
+- [[evidence-base-ai-k12-november-2026]]

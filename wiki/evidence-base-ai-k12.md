@@ -1,12 +1,14 @@
 # The Evidence Base on AI in K–12 Education
 
-**Summary**: A 2026 systematic review by Stanford SCALE of 818 papers on AI in K–12 education — only 20 meet the bar for strong causal evidence, and zero are high-quality causal studies of student learning in U.S. K–12 settings.
+**Summary**: Stanford SCALE's March 2026 review of 818 papers on AI in K–12 education found only 20 with strong causal evidence and none on student learning in U.S. K–12 settings. A November 2026 update raises the count to 52.
 
-**Sources**: `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/misc/Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/video/New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md`, `raw/blog/AI is making you faster AND slower, better AND worse at your job.md`, `raw/blog/The _Cognitive Offloading_ Paradox.md`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`
+**Sources**: `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/misc/Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/video/New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md`, `raw/blog/AI is making you faster AND slower, better AND worse at your job.md`, `raw/blog/The _Cognitive Offloading_ Paradox.md`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/PDF/The Evidence Base on AI in K-12 November 2026 Review.pdf`
 
 **Last updated**: 2026-12-21
 
 ---
+
+**⚠ Updated in November 2026.** This page describes the March review. The update adds 32 studies, five of them student studies in US K–12 settings, and finds that educational AI tools do not always beat general chatbots (source: The Evidence Base on AI in K-12 November 2026 Review.pdf; see [[evidence-base-ai-k12-november-2026]]). Read the two pages together.
 
 ## What This Is
 
@@ -35,7 +37,11 @@ The sharpest causal finding across student-facing studies is that general-purpos
 
 **The essay recall study (Kosmyna et al., 2025)**: Writing essays with AI chatbot assistance reduced brain activity and weakened recall. In the first session, 83% (15 of 18) of AI essay writers could not quote from the essay they had just written; only 11% (2 of 18) of search-engine or no-tool users showed this failure (source: Your Brain on ChatGPT.pdf). Students *preferred* the AI experience while producing worse outcomes. The full study (see [[your-brain-on-chatgpt]]) adds an EEG neurological mechanism — LLM users showed up to 55% reduced directed neural connectivity in semantic and memory networks — and a longitudinal finding: after three sessions of AI-assisted writing, participants who then wrote without tools showed brain connectivity *below the baseline of peers who had never written essays at all*. Kosmyna et al. call this accumulation of long-term cognitive harm [[cognitive-debt]].
 
-**The crutch effect (Fischer et al., 2025)**: Unfettered AI access improved practice grades but caused a **17% performance drop** on unassisted exams. Adding pedagogical guardrails — an interface called "GPT Tutor" that required students to engage rather than simply receive answers — mitigated this crutch effect. (source: The Evidence Base on AI in K-12 Report.pdf)
+**The size of the drop**: in the same Turkey study, unfettered AI access improved practice grades but led to a **17% performance drop** on unassisted exams. A guardrailed version called "GPT Tutor" reduced this "crutch" effect. (source: The Evidence Base on AI in K-12 Report.pdf)
+
+**Fischer et al. (2025)**, a separate study of 334 German university students, found something different: students with an AI chatbot outperformed those without, and unrestricted access beat restricted access. It measured one 25-minute session. (source: The Evidence Base on AI in K-12 Report.pdf)
+
+*Corrected in December 2026: this page had credited the 17% drop to Fischer et al. and counted it as separate evidence from the Turkey study. It is the same study.*
 
 **The reasoning quality study (Stadler et al., 2024)**: Students using general-purpose AI chatbots to research scientific issues produced lower-quality reasoning and argumentation than students using traditional search engines. (source: The Evidence Base on AI in K-12 Report.pdf)
 
@@ -49,7 +55,7 @@ The sharpest causal finding across student-facing studies is that general-purpos
 
 The Bastani et al. Turkey study directly compared tutoring-specific AI (hints, guided questions) to general-purpose AI (direct answers) and textbook control. The tutoring-specific AI matched the textbook condition on exam performance, while general-purpose AI underperformed it. (source: The Evidence Base on AI in K-12 Report.pdf)
 
-This validates a core design principle: AI that withholds direct answers and guides students toward reasoning — as [[khanmigo]] was designed to do — is more educationally sound than AI that provides complete solutions. The problem with Khanmigo was adoption, not design philosophy.
+This supports designing AI to guide students rather than hand over answers, as [[khanmigo]] was meant to do. **⚠ Newer evidence is mixed**: in one later study, US college students given immediate answers with explanations outscored those given hints first (source: The Evidence Base on AI in K-12 November 2026 Review.pdf; see [[evidence-base-ai-k12-november-2026]]).
 
 **Socratic chatbots: students prefer what harms them.** Two studies examined Socratic AI chatbots (which ask guiding questions rather than providing answers). Students rated them as *less helpful* than direct-answer chatbots, despite evidence of better critical thinking outcomes. One study found students preferred Socratic chatbots to general-purpose chatbots for reflective thinking (Degen et al., 2025). The pattern: students' stated preferences diverge from their learning interests. (source: The Evidence Base on AI in K-12 Report.pdf)
 
@@ -112,9 +118,9 @@ The most concrete practitioner-level assessment scaffold in the wiki comes from 
 
 1. **Build**: Students produce work — essay, project, analysis — with whatever AI assistance they choose
 2. **Analyze**: Students critically interrogate the work — what did AI contribute? What's accurate? What's wrong? What's missing?
-3. **Defend**: Students present orally to peers or teacher — explaining choices, defending claims, accounting for gaps in real time (source: The Evidence Base on AI in K-12 Report.pdf)
+3. **Defend**: Students present orally to peers or teacher — explaining choices, defending claims, accounting for gaps in real time (source: New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md)
 
-> "Build, analyze, defend is the scaffolding process that actually increases cognition. If you don't do that, then we're likely to see a reduction in cognitive capabilities." (source: The Evidence Base on AI in K-12 Report.pdf)
+> "Build, analyze, defend is the scaffolding process that actually increases cognition. If you don't do that, then we're likely to see a reduction in cognitive capabilities." (source: New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md)
 
 This scaffold is structurally isomorphic to the [[agentivism]] framework: Build = delegated agency; Analyze = epistemic monitoring; Defend = reconstructive internalization and transfer under reduced support. It is also the mechanism that renders AI detection moot — oral defense requires the student to demonstrate independent understanding regardless of how the written artifact was produced.
 
@@ -141,7 +147,7 @@ Liu et al. find a **moderate positive overall effect** (g = 0.404, p < 0.001) fo
 - The Stanford report focuses on **general-purpose chatbots** (ChatGPT-style) used without scaffolding → harms learning
 - Liu et al. include **intentionally designed AI educational interventions** (ITS, adaptive systems, structured conversational agents) → moderate benefits on average (source: The Evidence Base on AI in K-12 Report.pdf)
 
-Design remains the decisive variable. What Liu et al. add that Stanford does not address:
+Design appears to matter, though later studies disagree on which features help ([[evidence-base-ai-k12-november-2026]]). What Liu et al. add that Stanford does not address:
 
 - **Grade level matters sharply**: upper-primary students (grades 4–6) show the largest effects (g = 0.877); **high school students show near-zero, non-significant effects** (g = 0.037). This has direct implications for CTE (which primarily serves high school students).
 - **Subject matters**: language/literacy benefits strongly (g = 0.830); natural science shows a non-significant negative effect (g = −0.065) — AI agents don't support open-ended scientific inquiry
@@ -158,7 +164,7 @@ Design remains the decisive variable. What Liu et al. add that Stanford does not
 
 Treating AI as a partner was linked to both more critical checking (β=0.335) and more offloading (β=0.351), and both were linked to deeper learning (source: The _Cognitive Offloading_ Paradox.md).
 
-**How this compares with Key Finding 1.** The two kinds of evidence are not equal. The Turkey study and the crutch-effect study tested students on unassisted exams. Wang & Zhang is a survey measuring self-reported learning, its curve came from a post-hoc analysis, and the wiki knows it only secondhand. It does not overturn the experimental findings, and labeling those studies "Zone 2" is an interpretation, since none of them measured zones.
+**How this compares with Key Finding 1.** The two kinds of evidence are not equal. The Turkey study tested students on unassisted exams. Wang & Zhang is a survey measuring self-reported learning, its curve came from a post-hoc analysis, and the wiki knows it only secondhand. It does not overturn the experimental findings, and labeling those studies "Zone 2" is an interpretation, since none of them measured zones.
 
 **The performance-capability gap (Xu et al., 2026).** Hardman cites a review of 35 studies in which the effect was g=0.751 for AI-assisted performance and g=0.369 for independent performance (source: The _Cognitive Offloading_ Paradox.md). This supports assessing students without AI.
 
@@ -172,14 +178,14 @@ The key numbers from Demirer, Musolff & Yang (2026), 100,000+ GitHub developers 
 
 > **+740% code produced → +65% review requests → only ~20% more shipped releases**
 
-Every human-dependent stage between production and finished output absorbs the gain. The parallel to the crutch effect (Fischer et al., 2025) and the learning-performance paradox ([[building-ai-companions]]) is direct: AI dramatically increases the volume of output while the downstream human stages — review, consolidation, genuine understanding — attenuate the gain. (source: The Evidence Base on AI in K-12 Report.pdf)
+Every human-dependent stage between production and finished output absorbs the gain. The parallel to the crutch effect (Bastani et al., 2025) and the learning-performance paradox ([[building-ai-companions]]) is direct: AI dramatically increases the volume of output while the downstream human stages — review, consolidation, genuine understanding — attenuate the gain. (source: AI is making you faster AND slower, better AND worse at your job.md; The Evidence Base on AI in K-12 Report.pdf)
 
 **Organizational failure rates at scale** (Hardman, drawing on independent sources):
 - MIT Project NANDA (2025): ~**95% of organizations** see no meaningful measurable return from GenAI — only ~5% generate real business impact
 - RAND (2025): AI project failure rate **above 80%** — twice the rate of comparable non-AI IT projects; the technology usually worked; downstream human conversion failed
 - Gartner (2025): **60%** of AI projects expected to be abandoned without AI-ready data foundations
 
-These numbers should temper predictions about how quickly AI tools will transform learning and work. The 95% no-return finding in organizations that have made deliberate AI investments with dedicated resources far exceeds the "extremely limited" evidence problem in K–12 — they reflect active deployment failures, not just a lack of research. (source: The Evidence Base on AI in K-12 Report.pdf)
+These numbers should temper predictions about how quickly AI tools will transform learning and work. The 95% no-return finding in organizations that have made deliberate AI investments with dedicated resources far exceeds the "extremely limited" evidence problem in K–12 — they reflect active deployment failures, not just a lack of research. (source: AI is making you faster AND slower, better AND worse at your job.md)
 
 **The "enter high in the chain" principle** (Demirer et al., drawn from Hardman) is the strategic implication this evidence base points toward: AI aimed at lower-value, upstream tasks (generating more content, producing first drafts) drains its gains through every human-review stage that remains. AI aimed at higher-value stages — where the consequential cognitive work lives — has fewer human stages left to drain the gain. In educational terms: AI for assessment feedback, metacognitive calibration, and teacher coaching (all of which show positive evidence above) enters higher in the chain than AI for content generation or practice-problem supply. (source: AI is making you faster AND slower, better AND worse at your job.md)
 
@@ -198,7 +204,7 @@ This report is the most comprehensive causal evidence base for claims made acros
 - The general-purpose AI harm findings provide empirical grounding for [[agentivism]]'s propositions (P2, P3, P4)
 - The educator AI findings add a new dimension to [[ai-tutoring]] and [[khanmigo]]
 - The equity and widening-gap findings deepen [[cte-and-ai]]'s equity section
-- [[one-click-away-khanmigo-rct]] (August 2026) is the first source in the wiki's evidence base to test this report's tutoring-design conclusions in a two-year, 18-school public-school RCT rather than a shorter lab or single-semester study — reaching a consistent conclusion (engagement, not access or even design philosophy, is the binding constraint) at far larger scale
+- [[one-click-away-khanmigo-rct]] (August 2026) is a two-year, 18-school randomized trial of an AI tutor program. It points to engagement, not access, as the main limit, but it could not isolate the tutor's effect
 
 ## Related pages
 
@@ -222,3 +228,4 @@ This report is the most comprehensive causal evidence base for claims made acros
 - [[senate-hearing-ai-k12-education]]
 - [[learning-performance-paradox]]
 - [[ai-literacy]]
+- [[evidence-base-ai-k12-november-2026]]

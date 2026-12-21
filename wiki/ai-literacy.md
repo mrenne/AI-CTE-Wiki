@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/ai_index_report_2026_chapter_7_education.pdf`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/video/The Job Market Is Going Away (Here’s What’s Replacing It).md`, `raw/blog/Why the Middle Path of AI Literacy May Be the Future of English Class.md`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/blog/Applied Co-Intelligence_ How Three CTE Programs Keep Humans at the Center of AI.md`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/blog/‘The reality, for better or worse’_ Columbia computer science students and faculty grapple with AI’s disruption of the field.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/blog/Preparing Students for AI & Data Careers.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-21
 
 ---
 
@@ -45,7 +45,7 @@ A school that lets students write essays with ChatGPT is doing AI in education. 
 
 ## What the evidence shows
 
-Very little. The Stanford SCALE review of 818 papers found **no studies on developing AI literacy** in students or teachers (source: The Evidence Base on AI in K-12 Report.pdf; see [[evidence-base-ai-k12]]). Since then the wiki has two pieces of practice evidence, neither rigorous:
+Very little. The Stanford SCALE review of 818 papers (March 2026) found **no studies on developing AI literacy** in students or teachers (source: The Evidence Base on AI in K-12 Report.pdf; see [[evidence-base-ai-k12]]). Since then the wiki has two pieces of practice evidence, neither rigorous:
 
 - **Walters State Community College**: an agriculture business cohort that used AI showed higher AI-literacy gains than an earlier cohort that did not, with similar subject-matter learning (source: Applied Co-Intelligence_ How Three CTE Programs Keep Humans at the Center of AI.md; see [[aci-three-cte-programs]]). It is a single-course comparison of two cohorts, reported by the program's own network.
 - **Nurenberg's English class**: a practitioner account of an AI-literacy curriculum in an affluent high school, with no outcome measures (source: Why the Middle Path of AI Literacy May Be the Future of English Class.md).

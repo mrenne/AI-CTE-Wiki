@@ -1,8 +1,8 @@
 # One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment
 
-**Summary**: An August 2026 NBER working paper on a two-year randomized trial of Khanmigo in 18 Tennessee middle schools. Math gains (0.06–0.08 SD a year) were no different from Khan Academy without AI, because most students rarely used the tutor.
+**Summary**: An August 2026 NBER working paper on a two-year randomized trial of Khanmigo in 18 Tennessee middle schools. The program raised math scores modestly (0.06–0.08 SD a year), but students rarely used the tutor in depth and the trial could not isolate its effect.
 
-**Sources**: `raw/PDF/One Click Away.pdf` (Oreopoulos & Low, NBER Working Paper 35620, August 2026), `raw/blog/Applied Co-Intelligence_ How Three CTE Programs Keep Humans at the Center of AI.md`, `raw/blog/The education of Sal Khan and the limits of his chatbot.md`
+**Sources**: `raw/PDF/One Click Away.pdf` (Oreopoulos & Low, NBER Working Paper 35620, August 2026), `raw/blog/Applied Co-Intelligence_ How Three CTE Programs Keep Humans at the Center of AI.md`, `raw/blog/The education of Sal Khan and the limits of his chatbot.md`, `raw/PDF/The Evidence Base on AI in K-12 November 2026 Review.pdf`
 
 **Last updated**: 2026-12-21
 
@@ -16,7 +16,7 @@ Philip Oreopoulos (University of Toronto/NBER) and Nina Low (Charles River Assoc
 
 ## The three headline findings
 
-**1. The program worked — but not obviously because of the AI.** Assignment raised end-of-term MAP mathematics scores by 1.3 national percentile ranks per term (about 0.06-0.08 SD per school year), concentrated in Year 2 (0.084 SD, statistically significant) as implementation matured; the implied effect for actively participating students in Year 2 reaches 0.14 SD — nearly half the effect of the most intensive human tutoring programs, at a fraction of the cost. Critically, these gains "are similar to those predicted by the same platform without AI assistance" — quasi-experimental estimates of Khan Academy practice *without* Khanmigo imply nearly identical per-hour returns. **Nothing in the achievement data requires the AI tutor to explain it.** (source: One Click Away.pdf)
+**1. The program worked — but not obviously because of the AI.** Assignment raised end-of-term MAP mathematics scores by 1.3 national percentile ranks per term (about 0.06-0.08 SD per school year), concentrated in Year 2 (0.084 SD, statistically significant) as implementation matured; the implied effect for actively participating students in Year 2 reaches 0.14 SD — nearly half the effect of the most intensive human tutoring programs, at a fraction of the cost. Critically, these gains "are similar to those predicted by the same platform without AI assistance" — quasi-experimental estimates of Khan Academy practice *without* Khanmigo, from other research, imply similar per-hour returns. The trial itself had no Khan-Academy-without-AI group. **Nothing in the achievement data requires the AI tutor to explain it.** (source: One Click Away.pdf)
 
 **2. Access was nearly universal; engagement was thin.** 96% of treated students messaged Khanmigo at least once. But the median student sent it a message on only 33% of the days they practiced, in only 14% of exercise sessions, and in only 17% of sessions where they'd made a mistake — the exact moment a tutor is nominally for. The typical exercise session, of any kind, contained no message to the tutor at all. (source: One Click Away.pdf)
 
@@ -55,7 +55,13 @@ The design cannot isolate the AI tutor's marginal contribution from the rest of 
 
 1. **This is now the single most rigorous piece of evidence in the wiki for why AI tutoring interventions must force engagement rather than merely offer it.** For CTE program design, this reinforces (with RCT-scale evidence) the applied-co-intelligence-model's insistence that AI mastery must be built into structured, assessed tasks — not left to student initiative.
 2. **The "implementation technology" reading is directly relevant to CTE's own AI-adoption debates**: much of this program's real value came from automated, MAP-linked placement and pacing — a lesson for CTE programs considering AI tools that the biggest near-term wins may come from structuring and personalizing *existing* practice, not from adding conversational AI on top of it. (source: One Click Away.pdf)
-3. **The contrast with [[applied-co-intelligence-model]]'s implementation case studies is instructive** (see [[aci-three-cte-programs]]): Khanmigo's null incremental effect comes from a generic, decontextualized subject with low student-initiated engagement, while the ACI model's occupation-embedded case studies (soil science scenario prompts, welding AI feedback loops) build engagement into the task itself rather than relying on student-initiated help-seeking. This is a natural, if informal, test of the ACI model's central design claim. (source: One Click Away.pdf; Applied Co-Intelligence_ How Three CTE Programs Keep Humans at the Center of AI.md)
+3. **The contrast with [[applied-co-intelligence-model]]'s implementation case studies is instructive** (see [[aci-three-cte-programs]]): Khanmigo's limited use (its own effect could not be isolated) comes from a generic, decontextualized subject with low student-initiated engagement, while the ACI model's occupation-embedded case studies (soil science scenario prompts, welding AI feedback loops) build engagement into the task itself rather than relying on student-initiated help-seeking. This is a natural, if informal, test of the ACI model's central design claim. (source: One Click Away.pdf; Applied Co-Intelligence_ How Three CTE Programs Keep Humans at the Center of AI.md)
+
+## A Direct Test of the Tutor (December 2026)
+
+A second trial, by Oreopoulos, Liut, Sungu and Low, tested what this one could not. It gave 6,997 students in grades 6–8 the same math practice platform with or without an AI tutor. The tutor slowed practice and did not improve overall delayed learning (source: The Evidence Base on AI in K-12 November 2026 Review.pdf; see [[evidence-base-ai-k12-november-2026]]). That fits this paper's reading that structured practice, not conversation, drove the gains. The wiki has the second trial only through Stanford's review.
+
+*Corrected in December 2026: several wiki pages had said Khanmigo's effect was "statistically indistinguishable" from Khan Academy without AI. This paper did not run that comparison. It compared the program with students' usual math support, and drew the similarity from separate studies.*
 
 ## Related pages
 
@@ -70,3 +76,4 @@ The design cannot isolate the AI tutor's marginal contribution from the rest of 
 - [[aci-three-cte-programs]]
 - [[ai-agents-k12-meta-analysis]]
 - [[learning-performance-paradox]]
+- [[evidence-base-ai-k12-november-2026]]

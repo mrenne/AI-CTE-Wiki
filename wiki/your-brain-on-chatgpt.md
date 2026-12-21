@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-21
 
 ---
 
@@ -110,7 +110,7 @@ This maps directly onto [[agentivism]]'s Proposition P6 (repeated low-friction A
 
 This study is the full version of the Kosmyna et al. (2025) citation in [[evidence-base-ai-k12]]. The recall finding (83% of LLM essay writers couldn't quote their own essays in Session 1) and the essay writing/brain activity findings cited there now have full mechanistic explanation from EEG data. (source: The Evidence Base on AI in K-12 Report.pdf; Your Brain on ChatGPT.pdf)
 
-The cognitive debt finding in Session 4 provides neurological evidence for [[agentivism]]'s P4 and P6, and a direct empirical basis for the "crutch effect" described in [[ai-tutoring]] (Fischer et al.'s 17% performance drop after removing AI access).
+The cognitive debt finding in Session 4 provides neurological evidence for [[agentivism]]'s P4 and P6, and a direct empirical basis for the "crutch effect" described in [[ai-tutoring]] (Bastani et al.'s 17% performance drop after removing AI access).
 
 ## Related pages
 

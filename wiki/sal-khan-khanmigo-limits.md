@@ -1,10 +1,10 @@
-﻿# The Education of Sal Khan and the Limits of His Chatbot
+# The Education of Sal Khan and the Limits of His Chatbot
 
 **Summary**: A 2026 Chalkbeat article in which Sal Khan reflects on Khanmigo's disappointing real-world adoption and revises his expectations for AI's role in education.
 
 **Sources**: `raw/blog/The education of Sal Khan and the limits of his chatbot.md`, `raw/PDF/One Click Away.pdf`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`
 
-**Last updated**: 2026-09-23
+**Last updated**: 2026-12-21
 
 ---
 
@@ -49,7 +49,7 @@ Khan Academy overhauled its product to embed Khanmigo directly within practice e
 
 ## The Randomized-Trial Confirmation (August 2026)
 
-[[one-click-away-khanmigo-rct]] (Oreopoulos & Low, NBER) supplies the causal, large-scale evidence for the pattern this article reports anecdotally. Its two-year RCT across 18 Tennessee middle schools finds Khanmigo's achievement effect statistically indistinguishable from Khan Academy's effect without any AI tutor, and its message-level data show precisely the "students aren't great at asking questions well" pattern DiCerbo describes here: the median student sent Khanmigo no messages on two-thirds of practice days, and only about 1 in 7 messages actually sent contained a mathematical question or reasoning step. Khan's own back-of-classroom analogy in this article — "some will [seek help]; most won't" — is now a directly measured statistic rather than an intuition. (source: One Click Away.pdf)
+[[one-click-away-khanmigo-rct]] (Oreopoulos & Low, NBER) supplies large-scale evidence for the pattern this article reports anecdotally. Its two-year RCT across 18 Tennessee middle schools finds modest math gains from the overall program, which the authors credit mainly to structured practice (the trial could not isolate the tutor's effect), and its message-level data show precisely the "students aren't great at asking questions well" pattern DiCerbo describes here: the median student sent Khanmigo no messages on two-thirds of practice days, and only about 1 in 7 messages actually sent contained a mathematical question or reasoning step. Khan's own back-of-classroom analogy in this article — "some will [seek help]; most won't" — is now a directly measured statistic rather than an intuition. (source: One Click Away.pdf)
 
 ## Connections
 

@@ -4,7 +4,7 @@
 
 **Sources**: `raw/misc/Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md`, `raw/PDF/One Click Away.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-21
 
 ---
 
@@ -148,7 +148,7 @@ Publication bias does not appear to be driving the overall positive result. (sou
 
 2. **High heterogeneity** (I² = 91.2%): The average effect is reliable, but the range is enormous. The positive average conceals many near-zero and negative individual effects. Context matters far more than the pooled number suggests. (source: Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md)
 
-3. **Quasi-experimental designs**: The meta-analysis includes quasi-experimental studies, which typically show inflated effects compared to RCTs. The Stanford SCALE review, which applies stricter What Works Clearinghouse standards, found only 20 studies meeting strong causal criteria — this meta-analysis's 34 studies use a more permissive threshold. (source: Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md; The Evidence Base on AI in K-12 Report.pdf)
+3. **Quasi-experimental designs**: The meta-analysis includes quasi-experimental studies, which typically show inflated effects compared to RCTs. The Stanford SCALE review, which applies stricter What Works Clearinghouse standards, found only 20 studies meeting strong causal criteria in March 2026 (52 by its November update; see [[evidence-base-ai-k12-november-2026]]) — this meta-analysis's 34 studies use a more permissive threshold. (source: Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md; The Evidence Base on AI in K-12 Report.pdf)
 
 4. **Designed AI interventions, not general-purpose tools**: The AI agents studied are structured educational interventions. Findings do not directly address what happens when students use ChatGPT or Claude for homework assistance. See [[evidence-base-ai-k12]] for that evidence — which shows harms for general-purpose AI. (source: Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md)
 
@@ -172,7 +172,7 @@ This meta-analysis is in **partial tension** with the [[evidence-base-ai-k12]] r
 
 (source: Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md; The Evidence Base on AI in K-12 Report.pdf)
 
-The two bodies of evidence are compatible: **intentionally designed AI educational interventions (especially ITS, adaptive systems, and structured conversational agents) produce moderate cognitive benefits — particularly for younger students in language and literacy. General-purpose AI used without pedagogical scaffolding harms independent learning.** Design remains the decisive variable; this meta-analysis quantifies what well-designed interventions can achieve.
+The two bodies of evidence are compatible: **intentionally designed AI educational interventions (especially ITS, adaptive systems, and structured conversational agents) produce moderate cognitive benefits — particularly for younger students in language and literacy. General-purpose AI used without pedagogical scaffolding harms independent learning.** Design appears to matter, though which features help is not settled; this meta-analysis quantifies what well-designed interventions can achieve.
 
 The grade-level finding adds an important new dimension: the benefit of any AI educational intervention is substantially modulated by developmental stage, with high school students showing near-zero effects. This has direct implications for AI in CTE (which primarily serves high school and post-secondary students) — the settings where AI cognitive benefits are least well-supported by evidence. (source: Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md)
 
@@ -202,3 +202,4 @@ The grade-level finding adds an important new dimension: the benefit of any AI e
 - [[cognitive-debt]]
 - [[khanmigo]]
 - [[one-click-away-khanmigo-rct]]
+- [[evidence-base-ai-k12-november-2026]]

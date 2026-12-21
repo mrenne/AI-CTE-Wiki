@@ -2,15 +2,15 @@
 
 **Summary**: An overview of how generative AI is — and isn't — reshaping K-12 schools, with a focus on tutoring, academic integrity, teacher roles, and the early evidence base.
 
-**Sources**: `raw/blog/The education of Sal Khan and the limits of his chatbot.md`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/blog/‘The reality, for better or worse’_ Columbia computer science students and faculty grapple with AI’s disruption of the field.md`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/PDF/ai_index_report_2026_chapter_7_education.pdf`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/One Click Away.pdf`, `raw/misc/College-labor-data.xlsx`
+**Sources**: `raw/blog/The education of Sal Khan and the limits of his chatbot.md`, `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/blog/‘The reality, for better or worse’_ Columbia computer science students and faculty grapple with AI’s disruption of the field.md`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/PDF/ai_index_report_2026_chapter_7_education.pdf`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/One Click Away.pdf`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/The Evidence Base on AI in K-12 November 2026 Review.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-21
 
 ---
 
 ## The State of Play (Spring 2026)
 
-Three years after ChatGPT's public release, the consensus view in K-12 education is cautious. The [[evidence-base-ai-k12]] report (Stanford SCALE, 2026) reviewed 818 papers on AI in K–12 education and found only 20 with strong causal evidence — and *zero* high-quality causal studies on student learning in U.S. K–12 settings. 64% of causal research was conducted in postsecondary settings, and only 8% of all papers are RCTs. The anticipated revolution in personalized learning has not materialized. Instead, the most documented impact of AI in schools is on academic integrity (source: The Evidence Base on AI in K-12 Report.pdf).
+Three years after ChatGPT's public release, the consensus view in K-12 education is cautious. The [[evidence-base-ai-k12]] report (Stanford SCALE, March 2026) reviewed 818 papers on AI in K–12 education and found only 20 with strong causal evidence — and *zero* high-quality causal studies on student learning in U.S. K–12 settings. 64% of causal research was conducted in postsecondary settings, and only 8% of all papers are RCTs. A November 2026 update raises the count to 52, with the first five student studies from US K–12 settings, and still finds no consistent learning benefit (source: The Evidence Base on AI in K-12 November 2026 Review.pdf; see [[evidence-base-ai-k12-november-2026]]). The anticipated revolution in personalized learning has not materialized. Instead, the most documented impact of AI in schools is on academic integrity (source: The Evidence Base on AI in K-12 Report.pdf).
 
 ## What AI Is Actually Doing in Schools
 
@@ -22,7 +22,7 @@ Three years after ChatGPT's public release, the consensus view in K-12 education
 
 ## The Evidence Gap
 
-The [[evidence-base-ai-k12]] report and the [[applied-co-intelligence-report]] both emphasize a near-total absence of rigorous research on AI in education. The Stanford SCALE review makes the gap concrete:
+The [[evidence-base-ai-k12]] report and the [[applied-co-intelligence-report]] both emphasize a near-total absence of rigorous research on AI in education. The Stanford SCALE review of March 2026 made the gap concrete (see the update above for newer counts):
 - **818 papers reviewed, 20 with strong causal evidence** — only ~2.4% of the literature clears the bar
 - **Zero** high-quality causal student studies in U.S. K–12 settings
 - Most studies concentrate in math/CS; literacy, social studies, and language learning are largely unstudied
@@ -32,7 +32,7 @@ The [[evidence-base-ai-k12]] report and the [[applied-co-intelligence-report]] b
 
 **A new causal finding that fills part of this gap**: Abdelghani et al. (2026) studied 63 French middle-schoolers (ages 14–15) completing science tasks with ChatGPT. Students could not discriminate good from bad prompts or evaluate answer quality — both at chance level. 71.4% of expert-assessed low-quality answers were rated as "useful." Only 14 of 63 asked any follow-up question. Average task success: M = 0.51, at chance. The study coins the mechanism the "[[illusion-of-understanding]]" — AI fluency is perceptually indistinguishable from accuracy, preventing the metacognitive signals that would normally trigger self-correction. (source: The Illusion of Understanding.pdf)
 
-**The first large US K-12 randomized trial (August 2026)**: the Stanford review's "zero high-quality causal student studies in U.S. K–12" is no longer quite true. Oreopoulos & Low ran a two-year randomized trial of [[khanmigo]] in 18 Tennessee middle schools ([[one-click-away-khanmigo-rct]]). Math scores rose about 0.06–0.08 SD per year, but by about as much as Khan Academy practice predicts *without* the AI tutor. Access was not the problem: 96% of students messaged the tutor at least once. Engagement was: the median student messaged it on only a third of practice days, and only 14.5% of messages contained real mathematical reasoning. The authors conclude that making AI effective for learning "appears to be as much a behavioral challenge as a technological one" (source: One Click Away.pdf). This confirms, at scale, the tutoring-theory disappointment described below.
+**The first large US K-12 randomized trial (August 2026)**: the Stanford review's "zero high-quality causal student studies in U.S. K–12" is no longer quite true. Oreopoulos & Low ran a two-year randomized trial of [[khanmigo]] in 18 Tennessee middle schools ([[one-click-away-khanmigo-rct]]). Math scores rose about 0.06–0.08 SD per year, an effect of the whole program; the trial could not isolate the AI tutor, and the authors credit mainly the structured practice. Access was not the problem: 96% of students messaged the tutor at least once. Engagement was: the median student messaged it on only a third of practice days, and only 14.5% of messages contained real mathematical reasoning. The authors conclude that making AI effective for learning "appears to be as much a behavioral challenge as a technological one" (source: One Click Away.pdf). This confirms, at scale, the tutoring-theory disappointment described below.
 
 The National Science Foundation, Spencer Foundation, and US Department of Education have begun investing in this research agenda, but the field remains data-poor (source: Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf). The rapid evolution of AI systems also creates a structural tension: long-term studies risk measuring yesterday's tools (source: The Evidence Base on AI in K-12 Report.pdf).
 
@@ -147,3 +147,4 @@ The [[applied-co-intelligence-report]] argues that AI's potential for positive i
 - [[learning-performance-paradox]]
 - [[ai-literacy]]
 - [[ny-fed-recent-grads-labor-market]]
+- [[evidence-base-ai-k12-november-2026]]

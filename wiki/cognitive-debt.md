@@ -79,7 +79,7 @@ Cognitive debt is the empirical, neurological face of what [[agentivism]] predic
 
 ## Relationship to the Crutch Effect
 
-The [[evidence-base-ai-k12]] report documents a "crutch effect" across several studies: AI access improves performance during access but produces performance *drops* on unassisted assessments (Fischer et al.'s 17% drop; Bastani et al.'s Turkey study). Cognitive debt is the longer-term, cumulative version of this effect — not just a single-session dependency, but a progressive impairment of independent cognitive capacity that worsens across repeated AI use sessions.
+The [[evidence-base-ai-k12]] report documents a "crutch effect": AI access improves performance during access but produces performance *drops* on unassisted assessments (a 17% drop in Bastani et al.'s Turkey study). Cognitive debt is the longer-term, cumulative version of this effect — not just a single-session dependency, but a progressive impairment of independent cognitive capacity that worsens across repeated AI use sessions.
 
 The Kosmyna study is unique in demonstrating that this impairment:
 1. Accumulates across months of AI use (not just a single session)

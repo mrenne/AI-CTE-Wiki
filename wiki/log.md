@@ -1438,3 +1438,20 @@ The wiki had treated Hardman's "Zone 2 / Zone 3" reading of Wang & Zhang (2026) 
 3. **Error fixed**: a table row in hardman-ai-faster-slower had the "enter high" principle backwards
 
 **Total pages updated**: 2
+
+---
+
+## 2026-12-21 — Ingest: Stanford SCALE November 2026 evidence review, and two corrections
+
+**Source**: `raw/PDF/The Evidence Base on AI in K-12 November 2026 Review.pdf` (downloaded from scale.stanford.edu at the user's request)
+
+**Page created**: `wiki/evidence-base-ai-k12-november-2026.md`
+
+**Corrections**:
+1. **Khanmigo**: the wiki said its effect was "statistically indistinguishable" from Khan Academy without AI. The trial did not make that comparison; it tested the whole program against usual math support. Fixed in README, index, one-click-away-khanmigo-rct, khanmigo, sal-khan-khanmigo-limits, ai-tutoring, ai-in-k12-education and learning-performance-paradox
+2. **17% exam drop**: belongs to Bastani et al. (Turkey), not Fischer et al., so the wiki had counted one study as two. Fixed in evidence-base-ai-k12, ai-tutoring, learning-performance-paradox, agentivism, cognitive-debt, your-brain-on-chatgpt and hardman-cognitive-offloading-paradox
+3. evidence-base-ai-k12: four citations pointed to the wrong source file or left one out (Murgatroyd and Hardman material credited to the Stanford report)
+
+**Claims revised by the new review**: "design is the decisive variable" and "educator AI outperforms student AI" softened in README, index and related pages; counts of strong and US K-12 studies updated
+
+**Total pages created**: 1 | **Total pages updated**: 15

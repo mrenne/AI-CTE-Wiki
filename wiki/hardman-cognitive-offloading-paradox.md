@@ -122,7 +122,7 @@ Without at least one unassisted assessment at the same difficulty level, the mea
 
 ## Contextualizing the Existing Evidence
 
-The negative findings in this wiki — Kosmyna/cognitive debt, Bastani/Turkey study, Fischer/crutch effect, Gerlich/critical thinking decline — all involved AI use without a design for delegation or for reinvesting freed capacity. Hardman says Zone 2 is what the negative studies measured (source: The _Cognitive Offloading_ Paradox.md). The post discusses Gerlich and Kosmyna; extending the point to Bastani and Fischer (source: The Evidence Base on AI in K-12 Report.pdf) is the wiki's inference.
+The negative findings in this wiki — Kosmyna/cognitive debt, Bastani/Turkey study and its crutch effect, Gerlich/critical thinking decline — all involved AI use without a design for delegation or for reinvesting freed capacity. Hardman says Zone 2 is what the negative studies measured (source: The _Cognitive Offloading_ Paradox.md). The post discusses Gerlich and Kosmyna; extending the point to Bastani (source: The Evidence Base on AI in K-12 Report.pdf) is the wiki's inference.
 
 ⚠ **This is an interpretation, not a finding.** None of those studies measured zones. In several, students leaned on AI heavily rather than in small scattered ways, which fits Zone 2 poorly.
 

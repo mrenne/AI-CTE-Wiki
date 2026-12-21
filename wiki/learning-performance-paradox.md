@@ -2,7 +2,7 @@
 
 **Summary**: Concept page for the idea that AI tools reliably raise short-term, measurable performance while weakening the processes that build durable learning. It traces how the idea, named by Khosravi, Gašević, Yan et al. (2026), connects classroom evidence, workplace productivity data, and labor-market signals, and what it implies for CTE.
 
-**Sources**: `raw/PDF/Building AI Companions.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/PDF/Agentivism.pdf`, `raw/PDF/One Click Away.pdf`, `raw/blog/AI is making you faster AND slower, better AND worse at your job.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`
+**Sources**: `raw/PDF/Building AI Companions.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/PDF/Agentivism.pdf`, `raw/PDF/One Click Away.pdf`, `raw/blog/AI is making you faster AND slower, better AND worse at your job.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/PDF/The Evidence Base on AI in K-12 November 2026 Review.pdf`
 
 **Last updated**: 2026-12-21
 
@@ -28,8 +28,9 @@ The paradox is a framing, not a single finding. The evidence behind it comes fro
 
 | Evidence | What it shows | Source |
 |---|---|---|
-| Bastani et al. (2025), ~1,000 Turkish high-school students | General-purpose AI raised practice performance, then students did *worse* than textbook users on an unassisted exam; a hint-only tutoring AI matched the textbook group | The Evidence Base on AI in K-12 Report.pdf |
-| Fischer et al. (2025), "crutch effect" | Unfettered AI raised practice grades but cut unassisted exam performance by 17%; a guardrailed tutor interface reduced the drop | The Evidence Base on AI in K-12 Report.pdf |
+| Bastani et al. (2025), ~1,000 Turkish high-school students | General-purpose AI raised practice performance, then unassisted exam performance fell 17% (the "crutch effect"); a hint-only tutoring AI matched the textbook group | The Evidence Base on AI in K-12 Report.pdf |
+| Barcaui (2025), 85 Brazilian undergraduates | ChatGPT cut preparation time, but its users scored lower on a surprise test 45 days later | The Evidence Base on AI in K-12 November 2026 Review.pdf |
+| Contractor & Reyes (2026), 211 US undergraduates | **Counter-evidence**: learning a new topic with AI improved knowledge scores immediately and a week later, with gains lasting more when AI was used for explanations than for drafting | The Evidence Base on AI in K-12 November 2026 Review.pdf |
 | Kosmyna et al. (2025), essay writing with EEG | AI-assisted writers showed weaker recall of their own essays and reduced neural connectivity; the effect persisted after the tool was removed ([[your-brain-on-chatgpt]], [[cognitive-debt]]) | Your Brain on ChatGPT.pdf |
 | Socratic-chatbot studies | Students rated question-asking tutors *less helpful* than answer-giving ones despite better critical-thinking outcomes: preference and learning diverge | The Evidence Base on AI in K-12 Report.pdf |
 | Prompt-level guardrails | Instructions like "be a Socratic tutor" added to general-purpose AI show near-null effects on learning outcomes | Building AI Companions.pdf |
@@ -38,9 +39,9 @@ The strongest evidence is the **practice-versus-exam pattern**: when assisted an
 
 ### Where the evidence is less clean
 
-The largest US school trial does not fit the paradox neatly. In the two-year Khanmigo trial ([[one-click-away-khanmigo-rct]]), students did not show inflated assisted performance followed by an unassisted crash. Instead they mostly *did not use* the tutor's help: the median student messaged it on a third of practice days, and only 14.5% of messages contained real mathematical reasoning. Achievement gains matched what structured practice without AI predicts (source: One Click Away.pdf). Help-avoidance, not over-reliance, was the binding problem. The wiki treats this as a neighboring failure mode with the same lesson (task activity is not learning), not as a direct test of the paradox.
+The largest US school trial does not fit the paradox neatly. In the two-year Khanmigo trial ([[one-click-away-khanmigo-rct]]), students did not show inflated assisted performance followed by an unassisted crash. Instead they mostly *did not use* the tutor's help: the median student messaged it on a third of practice days, and only 14.5% of messages contained real mathematical reasoning. The authors credit the gains mainly to structured practice, though the trial could not isolate the tutor's effect (source: One Click Away.pdf). Help-avoidance, not over-reliance, was the binding problem. The wiki treats this as a neighboring failure mode with the same lesson (task activity is not learning), not as a direct test of the paradox.
 
-The paradox may also depend on how AI is used. [[hardman-cognitive-offloading-paradox]] argues that large, deliberate delegation paired with structured reflection ("Zone 3") can free capacity for higher-order thinking rather than eroding it. The paradox describes undesigned use, not every use.
+The paradox may also depend on how AI is used. [[hardman-cognitive-offloading-paradox]] argues that large, deliberate delegation paired with structured reflection ("Zone 3") can free capacity for higher-order thinking rather than eroding it. The paradox describes undesigned use, not every use. Stanford's November 2026 review points the same way: AI looks better for learning when students use it to understand material than to produce work, though neither helps consistently (source: The Evidence Base on AI in K-12 November 2026 Review.pdf; see [[evidence-base-ai-k12-november-2026]]).
 
 ## Beyond the classroom
 
@@ -92,3 +93,4 @@ These are the wiki's inferences from the sources above, not claims made by them.
 - [[cte-and-ai]]
 - [[ai-literacy]]
 - [[dol-ai-literacy-framework]]
+- [[evidence-base-ai-k12-november-2026]]

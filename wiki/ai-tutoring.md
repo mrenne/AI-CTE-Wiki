@@ -2,9 +2,9 @@
 
 **Summary**: The use of AI systems to provide personalized, interactive instruction to students — an approach that has shown limited real-world adoption despite technical promise, and which raises fundamental questions about whether AI-assisted interaction constitutes genuine learning.
 
-**Sources**: `raw/blog/The education of Sal Khan and the limits of his chatbot.md`, `raw/PDF/Agentivism.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/misc/Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md`, `raw/PDF/Building AI Companions.pdf`, `raw/PDF/One Click Away.pdf`
+**Sources**: `raw/blog/The education of Sal Khan and the limits of his chatbot.md`, `raw/PDF/Agentivism.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/misc/Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md`, `raw/PDF/Building AI Companions.pdf`, `raw/PDF/One Click Away.pdf`, `raw/PDF/The Evidence Base on AI in K-12 November 2026 Review.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-21
 
 ---
 
@@ -22,7 +22,7 @@ The theoretical case for AI tutoring is strong:
 
 ## The Reality: Evidence is Limited
 
-The [[evidence-base-ai-k12]] report (Stanford SCALE, 2026) reviewed 818 papers and found only 20 with strong causal evidence — and zero high-quality causal studies of student learning in U.S. K–12 settings at the time of review (source: The Evidence Base on AI in K-12 Report.pdf). That gap has since been partly filled by [[one-click-away-khanmigo-rct]], a two-year randomized trial in 18 Tennessee middle schools (source: One Click Away.pdf). The most prominent real-world deployment, [[khanmigo]], has largely underperformed:
+The [[evidence-base-ai-k12]] report (Stanford SCALE, 2026) reviewed 818 papers and found only 20 with strong causal evidence — and zero high-quality causal studies of student learning in U.S. K–12 settings (source: The Evidence Base on AI in K-12 Report.pdf). A November 2026 update counts 52 strong studies, five of them new student studies in US K–12 settings (source: The Evidence Base on AI in K-12 November 2026 Review.pdf; see [[evidence-base-ai-k12-november-2026]]). The gap has also been partly filled by [[one-click-away-khanmigo-rct]], a two-year randomized trial in 18 Tennessee middle schools (source: One Click Away.pdf). The most prominent real-world deployment, [[khanmigo]], has largely underperformed:
 
 - Most students don't proactively seek out AI tutoring when given the option
 - Students struggle to formulate useful questions
@@ -70,9 +70,9 @@ The Khanmigo failure — students not seeking out help — is actually the more 
 
 ## The Largest Field RCT of an AI Tutor: Engagement as the Binding Margin
 
-[[one-click-away-khanmigo-rct]] (Oreopoulos & Low, NBER, August 2026) is the largest and longest randomized controlled trial of an AI tutor in a public school setting in the wiki's evidence base — two years, 18 middle schools, mandatory (not opt-in) delivery. It reaches a distinctive conclusion that neither the "AI tutoring works" nor the "AI tutoring fails" framing fully captures: the program produced real, cost-effective achievement gains (0.06-0.08 SD/year at ~$15/student/year), but those gains are statistically indistinguishable from what the same platform produces *without* AI assistance, because the AI tutor itself went largely unused. 96% of students tried it once; the median student engaged with it in only 14% of exercise sessions and sent genuinely mathematical messages (rather than bare answers or button-clicks) in only about 1 in 7 interactions.
+[[one-click-away-khanmigo-rct]] (Oreopoulos & Low, NBER, August 2026) is the largest and longest randomized controlled trial of an AI tutor in a public school setting in the wiki's evidence base — two years, 18 middle schools, mandatory (not opt-in) delivery. It reaches a distinctive conclusion that neither the "AI tutoring works" nor the "AI tutoring fails" framing fully captures: the program produced real, cost-effective achievement gains (0.06-0.08 SD/year at ~$15/student/year), but the authors credit them mainly to structured practice, because the AI tutor itself went largely unused. The trial compared the whole program with students' usual math support and could not isolate the AI tutor's own effect. 96% of students tried it once; the median student engaged with it in only 14% of exercise sessions and sent genuinely mathematical messages (rather than bare answers or button-clicks) in only about 1 in 7 interactions.
 
-This reframes the wiki's ongoing "does AI tutoring work" question as a compound claim with two independently testable parts: whether AI-assisted practice environments produce learning (yes, robustly, across this study and the broader CAL literature it cites), and whether the *conversational AI tutor specifically* adds a detectable increment on top of structured, adaptive practice (not detected, in this deployment). The paper's interpretation places the binding constraint squarely on the student-engagement margin rather than model capability — directly consistent with [[agentivism]]'s claim that AI presence alone, without epistemic monitoring initiated by the learner, does not translate into stronger learning.
+This reframes the wiki's ongoing "does AI tutoring work" question as a compound claim with two independently testable parts: whether AI-assisted practice environments produce learning (yes, robustly, across this study and the broader CAL literature it cites), and whether the *conversational AI tutor specifically* adds a detectable increment on top of structured, adaptive practice (this trial could not isolate it; a separate trial of 6,997 students that did compare a platform with and without an AI tutor found no overall gain in delayed learning (source: The Evidence Base on AI in K-12 November 2026 Review.pdf; see [[evidence-base-ai-k12-november-2026]])). The paper's interpretation places the binding constraint squarely on the student-engagement margin rather than model capability — directly consistent with [[agentivism]]'s claim that AI presence alone, without epistemic monitoring initiated by the learner, does not translate into stronger learning.
 
 ## The Crutch Effect: Causal Evidence
 
@@ -80,11 +80,11 @@ The [[evidence-base-ai-k12]] report provides the first systematic causal evidenc
 
 **General-purpose AI harms independent learning** (source: The Evidence Base on AI in K-12 Report.pdf):
 - Bastani et al. (2025, Turkey): Students with general-purpose AI access scored *worse* on a closed-book exam than peers who used only a textbook. Their practice performance was higher — the crutch was invisible until support was removed.
-- Fischer et al. (2025): Unfettered AI access improved practice grades but caused a **17% performance drop** on unassisted exams. Pedagogical guardrails that required student engagement ("GPT Tutor") mitigated this effect.
+  The drop was **17%** on unassisted exams; a guardrailed version ("GPT Tutor") reduced it.
 - Kosmyna et al. (2025): AI essay writing reduced brain activity and recall. In the first session, 83% (15 of 18) of AI essay writers could not quote from the essay they had just written; only 11% (2 of 18) of search-engine or no-tool users showed this failure (source: Your Brain on ChatGPT.pdf). The full [[your-brain-on-chatgpt]] study adds a neurological mechanism (EEG): LLM users showed up to 55% reduced directed neural connectivity in semantic and memory networks. The content passed through their hands but not their minds — bypassing the theta and alpha wave activity required for episodic memory consolidation. Repeated over sessions, this produces [[cognitive-debt]]: participants who wrote AI-assisted essays for three sessions and then wrote without tools showed brain connectivity *below the baseline of peers who had never practiced at all*.
 - Lehmann et al. (2025): Unrestricted AI access widened achievement gaps for students with low prior knowledge.
 
-**Tutoring-specific design narrows the gap**: The Bastani et al. study also tested a tutoring-specific AI that gave hints without direct answers. These students performed *the same as the textbook control group* — not better, but not worse either. Pedagogical design (guided hints vs. complete answers) was the decisive variable.
+**Tutoring-specific design narrows the gap**: The Bastani et al. study also tested a tutoring-specific AI that gave hints without direct answers. These students performed *the same as the textbook control group* — not better, but not worse either. In this study, pedagogical design (guided hints vs. complete answers) made the difference. **⚠ Later studies disagree**: a 2026 study of US college students found immediate answers with explanations beat hints given first, and one in German schools found no difference between ChatGPT and versions with learning prompts (source: The Evidence Base on AI in K-12 November 2026 Review.pdf; see [[evidence-base-ai-k12-november-2026]]).
 
 **The Socratic chatbot paradox**: Two studies examined Socratic AI chatbots (which ask probing questions rather than providing answers). Students rated them as *less helpful* than direct-answer chatbots while showing better outcomes for critical and reflective thinking. Students' stated preferences reliably diverge from their learning interests — they prefer the experience that teaches them less.
 
@@ -113,7 +113,7 @@ AI agents do not support authentic scientific inquiry. Natural science learning 
 
 **AI type is NOT a significant moderator** (p = 0.793): all four types (ITS, robots, conversational AI, GenAI) show positive significant effects with similar magnitudes. What matters is design and context, not the specific AI architecture.
 
-The reconciliation with the causal evidence on harms: designed AI interventions in structured settings produce moderate cognitive benefits; general-purpose AI used without scaffolding harms independent learning. Both are true. Design remains the decisive variable.
+The reconciliation with the causal evidence on harms: designed AI interventions in structured settings produce moderate cognitive benefits; general-purpose AI used without scaffolding can harm independent learning. How AI is used and designed seems to matter, but the evidence does not yet show which features matter most.
 
 ## AI for Educator Development
 
@@ -173,3 +173,4 @@ The difference between beneficial and harmful AI interaction in these contexts a
 - [[illusion-of-understanding]]
 - [[one-click-away-khanmigo-rct]]
 - [[learning-performance-paradox]]
+- [[evidence-base-ai-k12-november-2026]]
