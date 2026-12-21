@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/Agentivism.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/blog/Why the Middle Path of AI Literacy May Be the Future of English Class.md`, `raw/PDF/Building AI Companions.pdf`, `raw/video/New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md`, `raw/blog/The _Cognitive Offloading_ Paradox.md`, `raw/blog/The secret to human ‘brilliance’ that AI just can’t match.md`, `raw/PDF/One Click Away.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-21
 
 ---
 
@@ -106,21 +106,21 @@ The Agentivism-to-design mapping:
 
 The paper's finding on prompt-level guardrails is particularly significant for Agentivism's propositions: adding Socratic instructions to a general-purpose AI does not produce Agentivism-compliant behavior. It produces rigid question-asking that fails students with low prior knowledge. Mechanisms 1–4 require architectural design, not instructional wrapping. (source: Building AI Companions.pdf)
 
-## Empirical Validation: The Offloading Paradox Maps to Agentivism's Zones
+## Related Evidence: The Offloading Paradox
 
-Wang & Zhang (2026), synthesized in [[hardman-cognitive-offloading-paradox]], provide cross-cultural empirical validation of Agentivism's core claim. Their 912-student study (China/Europe/US) identifies a U-shaped relationship between AI offloading and transformative learning that maps directly onto Agentivism's mechanism structure:
+[[hardman-cognitive-offloading-paradox]] reports a survey of 912 students (Wang & Zhang, 2026) whose pattern is consistent with Agentivism. It is not a test of the theory. The mapping below is the wiki's inference, and the zones are Hardman's interpretation of a post-hoc U-shaped curve:
 
-| Wang & Zhang zone | Agentivism interpretation |
+| Hardman's zone | Agentivism interpretation |
 |---|---|
-| **Zone 1** (no AI) | P1 absent: no delegation, full cognitive load, learning is slow but the mechanisms are engaged |
-| **Zone 2** (scattered AI use — worst outcomes) | P1 without P2+P3: delegation occurs but without epistemic monitoring or reconstructive internalization; exactly the failure Agentivism predicts; where cognitive debt accumulates |
-| **Zone 3** (committed, strategic delegation — best outcomes) | P1+P2+P3 operating together: large delegation frees capacity; freed capacity invested in higher-order work requiring vigilance and reconstruction |
+| **Zone 1** (no AI) | No delegation; full cognitive load; learning is slow but the mechanisms are engaged |
+| **Zone 2** (scattered use, the lowest point) | Delegation without monitoring or reconstruction, the failure Agentivism predicts |
+| **Zone 3** (delegating whole categories, the highest point) | Delegation, monitoring and reconstruction working together |
 
-The key empirical finding: **partnership orientation** with AI simultaneously activates both **vigilance** (epistemic monitoring, P2; β=0.335) AND **strategic offloading** (selective delegation, P1; β=0.351). Both independently predict transformative learning (deep assumption-questioning, perspective-shifting). This is direct empirical confirmation of Agentivism's claim that delegation and critical monitoring are not opposed but complementary — they activate together when the learner's orientation is correct.
+**The most relevant finding.** Students who saw AI as a partner reported both more critical checking of its output (β=0.335) and more offloading (β=0.351), and both were linked to self-reported transformative learning (source: The _Cognitive Offloading_ Paradox.md). This fits Agentivism's view that delegation and monitoring can go together.
 
-For P6 (repeated low-friction delegation without reconstruction = cognitive dependence): Wang & Zhang confirm the negative case in Zone 2 and demonstrate the positive case in Zone 3. The difference is not more or less AI; it is whether delegation is large enough to genuinely free capacity, and whether the freed capacity is deliberately reinvested in higher-order cognitive work.
+**What it leaves open.** Agentivism's propositions concern delayed transfer and independent performance. The survey measured self-reported learning, so it cannot confirm P6 (that repeated easy delegation creates dependence) or show that large-scale delegation avoids it.
 
-The six design principles Hardman derives from Wang & Zhang (offload substantially or not at all; learner generates first; AI flags errors, human fixes them; verification built into workflow; assess without scaffolding) are the classroom-level operationalizations of Agentivism's four mechanisms as design requirements. (source: The _Cognitive Offloading_ Paradox.md)
+Several of Hardman's design principles also match Agentivism's mechanisms: learners go first, AI flags errors rather than fixing them, checking is part of the workflow, and assessment happens without AI (source: The _Cognitive Offloading_ Paradox.md).
 
 ## Connections to Other Sources
 

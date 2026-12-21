@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/misc/Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/video/New Book Podcast_ AI Unplugged_ The Hype and Hope in Education Futures.md`, `raw/blog/AI is making you faster AND slower, better AND worse at your job.md`, `raw/blog/The _Cognitive Offloading_ Paradox.md`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-21
 
 ---
 
@@ -149,22 +149,20 @@ Design remains the decisive variable. What Liu et al. add that Stanford does not
 
 (source: Meta-analysis on the influence of AI agents on K-12 student cognitive performance.md)
 
-## The Zone 2/3 Distinction: Why "AI Harms Learning" Was Incomplete
+## Does Design Change the Result? The Offloading Survey
 
-[[hardman-cognitive-offloading-paradox]] (Hardman, synthesizing Wang & Zhang, 2026) provides the most important contextual finding for all of Key Finding 1: the negative studies measured one specific condition — and a different design condition produces opposite results.
+[[hardman-cognitive-offloading-paradox]] offers one possible reading of Key Finding 1: the negative studies tested AI use without design, and designed use might give different results. It rests on a survey of 912 students in China, Europe and the US (Wang & Zhang, 2026), which found a **U-shaped link** between offloading work to AI and self-reported transformative learning (source: The _Cognitive Offloading_ Paradox.md). In Hardman's interpretation (source: The _Cognitive Offloading_ Paradox.md):
 
-Wang & Zhang (2026), 912 students across China/Europe/US, found a **U-shaped relationship** between AI cognitive offloading and transformative learning:
+- **Zone 2** (scattered use, which Hardman says is most current use) is worse than no AI.
+- **Zone 3** (delegating whole categories of work) is best, if the freed capacity goes into higher-order thinking.
 
-- **Zone 2** (scattered, half-hearted AI use — *most current AI use*): **Worst outcomes** — adds coordination overhead without freeing enough cognitive capacity; measurably *worse than no AI at all*
-- **Zone 3** (committed, strategic delegation of entire task categories): **Best outcomes** — genuine cognitive reallocation to higher-order work, producing deep assumption-questioning and perspective-shifting
+Treating AI as a partner was linked to both more critical checking (β=0.335) and more offloading (β=0.351), and both were linked to deeper learning (source: The _Cognitive Offloading_ Paradox.md).
 
-Critically: partnership orientation with AI simultaneously activated both **vigilance** (β=0.335) and **strategic offloading** (β=0.351), and both independently predicted transformative learning. Treating AI as an intellectual collaborator makes learners *more* critical, not less. (source: The Evidence Base on AI in K-12 Report.pdf)
+**How this compares with Key Finding 1.** The two kinds of evidence are not equal. The Turkey study and the crutch-effect study tested students on unassisted exams. Wang & Zhang is a survey measuring self-reported learning, its curve came from a post-hoc analysis, and the wiki knows it only secondhand. It does not overturn the experimental findings, and labeling those studies "Zone 2" is an interpretation, since none of them measured zones.
 
-**How this maps onto Key Finding 1**: The Turkey study (Bastani), the crutch effect (Fischer), the cognitive debt study (Kosmyna), and the Gerlich critical-thinking findings all measured Zone 2 conditions — unstructured, habitual AI access without design for strategic delegation. Their negative findings are not wrong; they describe the modal deployment condition. Wang & Zhang show that Zone 3 design flips the outcome.
+**The performance-capability gap (Xu et al., 2026).** Hardman cites a review of 35 studies in which the effect was g=0.751 for AI-assisted performance and g=0.369 for independent performance (source: The _Cognitive Offloading_ Paradox.md). This supports assessing students without AI.
 
-**The Xu et al. (2026) performance-capability gap**: Across 35 studies, AI-assisted performance g=0.751 vs. independent performance g=0.369. The gap is large and consistent — directly supporting Principle 6 (assess without scaffolding). Students who look capable with AI may be operating entirely in Zone 2.
-
-The practical implication: the design question is not "restrict AI or allow it" but "Zone 2 or Zone 3." Zone 2 is the default and it should be actively designed against. Zone 3 requires structure: whole-category delegation, learner-first sequencing, verification built into workflow, and unassisted assessment. (source: The _Cognitive Offloading_ Paradox.md)
+**What it suggests for practice** (source: The _Cognitive Offloading_ Paradox.md): have learners think first, build checking into the workflow, and include unassisted assessment. The advice to delegate whole categories of work is the least tested part, especially for K-12 students (wiki observation).
 
 ## Organizational Evidence: The Productivity Funnel
 

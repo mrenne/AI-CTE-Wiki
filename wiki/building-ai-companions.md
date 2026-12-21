@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/Building AI Companions.pdf`, `raw/blog/AI is making you faster AND slower, better AND worse at your job.md`, `raw/blog/The _Cognitive Offloading_ Paradox.md`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-21
 
 ---
 
@@ -157,17 +157,17 @@ A Socratic guardrail added to ChatGPT produces the same failure Khanmigo's initi
 
 ---
 
-## The Offloading Paradox: Empirical Support for Zone 3 Design
+## The Offloading Paradox: Related Survey Evidence
 
-[[hardman-cognitive-offloading-paradox]] (Hardman, 2026) adds a critical empirical layer to this paper's architecture argument. Wang & Zhang (2026) found that **partnership orientation** with AI simultaneously activates both vigilance (β=0.335) and strategic offloading (β=0.351) — and both independently predict transformative learning. The same tool, framed as an intellectual collaborator rather than a passive answer-machine, produces opposite outcomes.
+[[hardman-cognitive-offloading-paradox]] reports a survey of 912 students (Wang & Zhang, 2026) in which those who saw AI as a partner reported both more critical checking (β=0.335) and more offloading (β=0.351). Both were linked to self-reported transformative learning (source: The _Cognitive Offloading_ Paradox.md). The results are associations, and the wiki has not read the paper itself.
 
-This validates the paper's three-foundation framework from the learner's side. The Pedagogical foundation (preserve productive struggle, design for transfer) corresponds to Zone 3's requirement that freed cognitive capacity be directed to higher-order work. The Adaptive foundation (metacognitive calibration, learner modeling) corresponds to the vigilance pathway Wang & Zhang identify. The Responsible Design foundation corresponds to the structural design question: will the deployment design produce Zone 2 or Zone 3 conditions?
+The findings are consistent with this paper's framework, though they do not test it (wiki inference). The Pedagogical foundation (preserve productive struggle, design for transfer) fits the idea that freed capacity should go to higher-order work. The Adaptive foundation (metacognitive calibration, learner modeling) fits the emphasis on critical checking.
 
-**The cognitive partnership vs. social anthropomorphism distinction**: Kropp et al. (2026), cited in [[hardman-ai-faster-slower]], found that "AI buddy/mentor" framing makes reviewers sloppier. Wang & Zhang found that "intellectual collaborator" framing activates critical vigilance. These findings are compatible:
-- **Cognitive partnership** = treating AI as an intellectual collaborator you think *with* and actively evaluate → more vigilance, more strategic delegation, better learning
-- **Social anthropomorphism** = treating AI as a trusted peer/friend whose outputs you accept → less critical scrutiny, reduced epistemic monitoring
+**Partnership versus friendship**: Kropp et al. (2026), cited in [[hardman-ai-faster-slower]], found that "AI buddy/mentor" framing makes reviewers sloppier. The wiki reads the two findings as compatible:
+- **Cognitive partnership** = treating AI as a collaborator you think *with* and actively evaluate, linked to more checking
+- **Social anthropomorphism** = treating AI as a trusted friend whose outputs you accept, linked to less scrutiny
 
-The distinction matters for Responsible Design (Foundation 3): institutions should explicitly frame AI as a cognitive tool requiring active evaluation — not as a tutor, mentor, or companion who can be trusted passively. The persona design choices that maximize engagement (warm, named, relational AI tutors) may be precisely the design choices that reduce the vigilance needed for Zone 3 learning. (source: The _Cognitive Offloading_ Paradox.md)
+For Responsible Design (Foundation 3), this suggests framing AI as a tool that needs active evaluation. Warm, named, relational AI tutors may raise engagement while lowering the scrutiny learners need (wiki inference).
 
 ## Workplace-Scale Validation: The Five-Effects Taxonomy
 

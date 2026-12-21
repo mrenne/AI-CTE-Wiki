@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/Building AI Companions.pdf`, `raw/PDF/The Evidence Base on AI in K-12 Report.pdf`, `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/PDF/Agentivism.pdf`, `raw/PDF/One Click Away.pdf`, `raw/blog/AI is making you faster AND slower, better AND worse at your job.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-21
 
 ---
 
@@ -40,7 +40,7 @@ The strongest evidence is the **practice-versus-exam pattern**: when assisted an
 
 The largest US school trial does not fit the paradox neatly. In the two-year Khanmigo trial ([[one-click-away-khanmigo-rct]]), students did not show inflated assisted performance followed by an unassisted crash. Instead they mostly *did not use* the tutor's help: the median student messaged it on a third of practice days, and only 14.5% of messages contained real mathematical reasoning. Achievement gains matched what structured practice without AI predicts (source: One Click Away.pdf). Help-avoidance, not over-reliance, was the binding problem. The wiki treats this as a neighboring failure mode with the same lesson (task activity is not learning), not as a direct test of the paradox.
 
-The paradox also depends on how AI is used. [[hardman-cognitive-offloading-paradox]] argues that large, deliberate delegation paired with structured reflection ("Zone 3") can free capacity for higher-order thinking rather than eroding it. The paradox describes undesigned use, not every use.
+The paradox may also depend on how AI is used. [[hardman-cognitive-offloading-paradox]] argues that large, deliberate delegation paired with structured reflection ("Zone 3") can free capacity for higher-order thinking rather than eroding it. The paradox describes undesigned use, not every use.
 
 ## Beyond the classroom
 

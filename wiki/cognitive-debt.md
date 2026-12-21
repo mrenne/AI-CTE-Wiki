@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/Your Brain on ChatGPT.pdf`, `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/PDF/The Illusion of Understanding.pdf`, `raw/PDF/Building AI Companions.pdf`, `raw/blog/The _Cognitive Offloading_ Paradox.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/Agentivism.pdf`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-21
 
 ---
 
@@ -99,20 +99,19 @@ The cognitive debt concept has direct implications for how AI should be sequence
 
 4. **The AI Mastery Continuum's sequencing** — Literacy → Fluency → Agency → Mastery — implies a progression that could mitigate cognitive debt if learners are required to demonstrate competence before advancing. Requiring reconstructive internalization (see [[agentivism]]) at each level prevents the passive consumption that drives debt accumulation.
 
-## The Offloading Paradox: Locating Cognitive Debt on the U-Curve
+## The Offloading Paradox: Does Debt Depend on How AI Is Used?
 
-Wang & Zhang (2026), synthesized in [[hardman-cognitive-offloading-paradox]], provide the most important contextualizing evidence for cognitive debt in the wiki: cognitive debt is a **Zone 2 phenomenon**, not an inevitable consequence of all AI use.
+[[hardman-cognitive-offloading-paradox]] suggests that cognitive debt may depend on how AI is used rather than follow from all use. It reports a survey of 912 students (Wang & Zhang, 2026) that found a U-shaped link between offloading work to AI and self-reported deep learning (source: The _Cognitive Offloading_ Paradox.md). Hardman describes the curve as three zones (source: The _Cognitive Offloading_ Paradox.md):
 
-Their 912-student cross-cultural study identifies a U-shaped relationship between AI offloading and deep learning:
-- **Zone 1** (no AI): Full cognitive load — learning happens, slowly
-- **Zone 2** (scattered, half-hearted use): **Worst outcomes** — coordination overhead without freed capacity, measurably worse than no AI at all. *This is where the Gerlich, Kosmyna, Bastani, Fischer, and Lehmann negative findings were operating*
-- **Zone 3** (committed, strategic delegation of entire task categories): **Best outcomes** — genuine cognitive reallocation to higher-order work AI cannot do
+- **Zone 1** (no AI): full cognitive load; learning happens, slowly.
+- **Zone 2** (scattered use): the lowest point, with the effort of managing AI but little freed capacity.
+- **Zone 3** (delegating whole categories of work): the highest point, if the freed capacity goes into higher-order thinking.
 
-The mechanism that prevents cognitive debt in Zone 3: **partnership orientation** activates both vigilance (critical evaluation of AI outputs, β=0.337) and strategic offloading (β=0.351) simultaneously. Both independently predict transformative learning — questioning assumptions, shifting frameworks, restructuring understanding. The freed cognitive capacity gets invested in exactly the higher-order work that builds durable capability.
+Students who saw AI as a partner reported both more critical checking of its output (β=0.335) and more offloading (β=0.351), and both were linked to deeper learning (source: The _Cognitive Offloading_ Paradox.md).
 
-This does not contradict the Kosmyna study — it contextualizes it. The EEG evidence documents what Zone 2 produces when AI is used without design (no structure for what to delegate or how to redirect freed capacity). Zone 3 is the design condition that prevents debt accumulation: large enough delegation to genuinely free cognitive capacity, combined with a deliberate structure for investing that capacity in higher-order reflection.
+**How far this goes.** The study is a survey, so it shows association, not cause. The curve came from a post-hoc analysis, the zones are Hardman's interpretation, and the wiki has not read the paper itself. Hardman says the earlier negative studies measured Zone 2 (source: The _Cognitive Offloading_ Paradox.md), but none of them measured zones, and Kosmyna's participants wrote whole essays with ChatGPT, which is not obviously "scattered" use (wiki observation).
 
-The practical implication: **Zone 2 should be actively avoided** in educational AI design, not just Zone 1 failure modes. Scattered AI assists — the default for students with unstructured AI access — are demonstrably worse than no AI at all. The fix is not restriction; it is structured Zone 3 design. (source: The _Cognitive Offloading_ Paradox.md)
+**What it suggests for practice.** Unstructured AI use is the pattern to be most wary of, and design may matter more than simple restriction. Whether large-scale delegation protects against cognitive debt has not been tested in the wiki's sources.
 
 ## Relational Debt: An Extension
 
@@ -157,7 +156,7 @@ A second Microsoft study (2025, presented at CHI) found the same pattern in know
 
 The significance for cognitive debt: this is not a small-sample academic preprint. It comes from the company running a $4B AI education program, using their own platform data, and it produces the same conclusion — confidence and capability diverge when AI is used without structured pedagogy. The mechanism matches exactly: AI use without deliberate design produces performance gains (confidence, output quality) while undermining the cognitive processes that create durable understanding.
 
-Spelhaug's prescribed fix — technology that "promotes thinking and learning versus just being answering machines," agents designed to hold students at a productive threshold where "the system's not going to deliver it for you" — is a direct operational description of what Zone 3 design looks like in practice (see [[hardman-cognitive-offloading-paradox]]): structure that prevents passive delegation and routes freed cognitive capacity into reconstruction and reflection.
+Spelhaug's prescribed fix — technology that "promotes thinking and learning versus just being answering machines," agents designed to hold students at a productive threshold where "the system's not going to deliver it for you" — resembles what Hardman calls Zone 3 design in practice (see [[hardman-cognitive-offloading-paradox]]): structure that prevents passive delegation and routes freed cognitive capacity into reconstruction and reflection.
 
 ## Limitations of the Concept
 

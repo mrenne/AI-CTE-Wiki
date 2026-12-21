@@ -1382,3 +1382,15 @@ The two PDFs were read in full as text; figures shown only in charts were not ex
 3. **Summaries** on 13 pages cut to one or two sentences; facts that appeared only in a summary were moved into the page body. In cems-augmented-leadership, "surveyed" corrected to "held in-depth discussions with"
 
 **Total pages updated**: 15
+
+---
+
+## 2026-12-21 — Correction: offloading claim softened
+
+The wiki had treated Hardman's "Zone 2 / Zone 3" reading of Wang & Zhang (2026) as a proven result. It rests on one survey of self-reported learning, a post-hoc curve, and a secondhand account. Softened in `README.md`, `wiki/index.md`, cognitive-debt, evidence-base-ai-k12, agentivism, building-ai-companions and learning-performance-paradox.
+
+**Also corrected**: a figure in cognitive-debt (β=0.337, should be 0.335); a citation in evidence-base-ai-k12 that credited the Wang & Zhang results to the wrong source file
+
+**Open**: the Wang & Zhang paper is not in `raw/`; reviewing it would settle how strong the claim is
+
+**Total pages updated**: 5
