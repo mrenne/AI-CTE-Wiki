@@ -121,7 +121,7 @@ Hardman's recommendations, roughly ordered by leverage:
 |---|---|
 | Learning-performance paradox ([[building-ai-companions]]) | Workplace analog at 100K+ scale: production speed up 740%, shipped output up only 20%; same drain mechanism |
 | AI optimised for output quality undermines learning ([[evidence-base-ai-k12]]) | Quality drag mechanism: AI reproduces common practice, not best; average quality falls as volume rises |
-| Prompt-level guardrails are insufficient ([[building-ai-companions]]) | "Enter high in the chain" principle: powerful tool entering low beats modest tool entering high |
+| Prompt-level guardrails are insufficient ([[building-ai-companions]]) | "Enter high in the chain" principle: a modest tool entering high beats a powerful tool entering low (by analogy from coding data) |
 | AI sycophancy reduces critical evaluation ([[ai-sycophancy]]) | Anthropomorphism compounds sycophancy: framing AI as colleague reduces reviewer scrutiny |
 | Educator-facing AI shows more consistent positive evidence ([[evidence-base-ai-k12]]) | Validated: Effect 5 (better) only appears with scaffolded, domain-specific, high-chain deployment |
 | AI won't automatically transform outcomes ([[ai-unplugged-murgatroyd]], [[stanford-ai-index-education-2026]]) | Hard numbers: 95% no return, 80% failure rate, 60% abandonment without data foundation |

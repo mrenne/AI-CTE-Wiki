@@ -1428,3 +1428,13 @@ The wiki had treated Hardman's "Zone 2 / Zone 3" reading of Wang & Zhang (2026) 
 **Not done**: possible link between token-cost limits and falling work use; four older pages; four files with a byte-order mark
 
 **Total pages updated**: 9
+
+---
+
+## 2026-12-21 — Correction: two more overstated claims softened
+
+1. canaries-coal-mine-brynjolfsson: complementary AI use "actively helps" experienced workers changed to an association, matching the paper's wording. The same claim softened in `wiki/index.md`
+2. `wiki/index.md`: "enter high in the chain" is no longer called the "decisive" factor in AI deployment; it is an analogy from software-developer data, not tested on learning
+3. **Error fixed**: a table row in hardman-ai-faster-slower had the "enter high" principle backwards
+
+**Total pages updated**: 2
