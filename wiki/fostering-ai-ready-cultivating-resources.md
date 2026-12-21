@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-21
 
 ---
 
@@ -35,7 +35,7 @@ Dr. Ben Hertz-Shargel, Global Head of Grid Edge at Wood Mackenzie, framed AI's r
 
 Applying the [[ai-occupational-exposure-index]] methodology, both Agriculture and Energy & Natural Resources cluster AIOE averages sit **close to the national average** — Agriculture slightly below, Energy & Natural Resources slightly above — placing this grouping in the middle of the four studied so far, more exposed than Building & Moving but less exposed than Caring for Communities. (source: Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf)
 
-As in the other three reports, the exceptions are concentrated in bachelor's-degree-requiring science and management occupations: **Natural sciences managers (AIOE 1.33), Biological scientists (AIOE 1.01), and Environmental scientists (AIOE 0.93)** score well above the national mean, driven by cognitive-task intensity (data analysis, research, regulatory compliance). By contrast, hands-on field and production roles score low — **Farmworkers and laborers (AIOE −1.6)** among the most insulated occupations across the entire four-report series. This is the same education-stratification pattern documented in every other report in the series (source: Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf, citing Felten et al., 2021).
+As in the other three reports, the exceptions are concentrated in bachelor's-degree-requiring science and management occupations: **Natural sciences managers (AIOE 1.33), Biological scientists (AIOE 1.01), and Environmental scientists (AIOE 1.01; corrected December 2026 from 0.93, which is the score for civil engineering technologists and technicians)** score well above the national mean, driven by cognitive-task intensity (data analysis, research, regulatory compliance). By contrast, hands-on field and production roles score low — **Farmworkers and laborers (AIOE −1.6)** among the most insulated occupations across the entire four-report series. This is the same education-stratification pattern documented in every other report in the series (source: Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf, citing Felten et al., 2021).
 
 ## Recommendations
 
@@ -65,3 +65,6 @@ A companion resource, [[responsive-by-design-career-clusters]] (Advance CTE, Aug
 - [[nber-data-centers-local-economies]]
 - [[perkins-v-and-clna]]
 - [[education-to-workforce-data-systems]]
+- [[cluster-agriculture]]
+- [[cluster-energy-natural-resources]]
+- [[career-clusters-overview]]

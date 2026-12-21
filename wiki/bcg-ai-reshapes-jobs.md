@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-21
 
 ---
 
@@ -24,12 +24,12 @@ See [[ai-labor-disruption-segments]] for a full concept page. Summary of the six
 
 | Segment | Share | Automation | Augmented? | Demand | Examples |
 |---|---|---|---|---|---|
-| **Amplified** | 5% | High | Yes | Expandable | Software engineers |
-| **Rebalanced** | 14% | Mixed | Yes | Expandable | Financial advisors, doctors (some tasks) |
-| **Divergent** | 12% | High | Partial | Expandable | Entry-level analysts, junior consultants |
-| **Substituted** | 12% | High | No | Bounded | Call center reps, data entry clerks |
-| **Enabled** | 23% | Low–Moderate | Yes | Various | Nurses, social workers, skilled trades |
-| **Limited-Exposure** | 34% | Low (<25%) | n/a | Various | Physicians (physical), teachers, construction workers |
+| **Amplified** | 5% | High | Yes | Expandable | Software engineers, many lawyers |
+| **Rebalanced** | 14% | Mixed | Yes | Expandable | Content marketing, academic research |
+| **Divergent** | 12% | High | Partial | Expandable | Insurance sales agents, IT support technicians |
+| **Substituted** | 12% | High | No | Bounded | Call center representatives, certain financial-analyst roles |
+| **Enabled** | 23% | Low–Moderate | Yes | Various | Clinical assistants, lab technicians |
+| **Limited-Exposure** | 34% | Low (<25%) | n/a | Various | Physicians, teachers |
 
 43% of US jobs exceed the 40% task-automation threshold — significant in aggregate, but the three-factor analysis dramatically changes the implications. (source: ai-will-reshape-more-jobs-than-it-replaces.pdf)
 
@@ -67,11 +67,11 @@ The 34% of roles classified as **Limited-Exposure** (less than 25% automation po
 - Sustained human interaction
 - Contextual judgment in variable settings
 
-These are the roles in healthcare support, early childhood education, construction, skilled trades, food service, and personal care — exactly the sectors that [[cte-and-ai]] prepares students to enter. BCG's taxonomy provides the most rigorous quantitative confirmation of the [[relational-economy]] thesis: that structural change will expand employment in precisely the domains that require embodied human presence.
+BCG's own examples of this segment are physicians and teachers (source: ai-will-reshape-more-jobs-than-it-replaces.pdf). **Wiki inference:** the description also fits many roles that [[cte-and-ai]] prepares students for, such as hands-on healthcare support, early childhood education, construction and the skilled trades. BCG does not name those occupations, and the wiki has not seen its role-level data, so this fit is the wiki's reading and not a BCG finding. It is consistent with the [[relational-economy]] thesis. BCG also notes that its analysis does not account for future breakthroughs such as humanoid robotics (source: ai-will-reshape-more-jobs-than-it-replaces.pdf).
 
 ## Enabled Roles: AI as Amplifier Without Displacement Risk
 
-The 23% classified as **Enabled** receive AI capability without facing automation risk — AI augments what they do but cannot substitute the core function (physical, relational, or contextual). Nurses, social workers, and skilled tradespeople gain AI tools without the job-elimination risk that Substituted roles face.
+The 23% classified as **Enabled** receive AI capability without facing automation risk — AI augments what they do but cannot substitute the core function (physical, relational, or contextual). BCG's examples are clinical assistants and lab technicians: their work stays hands-on or patient-facing while AI supports documentation, workflow coordination and parts of diagnostic analysis (source: ai-will-reshape-more-jobs-than-it-replaces.pdf).
 
 Combined, Limited-Exposure (34%) + Enabled (23%) = **57% of US jobs** that either gain from AI or are substantially insulated from elimination. This is a significantly more optimistic picture than the "47% at risk" narrative from Frey & Osborne (2013) that has dominated policy discourse. (source: ai-will-reshape-more-jobs-than-it-replaces.pdf)
 
@@ -98,6 +98,19 @@ BCG explicitly notes what this analysis does *not* do:
 ## A Global Employer View of the Same Split (December 2026)
 
 The WEF's 2027 employer survey reaches a similar picture with different methods: AI as the largest driver of job churn but nearly zero net effect, clerical and customer-facing roles declining most, and physical, care and specialist technical roles growing (source: WEF_Future_of_Jobs_Report_2027.pdf; see [[wef-future-of-jobs-2027]]). It also expects declining roles to lean toward end-to-end automation (48%) and growing roles toward human-supervised augmentation (44%), close to BCG's Substituted and Amplified/Rebalanced segments ([[ai-labor-disruption-segments]]).
+
+## Correction (December 2026)
+
+Earlier versions of this page gave example occupations for each segment that BCG does not name: financial advisors and doctors (Rebalanced), entry-level analysts and junior consultants (Divergent), data entry clerks (Substituted), nurses, social workers and skilled trades (Enabled), and construction workers (Limited-Exposure). The table and text now use only the examples in BCG's text and Exhibits 5 and 6 (source: ai-will-reshape-more-jobs-than-it-replaces.pdf):
+
+- **Amplified:** software engineers, many lawyers
+- **Rebalanced:** content marketing, academic research
+- **Divergent:** insurance sales agents, IT support technicians
+- **Substituted:** call center representatives, certain financial-analyst roles
+- **Enabled:** clinical assistants, lab technicians
+- **Limited-Exposure:** physicians, teachers
+
+The wiki's argument that hands-on CTE occupations sit in the two lower-automation segments is an inference from BCG's definitions. Pages that stated it as a BCG finding were corrected on the same date: [[ai-labor-disruption-segments]], [[cte-and-ai]], [[cluster-construction]] and [[cluster-healthcare-human-services]].
 
 ## Related pages
 

@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-21
 
 ---
 
@@ -40,7 +40,7 @@ The result is six distinct segments, not a spectrum. A role's landing point depe
 
 **What happens**: AI automates some tasks within the role while creating new tasks (managing AI outputs, handling escalations, building prompts). The role changes composition substantially but headcount is relatively stable.
 
-**Canonical examples**: Financial advisors (AI handles portfolio screening; advisor handles relationship management, complex planning); some physician specialties (AI handles imaging review; physician handles diagnosis communication and care coordination).
+**BCG's examples**: Content marketing, where budgets cap demand while brands need more targeted content, and academic research (source: ai-will-reshape-more-jobs-than-it-replaces.pdf). *Corrected December 2026: this page earlier listed financial advisors and physician specialties, which BCG does not name.*
 
 **Worker experience**: Role transformation is real and requires active adaptation. Workers who adapt gain leverage; workers who don't face skill obsolescence within an otherwise stable headcount environment.
 
@@ -54,7 +54,7 @@ The result is six distinct segments, not a spectrum. A role's landing point depe
 
 **What happens**: AI automates the junior and routine tasks within the role; senior/complex functions persist or grow. Entry-level positions contract; senior positions hold or expand. The pipeline that creates senior workers through junior experience is disrupted.
 
-**Canonical examples**: Junior consultants, entry-level analysts, early-career legal associates. The tasks that formed career on-ramps (document review, basic research, data formatting) are automated first.
+**BCG's examples**: Insurance sales agents and IT support technicians. For insurance sales, AI automates routine work such as lead qualification, quote generation and policy comparisons, which entry-level staff often handle (source: ai-will-reshape-more-jobs-than-it-replaces.pdf). *Corrected December 2026: this page earlier listed junior consultants, entry-level analysts and legal associates, which BCG does not name.*
 
 **Worker experience**: Bifurcated. Experienced workers are largely protected. Entry-level workers face a hiring squeeze — their starting positions are the ones AI targets. "AI fluency may become an increasingly important complement to tenure." (source: ai-will-reshape-more-jobs-than-it-replaces.pdf)
 
@@ -68,7 +68,7 @@ The result is six distinct segments, not a spectrum. A role's landing point depe
 
 **What happens**: AI replaces the core function of the role; demand does not expand to compensate; headcount contracts. This is the displacement scenario.
 
-**Canonical examples**: Call center customer service representatives, routine data entry clerks, document processing workers.
+**BCG's examples**: Call center representatives and certain financial-analyst roles (source: ai-will-reshape-more-jobs-than-it-replaces.pdf). *Corrected December 2026: BCG does not name data entry clerks or document processing workers.*
 
 **Worker experience**: Highest displacement risk. The role's core tasks are exactly what AI does well, and customers or employers do not value the human element enough to pay a premium for it.
 
@@ -82,11 +82,11 @@ The result is six distinct segments, not a spectrum. A role's landing point depe
 
 **What happens**: AI gives these workers new capabilities — better information, decision support, administrative automation — without threatening the core function that requires physical presence, human interaction, or contextual judgment.
 
-**Canonical examples**: Nurses (AI assists documentation and medication review; the physical care function is not automated), social workers, skilled tradespeople.
+**BCG's examples**: Clinical assistants and lab technicians. Their work stays hands-on or patient-facing while AI supports documentation, workflow coordination and parts of diagnostic analysis (source: ai-will-reshape-more-jobs-than-it-replaces.pdf). *Corrected December 2026: BCG does not name nurses, social workers or skilled tradespeople.*
 
 **Worker experience**: Net positive if AI adoption is managed well. Workers gain leverage without facing displacement. The primary risk is that organizations capture productivity gains through workload increases rather than investing in worker flourishing or headcount growth.
 
-**CTE relevance**: The largest single segment relevant to CTE programs. Healthcare, skilled trades, early childhood education, and social services all fall here. BCG's framework confirms that these roles are structurally insulated from substitution while gaining AI capability. This supports [[cte-and-ai]]'s argument that CTE sectors have a distinct advantage in navigating AI disruption.
+**CTE relevance** (wiki inference): Clinical assistants and lab technicians come through CTE health pathways. By BCG's description of this segment (core work that depends on physical presence, personal interaction or domain expertise), many other hands-on CTE occupations may belong here or in Limited-Exposure. BCG does not say so, and the wiki has not seen its role-level data.
 
 ---
 
@@ -96,11 +96,11 @@ The result is six distinct segments, not a spectrum. A role's landing point depe
 
 **What happens**: Current AI cannot meaningfully automate the core tasks. Work is defined by physical presence, fine motor dexterity, sustained personal relationship, or real-time contextual adaptation in variable physical environments.
 
-**Canonical examples**: Physicians (physical examination and relationship-intensive care), elementary school teachers, construction workers, personal care aides.
+**BCG's examples**: Physicians and teachers (source: ai-will-reshape-more-jobs-than-it-replaces.pdf). *Corrected December 2026: BCG does not name construction workers or personal care aides.*
 
 **Worker experience**: Largely insulated from displacement by current AI. The primary AI impact is administrative (documentation, scheduling) rather than core-function displacement. This may change as physical AI/robotics advance — a limitation BCG explicitly notes.
 
-**CTE relevance**: The single most important segment for CTE policy. 34% of all US jobs — approximately 56 million workers — fall here. The BCG data provides the most rigorous quantitative confirmation of the [[relational-economy]] thesis: that structural change will expand employment in precisely the domains that require embodied human presence. The sectors CTE trains — healthcare, hospitality, construction, early childhood — are the core of this 34%.
+**CTE relevance** (wiki inference): 34% of US jobs fall here, about 56 million of the roughly 165 million in BCG's dataset. BCG describes the work as contextual, relationship-driven or dependent on physical presence (source: ai-will-reshape-more-jobs-than-it-replaces.pdf). That description fits many occupations CTE trains for, in healthcare, hospitality, construction and early childhood education, and is consistent with the [[relational-economy]] thesis. It is not a BCG finding about CTE: BCG names only physicians and teachers. ⚠ BCG says its analysis does not account for future breakthroughs such as humanoid robotics (source: ai-will-reshape-more-jobs-than-it-replaces.pdf).
 
 ---
 

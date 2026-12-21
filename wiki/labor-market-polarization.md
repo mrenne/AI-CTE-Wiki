@@ -30,7 +30,7 @@ Result: rising wages and employment for high-skill workers; stagnant wages for l
 - Between 1980–2018, new work for non-college workers shifted to lower-paid personal services
 - Between 1987–2017, automation significantly outpaced task reinstatement (Acemoglu & Restrepo, 2022), shrinking labor's share of national income
 - Between 1960–1980, US blue-collar employment fell 10 percentage points while clerical, managerial, and professional jobs expanded
-- Retail sales employment fell 25% from 2013–2023 due to automation and digital platforms
+- The share of retail sales employment in the US fell 25% between 2013 and 2023, which the report links to online shopping and self-checkout (corrected December 2026: the figure is a fall in share, not in the number of jobs)
 
 ## The Era of AI Uncertainty
 

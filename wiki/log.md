@@ -1508,3 +1508,27 @@ Both report opinions and advice. Neither has new data.
 
 **Maintenance note**: the page is not generated from the wiki. When a finding it cites is corrected in the wiki, the page must be updated by hand.
 
+---
+
+## 2026-12-21 — Career Cluster pages for the remaining eleven clusters; corrections found while writing them
+
+**What**: the approved cluster template was applied to the eleven clusters without a page. All 14 Career Clusters now have one. Each page was drafted from evidence already in the wiki, with numbers re-checked against the source documents.
+
+**Pages created (11)**: `wiki/cluster-advanced-manufacturing.md`, `wiki/cluster-supply-chain-transportation.md`, `wiki/cluster-education.md`, `wiki/cluster-public-service-safety.md`, `wiki/cluster-arts-entertainment-design.md`, `wiki/cluster-hospitality-events-tourism.md`, `wiki/cluster-agriculture.md`, `wiki/cluster-energy-natural-resources.md`, `wiki/cluster-financial-services.md`, `wiki/cluster-management-entrepreneurship.md`, `wiki/cluster-marketing-sales.md`
+
+**Pages updated**: career-clusters-overview (status table now carries the three evidence ratings for all 14 clusters; new cross-cluster observations), national-career-clusters-framework, the four Fostering AI-Ready pages, career-clusters-financial-business-digital, responsive-by-design-career-clusters (links), cte-and-ai, index, README.
+
+**Corrections** (each checked against the source):
+1. **BCG example occupations.** bcg-ai-reshapes-jobs, ai-labor-disruption-segments, cte-and-ai, cluster-construction, cluster-healthcare-human-services, nyt-teens-trade-classes, index and README said or implied that BCG places nurses, social workers, skilled trades, construction workers and other CTE occupations in its Enabled and Limited-Exposure segments. BCG's text and exhibits name only clinical assistants and lab technicians (Enabled) and physicians and teachers (Limited-Exposure). Examples for the other four segments were also wrong. The CTE fit is now labeled as a wiki inference.
+2. **Duplicated score tables.** The Building & Moving report's tables for Supply Chain & Transportation and for Construction carry identical numbers row for row. Scores from both are now marked unconfirmed on fostering-ai-ready-building-moving, cluster-construction, cluster-supply-chain-transportation and cte-and-ai. The unverified "−1.1 to −1.5" range for electricians and HVAC technicians on cte-and-ai was removed.
+3. **Environmental scientists** score 1.01, not 0.93 (fostering-ai-ready-cultivating-resources).
+4. **Jesse Anglen** is identified by the report only as CEO & Founder of Rapid Innovations. The description "CEO of an AI company with a direct commercial interest" was removed from fostering-ai-ready-creating-experiencing and cte-and-ai.
+5. **Robert Morton's quote** on advertising now uses the report's wording, and an unsourced reason attached to it was removed.
+6. **Retail sales**: the 25% fall from 2013 to 2023 is in the share of employment, not the number of jobs (labor-market-polarization).
+7. **Hub readings** for Education and Public Service & Safety changed from "above average" to "slightly above average", the report's wording.
+
+**Checked and found correct**: the Türkiye finding that scores fell for students of lower-performing teachers (in the Stanford review); the −1.7% April 2026 figure for the least-exposed early-career jobs (in Figure 1 of the Stanford June note).
+
+**Flagged, not resolved**: which of the two duplicated tables is correct; paramedics are listed under Public Service & Safety in the Caring for Communities report but mapped only to Healthcare & Human Services in the crosswalk; several ranks on the new pages are wiki counts from the order of a figure and are labeled as such.
+
+**Total pages created**: 11 | **Total pages updated**: 14 (plus index and README)

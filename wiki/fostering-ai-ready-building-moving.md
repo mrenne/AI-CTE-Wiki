@@ -40,6 +40,8 @@ Applying the [[ai-occupational-exposure-index]] methodology, the report finds Bu
 
 The exceptions are the "high-skill" occupations with higher entry-education requirements: **Industrial Engineers (AIOE 1.14), Mechanical Engineers (AIOE 1.00), Buyers and Purchasing Agents (AIOE 0.85), Civil Engineers (AIOE 0.85), and Industrial Production Managers (AIOE 0.51)** all score above the national mean, driven by their higher share of cognitive tasks. By contrast, most hands-on trade occupations score well below zero: **Laborers and freight/stock/material movers (AIOE −1.71), Landscaping and groundskeeping workers, Industrial truck and tractor operators (−1.40), Welders/cutters/solderers/brazers (−1.20), Industrial machinery mechanics (−1.13), Heavy and tractor-trailer truck drivers (−1.15)**. (source: Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf)
 
+⚠ **A possible error in the source (found December 2026).** The report's Table 2 (Supply Chain & Transportation) and Table 3 (Construction) carry identical figures in every column, row for row, for different occupations. For example, heavy truck drivers and supervisors of construction trades both show −1.15, and purchasing agents and civil engineers both show 0.85 (source: Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf). At least one table must be wrong, and the wiki cannot tell which. The Supply Chain and Construction scores quoted above (buyers and civil engineers 0.85, laborers and material movers −1.71, truck drivers −1.15) are therefore unconfirmed. Table 1 (Advanced Manufacturing) is not affected (wiki check of the PDF, 2026-12-21).
+
 Across the three clusters, Advanced Manufacturing's average AIOE sits just slightly above the overall national average, while Construction and Supply Chain & Transportation both roughly mirror the national average. As with the other reports in this series, the finding is explicitly not a displacement forecast: "where there are higher AIOE scores, there is a higher likelihood that AI will be integrated into those fields of work" — for bachelor's-level Building & Moving roles, that integration is framed as enhancement of human labor, not replacement. (source: Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf)
 
 ## Recommendations
@@ -73,3 +75,5 @@ A companion resource, [[responsive-by-design-career-clusters]] (Advance CTE, Aug
 - [[work-based-learning]]
 - [[cluster-construction]]
 - [[career-clusters-overview]]
+- [[cluster-advanced-manufacturing]]
+- [[cluster-supply-chain-transportation]]

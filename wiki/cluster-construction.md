@@ -21,11 +21,11 @@
 
 ## What AI could affect
 
-**Evidence: Moderate.** Ratings use the scale on [[career-clusters-overview]]. Three measures agree, but all are estimates of exposure.
+**Evidence: Moderate.** Ratings use the scale on [[career-clusters-overview]]. Two measures agree, but both are estimates of exposure, and one score table is unconfirmed.
 
 - **Least-exposed grouping.** Building & Moving has the lowest exposure of the four groupings scored. Construction's own average is close to the national average (source: Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf; see [[fostering-ai-ready-building-moving]]).
-- **The split is by education.** Civil engineers score 0.85, above the national average of zero. Welders score −1.20 (source: Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf).
-- **Other rankings agree.** Electricians and construction laborers sit at the bottom of rankings for both generative-AI and remote-work exposure (source: The Broken Ladder.pdf; see [[broken-ladder]]). BCG classes construction workers as "Limited-Exposure" and skilled trades as "Enabled" (source: ai-will-reshape-more-jobs-than-it-replaces.pdf; see [[bcg-ai-reshapes-jobs]]).
+- **The split is by education.** Welders score −1.20, well below the national average of zero (source: Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf). ⚠ The same report gives civil engineers 0.85 and electricians −1.12, but its Construction table repeats the numbers of its Supply Chain & Transportation table row for row. At least one table is wrong, so the Construction scores are unconfirmed (wiki check of the PDF, 2026-12-21; see [[fostering-ai-ready-building-moving]]).
+- **Another ranking agrees.** Electricians and construction laborers sit at the bottom of rankings for both generative-AI and remote-work exposure (source: The Broken Ladder.pdf; see [[broken-ladder]]). BCG's job analysis does not name construction occupations. Its low-automation segments are described by physical presence and hands-on work, which fits the trades by inference only (source: ai-will-reshape-more-jobs-than-it-replaces.pdf; see [[bcg-ai-reshapes-jobs]]).
 - **⚠ What these measures leave out.** The wiki has no source on robotics or automated equipment in construction (wiki observation).
 
 ## What AI is being used for
@@ -70,6 +70,7 @@
 - **Young workers' outcomes.** No employment data by age for any construction trade.
 - **Robotics and automated equipment.** Nothing measured.
 - **The design sub-cluster.** No scores or job data for drafters or architects.
+- **Confirmed exposure scores** for electricians, plumbers, HVAC technicians, carpenters and civil engineers, because of the table problem noted above.
 - **Employment totals and pay** for the cluster and its sub-clusters.
 
 ## Related pages

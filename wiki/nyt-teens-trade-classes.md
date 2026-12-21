@@ -4,7 +4,7 @@
 
 **Sources**: `raw/video/These Teens Are Choosing Trade Classes to AI-Proof Their Futures.md`, `raw/misc/Mark Zuckerberg Says America Needs 'Hundreds Of Thousands' Of Skilled Tradespeople As Meta Launches Workforce Academy To Provide 'Free Training'.md`, `raw/misc/Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs.md`, `raw/blog/AI, jobs, and the next generation.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-21
 
 ---
 
@@ -137,7 +137,7 @@ The two sources are methodologically complementary rather than duplicative: this
 | Wiki claim | This source's contribution |
 |---|---|
 | CTE occupations doubly insulated from WFH and GenAI ([[broken-ladder]]) | Students independently articulate the physical-presence insulation argument |
-| BCG Limited-Exposure segment (34%) maps to CTE pipelines ([[ai-labor-disruption-segments]]) | Ground-level behavioral evidence: students in the AI capital are choosing these sectors |
+| BCG's Limited-Exposure segment (34%) plausibly includes many hands-on CTE occupations, by wiki inference ([[ai-labor-disruption-segments]]) | Ground-level behavioral evidence: students in the AI capital are choosing these sectors |
 | CTE discovery pathway requires institutional exposure ([[cte-futures-aci-webinar]]) | 95%+ of students had never used tools before; choice required the program to exist |
 | Trade stigma limits CTE enrollment ([[applied-co-intelligence-report]]) | Directly observed: immigrant family pressure; parent resistance for demonstrably skilled students |
 | California state investment in CTE infrastructure ([[nber-data-centers-local-economies]]) | 2021 grant doubling created the programs students are now entering |

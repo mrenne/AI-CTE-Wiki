@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf`, `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-21
 
 ---
 
@@ -29,7 +29,7 @@ The report characterizes the sector's current AI deployment as decision-support 
 
 **Arts, Entertainment, & Design**: generative platforms (DALL-E, RunwayML) accelerate concept art and illustration; CodeDesign.ai lets non-technical users build functional websites via AI-generated templates. In gaming, "Motion Learning" platforms let AI systems learn complex physical movements (from sports, martial arts, dance) and apply them to game character animation, replacing frame-by-frame manual animation with AI-assisted storyboarding. In film, AI tools now assist pre-production (storyboards, previsualization), production (visual effects, dialogue generation), and post-production (color grading, editing, AI-composed music scoring tailored to scene mood). (source: Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf)
 
-Robert Morton, Board Member of the Australian Cinematographers Society AI Committee, described the industry as still pre-mass-adoption: "We're not seeing it just yet. It's like that little thing just on the horizon... there's still a limited amount of AI artists." He named three commercial examples of AI-produced advertising he'd observed by mid-2025 (Toys 'R' Us, Coca-Cola's 2024 Christmas campaign, a KFC "spec ad" made without the brand's involvement), and predicted advertising would be "the first place to get tackled with AI" given its shorter format and faster production cycles. (source: Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf)
+Robert Morton, Board Member of the Australian Cinematographers Society AI Committee, described the industry as still pre-mass-adoption: "We're not seeing it just yet. It's like that little thing just on the horizon... there's still a limited amount of AI artists." He named three commercial examples of AI-produced advertising he'd observed by mid-2025 (Toys 'R' Us, Coca-Cola's 2024 Christmas campaign, a KFC "spec ad" made without the brand's involvement), and said: "I think advertising will be the 1st place to get tackled with AI." (source: Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf)
 
 A significant barrier to mass AI adoption in this cluster is energy cost: producing a single 5-second AI-generated video requires **3.7 million joules — equivalent to running a microwave for over an hour** (EVOTEK, 2025). Disney and other major studios use AI but largely behind closed doors, a caution stemming from contractual limits negotiated with the Writers Guild of America after the 2023 Writers Strike, in which AI use was a central bargaining issue. (source: Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf)
 
@@ -49,7 +49,7 @@ Unlike the other three reports in this series, this report includes one intervie
 
 The report's own Conclusion explicitly cites Anglen's framing — "we lack the century-long adaptation period that characterized previous technological shifts" — while still landing on a substantially more moderate final assessment: that Creating & Experiencing jobs "retain substantial relevance and human value," with AI serving primarily as a production tool rather than a wholesale replacement for human creative and hospitality judgment. (source: Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf)
 
-**This is a direct contradiction worth flagging against the wiki's dominant labor-market narrative.** Anglen's ~100%-of-knowledge-workers-in-5-years prediction stands in stark opposition to [[bcg-ai-reshapes-jobs]]'s 12%-Substituted figure, [[apocalypse-no-galloway]]'s "AI apocalypse is marketing" argument, [[ai-job-apocalypse-klein]]'s case for why mass AI unemployment probably won't happen, and the [[relational-economy]] thesis this wiki has built up across dozens of sources. Unlike those sources, Anglen's claim (a) is not tied to a named study or dataset, (b) comes from the CEO of an AI company with a direct commercial interest in the technology's perceived transformative power, and (c) is presented by the report's own authors as an outlier view rather than the report's conclusion. It is included here per the wiki's citation rule to note contradictions explicitly, not because the wiki's editors find it independently well-supported — no comparable empirical case for Anglen's 60%/100%/5-year figures is provided by the source document itself. (source: Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf)
+**This is a direct contradiction worth flagging against the wiki's dominant labor-market narrative.** Anglen's ~100%-of-knowledge-workers-in-5-years prediction stands in stark opposition to [[bcg-ai-reshapes-jobs]]'s 12%-Substituted figure, [[apocalypse-no-galloway]]'s "AI apocalypse is marketing" argument, [[ai-job-apocalypse-klein]]'s case for why mass AI unemployment probably won't happen, and the [[relational-economy]] thesis this wiki has built up across dozens of sources. Unlike those sources, Anglen's claim (a) is not tied to a named study or dataset, (b) comes from an interviewee the report identifies only as "CEO & Founder of Rapid Innovations," and (c) is presented by the report's own authors as an outlier view rather than the report's conclusion. It is included here per the wiki's citation rule to note contradictions explicitly, not because the wiki's editors find it independently well-supported — no comparable empirical case for Anglen's 60%/100%/5-year figures is provided by the source document itself. (source: Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf)
 
 ## Recommendations
 
@@ -76,3 +76,6 @@ A companion resource, [[responsive-by-design-career-clusters]] (Advance CTE, Aug
 - [[labor-market-polarization]]
 - [[transferable-skills]]
 - [[perkins-v-and-clna]]
+- [[cluster-arts-entertainment-design]]
+- [[cluster-hospitality-events-tourism]]
+- [[career-clusters-overview]]

@@ -33,7 +33,7 @@
 | Home health and personal care aides | −0.16 |
 | Nursing assistants | −0.27 |
 
-- **BCG's categories agree.** Nurses and social workers are "Enabled": AI adds to what they can do without replacing the core work. Physicians are "Limited-Exposure" (source: ai-will-reshape-more-jobs-than-it-replaces.pdf; see [[bcg-ai-reshapes-jobs]]).
+- **BCG's categories agree for the roles it names.** Clinical assistants and lab technicians are "Enabled": the work stays hands-on or patient-facing while AI supports documentation and parts of diagnostic analysis. Physicians are "Limited-Exposure". BCG does not name nurses or social workers (source: ai-will-reshape-more-jobs-than-it-replaces.pdf; see [[bcg-ai-reshapes-jobs]]).
 - **Administrative tasks are the exposed part.** One simulation names cognitive and administrative tasks in healthcare among those open to automation (source: The economics of AI in spring 2026.md; see [[ai-economics-scan-2026]]). The Health Data & Administration sub-cluster includes medical records specialists, medical secretaries and transcriptionists (source: Full_Framework_Crosswalk.xlsx). The wiki has no exposure scores for those jobs, so their higher risk is a wiki inference.
 
 ## What AI is being used for

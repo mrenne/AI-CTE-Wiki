@@ -79,3 +79,5 @@ A companion resource, [[responsive-by-design-career-clusters]] (Advance CTE, Aug
 - [[ai-literacy]]
 - [[cluster-healthcare-human-services]]
 - [[career-clusters-overview]]
+- [[cluster-education]]
+- [[cluster-public-service-safety]]
