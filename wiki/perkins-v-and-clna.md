@@ -2,9 +2,9 @@
 
 **Summary**: Concept page for Perkins V, the main federal CTE funding law, and its Comprehensive Local Needs Assessment (CLNA) requirement. The CTE-sector sources in the wiki treat the CLNA as an existing, already-funded vehicle for keeping programs aligned with AI-driven labor-market change; this page sets out what the sources say the law requires, how they propose to use it, and how thin the evidence that it works is.
 
-**Sources**: `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/PDF/Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`
+**Sources**: `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/PDF/Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/blog/3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md`, `raw/blog/AI Changes the Game for CTE - National School Boards Association.md`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-21
 
 ---
 
@@ -68,6 +68,15 @@ These are the wiki's inferences, not claims made by the sources.
 3. **Employer consultation should ask about tools and tasks, not just job titles.** The webinar's point that employers use AI tools educators have never heard of suggests consultation should cover how work is changing inside occupations ([[cte-and-ai]], [[work-based-learning]]).
 4. **Outcome data is the missing half.** A needs assessment says what to build; it cannot say whether it worked. Linking CLNA decisions to graduate employment and earnings data would address the evidence gap above (see [[education-to-workforce-data-systems]]).
 
+## Two Further Practitioner Sources (added December 2026)
+
+- **Advisory groups.** A September 2025 school-board magazine feature quotes Cameron Sublett advising districts to meet with workforce advisory groups to hear how local employers use AI before changing curriculum or staff training (source: AI Changes the Game for CTE - National School Boards Association.md; see [[nsba-ai-changes-game-cte]]). The article does not mention Perkins or the CLNA. The link to this page's argument is a wiki inference.
+- **Grant-rule flexibility.** At a July 2026 congressional briefing, Michael Tinsley of the Tennessee Board of Regents said current federal and state flexibility has let colleges build new programs and employer partnerships. He flagged proposed changes to the federal Uniform Grant Guidance (2 CFR Part 200) as a possible obstacle to moving quickly (source: 3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md; see [[advance-cte-congressional-briefing-cte-ai]]).
+
+⚠ **Needs verification.** The changes were proposed to take effect October 1, 2026 (source: 3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md). The wiki has no source on the outcome, or on how the rule would affect Perkins grants.
+
+Both sources come from within the CTE field, so caveat 2 above still applies.
+
 ## Related pages
 
 - [[applied-co-intelligence-report]]
@@ -90,3 +99,5 @@ These are the wiki's inferences, not claims made by the sources.
 - [[education-to-workforce-data-systems]]
 - [[dol-ai-literacy-framework]]
 - [[ai-literacy]]
+- [[advance-cte-congressional-briefing-cte-ai]]
+- [[nsba-ai-changes-game-cte]]

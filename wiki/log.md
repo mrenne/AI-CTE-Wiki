@@ -1455,3 +1455,41 @@ The wiki had treated Hardman's "Zone 2 / Zone 3" reading of Wang & Zhang (2026) 
 **Claims revised by the new review**: "design is the decisive variable" and "educator AI outperforms student AI" softened in README, index and related pages; counts of strong and US K-12 studies updated
 
 **Total pages created**: 1 | **Total pages updated**: 15
+
+---
+
+## 2026-12-21 — Ingest: Advance CTE Guidebook and Framework Crosswalk; pilot Career Cluster pages
+
+**Sources**: `raw/advance-cte/guidebook/Guidebook-National-Career-Clusters-Framework.pdf`, `raw/advance-cte/crosswalk/Full_Framework_Crosswalk.xlsx` (downloaded from careertech.org at the user's request)
+
+**Why**: the project's goal is now to show how generative AI affects careers in all 14 Career Clusters. This is the first step of the restructure.
+
+**Pages created**: `wiki/national-career-clusters-framework.md`, `wiki/career-clusters-overview.md`, `wiki/cluster-digital-technology.md`, `wiki/cluster-healthcare-human-services.md`, `wiki/cluster-construction.md`. The three cluster pages use only evidence already in the wiki, plus the two new sources for structure.
+
+**Corrections**: "16 Career Clusters" changed to 14 on responsive-by-design-career-clusters, applied-co-intelligence-model and index. The cross-cutting cluster discrepancy is partly resolved on responsive-by-design-career-clusters and cte-and-ai.
+
+**Flagged, not resolved**: the Guidebook says six Cluster Groupings; Advance CTE's website says five plus three Cross-Cutting Clusters.
+
+**Total pages created**: 5 | **Total pages updated**: 7 (plus index and README)
+
+---
+
+## 2026-12-21 — Ingest: Advance CTE congressional briefing blog; ASBJ "AI Changes the Game for CTE"
+
+**Sources**:
+1. `raw/blog/3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md` — Advance CTE blog, August 17, 2026, on a July 2026 House CTE Caucus briefing (Rep. Suzanne Bonamici, Cameron Sublett, Michael Tinsley).
+2. `raw/blog/AI Changes the Game for CTE - National School Boards Association.md` — Glenn Cook, *American School Board Journal* (NSBA), September 15, 2025.
+
+Both report opinions and advice. Neither has new data.
+
+**Pages created**: `wiki/advance-cte-congressional-briefing-cte-ai.md`, `wiki/nsba-ai-changes-game-cte.md`
+
+**Pages updated**: applied-co-intelligence-model ("ergonomic AI"; three competencies), cte-and-ai, ai-education-policy-and-legislation (Bonamici framework; Uniform Grant Guidance watch item), ai-literacy, transferable-skills, perkins-v-and-clna, responsive-by-design-career-clusters, career-clusters-overview, cluster-healthcare-human-services, cluster-construction, cte-futures-aci-webinar (link only), index, README counts.
+
+**Flagged, not resolved**:
+- Sublett's September 2025 statement that AI will not necessarily put a premium on technical skills differs in emphasis from the July 2026 briefing. Recorded on transferable-skills.
+- The Uniform Grant Guidance revisions were proposed to take effect October 1, 2026. Outcome unknown; marked as needing verification.
+- The blog implies *Responsive by Design* was released in July 2026; the wiki says August 2026, from the file name. Marked as needing verification.
+- The Atlanta school example is mostly augmented and virtual reality, with a small stated role for AI.
+
+**Total pages created**: 2 | **Total pages updated**: 11 (plus index and README)

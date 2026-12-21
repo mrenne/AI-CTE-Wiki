@@ -2,7 +2,7 @@
 
 **Summary**: Durable, human-centered competencies — critical thinking, ethical reasoning, empathy, collaboration, problem-solving — that AI cannot yet replicate and that research shows are increasingly critical to long-term career mobility.
 
-**Sources**: `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/blog/What will be scarce_.md`, `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/blog/Why the Middle Path of AI Literacy May Be the Future of English Class.md`, `raw/video/The Job Market Is Going Away (Here’s What’s Replacing It).md`, `raw/blog/AI, jobs, and the next generation.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/blog/The secret to human ‘brilliance’ that AI just can’t match.md`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`
+**Sources**: `raw/PDF/Applied-Co-Intelligence–Preparing-Career-and-Technical-Education-Learners-for-an-AI-Driven-Workforce-FINAL.pdf`, `raw/blog/What will be scarce_.md`, `raw/blog/Why the A.I. Job Apocalypse (Probably) Won’t Happen.md`, `raw/PDF/ai-will-reshape-more-jobs-than-it-replaces.pdf`, `raw/blog/Why the Middle Path of AI Literacy May Be the Future of English Class.md`, `raw/video/The Job Market Is Going Away (Here’s What’s Replacing It).md`, `raw/blog/AI, jobs, and the next generation.md`, `raw/misc/Employers step in to fill the AI education gap.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/blog/The secret to human ‘brilliance’ that AI just can’t match.md`, `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/PDF/Canaries_August2026.pdf`, `raw/misc/The College Degrees Considered Safest From AI Disruption.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`, `raw/blog/3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md`, `raw/blog/AI Changes the Game for CTE - National School Boards Association.md`, `raw/PDF/Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf`
 
 **Last updated**: 2026-12-21
 
@@ -220,6 +220,15 @@ Burning Glass finds employers' postings shifting toward these skills (source: 6b
 
 The report urges programs to teach these skills through practice and give students ways to prove them. Postings show what employers ask for, not whether the skills lead to hiring or higher pay.
 
+## Do Technical Skills Still Carry a Premium? Two Statements a Year Apart (added December 2026)
+
+⚠ Two sources quote Cameron Sublett with different emphasis.
+
+- **September 2025.** "AI is going to put a premium on the transferrable skills that allow students to think creatively and critically, and not necessarily a premium on technical skills." (source: AI Changes the Game for CTE - National School Boards Association.md; see [[nsba-ai-changes-game-cte]])
+- **July 2026.** Advance CTE's summary of a congressional briefing says technical skills do not fade into the background, and quotes Sublett: "You can't entirely AI your way through electrical work on a house… yet." It lists technical expertise first among three competencies programs must teach (source: 3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md; see [[advance-cte-congressional-briefing-cte-ai]]).
+
+**How the wiki reads this.** The statements are not a flat contradiction. The first is about which skills gain value. The second is about which skills remain necessary, and its "yet" leaves room for change. The wiki's exposure evidence fits the second better for hands-on work: Building & Moving is the least AI-exposed of the four cluster groupings scored (source: Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf; see [[ai-occupational-exposure-index]]). Neither statement is backed by data in its source.
+
 ## Related pages
 
 - [[applied-co-intelligence-report]]
@@ -252,3 +261,5 @@ The report urges programs to teach these skills through practice and give studen
 - [[dol-ai-literacy-framework]]
 - [[wef-future-of-jobs-2027]]
 - [[fewer-rungs-new-bridges-burning-glass]]
+- [[advance-cte-congressional-briefing-cte-ai]]
+- [[nsba-ai-changes-game-cte]]

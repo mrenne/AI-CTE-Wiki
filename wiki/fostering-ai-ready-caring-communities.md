@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-21
 
 ---
 
@@ -77,3 +77,5 @@ A companion resource, [[responsive-by-design-career-clusters]] (Advance CTE, Aug
 - [[labor-market-polarization]]
 - [[perkins-v-and-clna]]
 - [[ai-literacy]]
+- [[cluster-healthcare-human-services]]
+- [[career-clusters-overview]]

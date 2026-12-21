@@ -89,3 +89,5 @@ This page should be revisited and expanded if/when Advance CTE, ERO, or another 
 - [[entry-level-labor-market]]
 - [[nyt-ai-slowing-young-worker-hiring]]
 - [[fewer-rungs-new-bridges-burning-glass]]
+- [[cluster-digital-technology]]
+- [[career-clusters-overview]]

@@ -4,6 +4,16 @@ A structured knowledge base on generative AI and its impact on K-12 education, w
 
 ---
 
+## Career Clusters
+
+| Page | Description |
+| --- | --- |
+| [[career-clusters-overview]] | Hub: status of the wiki's AI evidence for each of the 14 Career Clusters, the page template, evidence ratings, and data still needed |
+| [[national-career-clusters-framework]] | Advance CTE Guidebook and crosswalk: 14 clusters, 72 sub-clusters, 851 occupations mapped; what changed from the 16-cluster framework |
+| [[cluster-digital-technology]] | Pilot: strongest evidence of entry-level harm, concentrated in routine coding; security, data and AI roles growing; no evidence on sub-baccalaureate roles |
+| [[cluster-healthcare-human-services]] | Pilot: exposure near average; young health aides' employment growing; administrative roles likely more exposed but unmeasured |
+| [[cluster-construction]] | Pilot: trades among the least exposed; data center demand is real but local and temporary; no data on young workers or robotics |
+
 ## Source Summaries
 
 | Page                               | Description                                                                                                           |
@@ -54,7 +64,7 @@ A structured knowledge base on generative AI and its impact on K-12 education, w
 | [[senate-hearing-ai-k12-education]] | Senate HELP subcommittee hearing (C-SPAN, Jun 2026): no causal long-term studies exist; "cognitive surrender" in federal testimony; Delaware AI Assurance Lab; Alabama Data Scholars program; PowerSchool breach (62M students) |
 | [[quanthub-data-scholars-2026-update]] | QuantHub blog (Jul 2026): 2026 Alabama Data Scholars cohort — 52 interns/23 orgs; curriculum mapped to 43 internship roles/20 industries/17 skill categories; Track A (AI & Tech) vs Track B (Data & Business Analytics) |
 | [[canaries-coal-mine-brynjolfsson]] | Brynjolfsson, Chandar & Chen (Stanford/NBER; updated Aug 2026, data through Jun 2026): ADP payroll data on millions of workers — 19% "kept-pace" employment shortfall for AI-exposed 22-25 year-olds, still widening; automation (not complementary use) drives the decline; direct replication of the Lambert & Schindler WFH specification reverses in ADP data |
-| [[responsive-by-design-career-clusters]] | Advance CTE (Aug 2026): illustrative AI-use examples across all 16 Career Clusters/6 Cluster Groupings; four state implementation strategies; first coverage of Financial Services and Digital Technology clusters; flags a Cluster Grouping naming discrepancy |
+| [[responsive-by-design-career-clusters]] | Advance CTE (Aug 2026): illustrative AI-use examples across all 14 Career Clusters/6 Cluster Groupings; four state implementation strategies; first coverage of Financial Services and Digital Technology clusters; flags a Cluster Grouping naming discrepancy |
 | [[goldman-sachs-ai-labor-squeeze]] | Goldman Sachs via CNBC (Aug 2026): first cross-country labor-market evidence in the wiki — call centers 27-39% below trend across US/Canada/Germany; entry-level workers bear 2-6x the AI-exposure hiring drag of the broader workforce; 15-20% AI adoption across developed economies |
 | [[safest-college-degrees-forbes]] | Forbes (Aug 2026): recent-grad unemployment at 5.6% vs 4.2% overall (NY Fed, Q2 2026); 15 "AI-resistant" majors from BLS projections, six CTE-pipeline occupations among them; durable-skills list converges with the wiki's transferable-skills framework |
 | [[ny-fed-recent-grads-labor-market]] | NY Fed recent-graduate tracker and data file: Q3 2026 unemployment 5.2%, underemployment 42.5%; same-age advantage smallest since 1990; real pay flat since 1990; CS/computer engineering high unemployment but low underemployment; 73 majors; bachelor's only |
@@ -77,6 +87,8 @@ A structured knowledge base on generative AI and its impact on K-12 education, w
 | [[goldman-ai-displacement-cyclical]] | Goldman Sachs (Briggs) via Fortune (Oct 2026): up to 9% of US workers displaced over the AI transition, but displacement concentrates in recessions; routine-job share falls in recession steps; past displacement ran through layoffs, not hiring; current headwind modest |
 | [[experience-debt-dayforce]] | Dayforce survey via HCA Magazine (Oct 2026): "experience debt", the capability cost when AI removes learning-by-doing; 65% say people are losing ability to do tasks AI now does; 54% see knowledge concentrating; self-reported, vendor source |
 | [[ai-rebounding-boomerang-employees]] | CNBC on an SHL survey (Oct 2026): "AI rebounding", nearly 1 in 5 US workers say they were laid off or replaced by AI and asked back; Orgvue: 32% of firms that cut for AI rehired; "contextual intelligence"; vendor survey, self-attributed |
+| [[advance-cte-congressional-briefing-cte-ai]] | Advance CTE blog (Aug 2026) on a July 2026 House CTE Caucus briefing: three competencies taught together, industry-specific AI tools, "ergonomic AI", grant-rule watch item; opinion, no new data |
+| [[nsba-ai-changes-game-cte]] | American School Board Journal feature (Sept 2025): advice for boards on AI in CTE, Atlanta career academy example, AI literacy must be taught on purpose; opinion, no outcome data |
 |                                    |                                                                                                                       |
 
 ---
@@ -257,3 +269,5 @@ A structured knowledge base on generative AI and its impact on K-12 education, w
 - **Large employers expect churn, not collapse, and are discounting degrees**: the WEF's 2027 survey ([[wef-future-of-jobs-2027]]) expects AI to create and displace roughly equal numbers of jobs by 2032, with the largest gains in agriculture, construction and nursing. Employers rank AI literacy the top core skill, cut the weight they give university degrees to 23% (from 45% in 2023), and turn back to apprenticeships, but most see AI-driven skill erosion without acting on it.
 - **AI is shrinking entry-level hiring partly by breaking the hiring process**: an MIT working paper ([[ai-hiring-signal-erosion-mit]]) estimates that untrustworthy AI-era applications explain about one-fifth of the fall in entry-level relative to experienced hiring, separately from automation and remote work. Construction, repair and licensed health care are among the better-protected fields; office and personal-service work are among the least.
 - **For workers without degrees, hands-on skill is the gate and most ladders still lead to a degree**: Burning Glass ([[fewer-rungs-new-bridges-burning-glass]]) finds 1,202 of 1,431 upward moves from no-degree jobs lead to jobs typically asking for a bachelor's; between no-degree jobs, 46% of the skills gap is hands-on or credentialed and AI can help with only 17%
+- **The wiki is being reorganized around the 14 Career Clusters**: three pilot cluster pages separate what AI could affect, what it is used for, and what is happening to jobs. They show strong job evidence only for Digital Technology, and none yet on CTE completers themselves (see [[career-clusters-overview]], [[cluster-digital-technology]], [[cluster-healthcare-human-services]], [[cluster-construction]])
+- **Practitioners say the AI that matters in CTE is industry-specific**: a July 2026 congressional briefing ([[advance-cte-congressional-briefing-cte-ai]]) and a 2025 school-board feature ([[nsba-ai-changes-game-cte]]) both argue for teaching AI inside each occupation, with industry partners at the table. Both are opinion, and they differ in emphasis on whether technical skills keep their premium ([[transferable-skills]])

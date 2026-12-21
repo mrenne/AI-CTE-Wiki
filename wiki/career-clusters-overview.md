@@ -1,0 +1,107 @@
+# Career Clusters and AI: Overview
+
+**Summary**: The hub for the wiki's cluster-by-cluster evidence on how AI is affecting careers. Three pilot cluster pages exist; the other eleven clusters have only grouping-level exposure scores or nothing measured.
+
+**Sources**: `raw/PDF/Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`, `raw/blog/3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md`, `raw/blog/AI Changes the Game for CTE - National School Boards Association.md`
+
+**Last updated**: 2026-12-21
+
+---
+
+## Purpose
+
+The goal of this project is to show how generative AI is affecting careers in all 14 Career Clusters of the [[national-career-clusters-framework]]. This page tracks how far the wiki has got. Three pilot cluster pages exist so far.
+
+## How each cluster page is organized
+
+Every cluster page uses the same sections:
+
+1. **The cluster at a glance**: sub-clusters, occupations, and what the cluster replaced.
+2. **What AI could affect**: exposure measures.
+3. **What AI is being used for**: examples and usage data.
+4. **What is happening to jobs**: employment, hiring and projections, with attention to entry-level workers.
+5. **What programs should consider**: implications for CTE.
+6. **Gaps**: what the wiki cannot yet say.
+
+Sections 2 to 4 are kept apart on purpose. Exposure does not predict outcomes: customer service representatives and software developers are about equally exposed, but the first group shrank and the second grew (source: 6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf; see [[fewer-rungs-new-bridges-burning-glass]]).
+
+## Evidence ratings
+
+Each cluster page rates its evidence on a scale the wiki defines:
+
+| Rating | Meaning |
+|---|---|
+| Strong | Several independent datasets measure the same thing |
+| Moderate | One measured dataset, or several exposure indices that agree |
+| Weak | Examples, forecasts, employer expectations or expert opinion |
+| None | Nothing in the wiki |
+
+## Status of the 14 clusters
+
+| Cluster | Measured exposure so far | Cluster page |
+|---|---|---|
+| Advanced Manufacturing | Slightly above the national average | Not started |
+| Construction | About average; trades well below | [[cluster-construction]] (pilot) |
+| Supply Chain & Transportation | About average | Not started |
+| Education | Above average | Not started |
+| Healthcare & Human Services | About average | [[cluster-healthcare-human-services]] (pilot) |
+| Public Service & Safety | Above average | Not started |
+| Arts, Entertainment, & Design | Slightly above average | Not started |
+| Hospitality, Events, & Tourism | Slightly below average | Not started |
+| Agriculture | Slightly below average | Not started |
+| Energy & Natural Resources | Slightly above average | Not started |
+| Financial Services | Not measured | Not started; see [[career-clusters-financial-business-digital]] |
+| Digital Technology | Not measured as a cluster; top occupations highly exposed | [[cluster-digital-technology]] (pilot) |
+| Management & Entrepreneurship | Not measured | Not started; see [[career-clusters-financial-business-digital]] |
+| Marketing & Sales | Not measured | Not started; see [[career-clusters-financial-business-digital]] |
+
+The exposure readings come from four reports that use the same index, built from 2021 scores (source: Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf; Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf; Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf; Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf; see [[ai-occupational-exposure-index]]). They describe what AI could affect, not what it has done.
+
+## What the three pilots show
+
+These are wiki observations from comparing the pilot pages.
+
+- **The most-studied cluster is the most exposed one.** Digital Technology has several independent datasets on jobs. Construction has none on how young workers are faring.
+- **Education level matters inside every cluster.** Occupations needing a bachelor's degree score highest on exposure in all four groupings studied (source: Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf; Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf; Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf; Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf; see [[ai-occupational-exposure-index]]). A cluster average hides this.
+- **Total jobs and entry-level jobs can move in opposite directions.** Software work is the clearest case ([[cluster-digital-technology]]).
+- **No pilot has job evidence on CTE completers themselves.** The job data covers bachelor's graduates or all workers in an occupation.
+- **Little on physical automation.** The wiki's sources are mostly about AI software. It has almost nothing on robotics in construction or care work.
+
+## Practitioner support for a field-by-field approach
+
+Two practitioner sources say the AI tools that matter differ by industry. Panelists at a July 2026 congressional briefing said most CTE fields have their own AI tools, beyond the well-known chatbots (source: 3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md; see [[advance-cte-congressional-briefing-cte-ai]]). A professor who trains CTE teachers said tools used in engineering and manufacturing may not be used in hospitality (source: AI Changes the Game for CTE - National School Boards Association.md; see [[nsba-ai-changes-game-cte]]).
+
+This supports giving each cluster its own "What AI is being used for" section (wiki inference). These sources are opinion. They do not measure use, so they do not raise any cluster's evidence rating.
+
+## Data still needed
+
+None of these is in the wiki yet. They are plans, not findings.
+
+| Need | Candidate source |
+|---|---|
+| Size, pay, outlook and entry education for each occupation | Bureau of Labor Statistics employment, wage and projection files |
+| Exposure scores for all 14 clusters | Published occupation-level exposure indices, rolled up with the crosswalk |
+| What AI is being used for | Occupation-level usage data from AI companies; Census business surveys by industry |
+| Hiring and openings | Federal job-openings data by industry; job-posting data |
+| Robotics and physical automation | Industry robotics surveys; agriculture and transport adoption data |
+| CTE enrollment and credentials by cluster | Federal Perkins data; Advance CTE's employer-requested credentials dashboard |
+| Thin clusters | One or two industry studies each for supply chain, hospitality, agriculture, public safety and manufacturing |
+
+## Open decisions
+
+- **Which occupations to report.** Clusters include lawyers and engineers alongside aides and trades. The plan is to report each cluster twice: all occupations, and those reachable without a bachelor's degree. This needs the education-level data above.
+- **Geography.** National only so far.
+
+## Related pages
+
+- [[national-career-clusters-framework]]
+- [[cluster-digital-technology]]
+- [[cluster-healthcare-human-services]]
+- [[cluster-construction]]
+- [[career-clusters-financial-business-digital]]
+- [[ai-occupational-exposure-index]]
+- [[responsive-by-design-career-clusters]]
+- [[entry-level-labor-market]]
+- [[cte-and-ai]]
+- [[advance-cte-congressional-briefing-cte-ai]]
+- [[nsba-ai-changes-game-cte]]

@@ -1,10 +1,10 @@
 # Responsive by Design: Integrating AI Across the National Career Clusters Framework
 
-**Summary**: Advance CTE resource (August 2026) mapping concrete, illustrative examples of AI use across all 16 Career Clusters and all six modernized Cluster Groupings, plus a four-part state implementation strategy — the wiki's first source to cover the Financial Services and Management & Entrepreneurship/Marketing & Sales/Digital Technology clusters.
+**Summary**: Advance CTE resource (August 2026) mapping concrete, illustrative examples of AI use across all 14 Career Clusters and all six modernized Cluster Groupings, plus a four-part state implementation strategy — the wiki's first source to cover the Financial Services and Management & Entrepreneurship/Marketing & Sales/Digital Technology clusters.
 
-**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`
+**Sources**: `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`, `raw/video/Preparing CTE Learners for an AI-Driven Workforce_ Introducing An Applied Co-Intelligence Model.md`, `raw/advance-cte/guidebook/Guidebook-National-Career-Clusters-Framework.pdf`, `raw/blog/3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-21
 
 ---
 
@@ -18,7 +18,7 @@ The report positions itself explicitly as a **companion resource** to *The Conne
 
 Unlike the four "Fostering AI-Ready CTE Pipelines" reports ([[fostering-ai-ready-building-moving]], [[fostering-ai-ready-cultivating-resources]], [[fostering-ai-ready-caring-communities]], [[fostering-ai-ready-creating-experiencing]]), which apply the quantitative [[ai-occupational-exposure-index|AIOE and Task Routinization Index]] methodology to four cluster groupings, this report is **qualitative and illustrative**: three short bullet points of concrete AI use cases per Career Cluster, sourced mostly from the CTE Futures project, with footnoted citations back to the four existing reports plus a handful of new industry sources (Strategy, IBM, Harvard DCE, University of Cincinnati, academic journal articles on AI in marketing and management). (source: Responsive_By_Design_August_26_FINAL.pdf)
 
-Critically, it covers **all six Cluster Groupings and all 16 Career Clusters** — including two groupings the wiki had no prior source on:
+Critically, it covers **all six Cluster Groupings and all 14 Career Clusters** — including two groupings the wiki had no prior source on:
 
 - **Investing in the Future**: Financial Services
 - **Connecting & Supporting Success**: Management & Entrepreneurship, Marketing & Sales, Digital Technology (source: Responsive_By_Design_August_26_FINAL.pdf)
@@ -53,6 +53,17 @@ This report's six Cluster Groupings — Building & Moving, Cultivating Resources
 
 In this report, Digital Technology appears as one of three ordinary clusters *within* the Connecting & Supporting Success grouping, not as a crosscutting cluster spanning every pathway, and Financial Services is split out into its own "Investing in the Future" grouping rather than folded into "Managing & Connecting." Per the wiki's contradiction rule, this is noted rather than resolved: the National Career Clusters Framework's precise grouping/naming may have been revised again between February and August 2026, or the two sources may simply describe the framework at different levels of granularity. [[cte-and-ai]] has been updated to note this discrepancy. (source: Responsive_By_Design_August_26_FINAL.pdf)
 
+## Partly resolved by the Guidebook (December 2026)
+
+Advance CTE's Guidebook lists three Cross-Cutting Clusters: Digital Technology, Management & Entrepreneurship, and Marketing & Sales (source: Guidebook-National-Career-Clusters-Framework.pdf). So Digital Technology is cross-cutting, as the webinar said, and it sits with the other two, as this report shows. The Guidebook does not list Health Science or Education as cross-cutting, and the name "Managing & Connecting" does not appear in it. See [[national-career-clusters-framework]].
+
+*Corrected in December 2026: this page had said the report covers 16 Career Clusters. It covers 14.*
+
+## A Date Question, and a Confirmation (December 2026)
+
+- **Confirmation.** An Advance CTE blog post describes this report as covering "the 14 Career Clusters" (source: 3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md; see [[advance-cte-congressional-briefing-cte-ai]]). That matches the corrected count on this page.
+- **⚠ Date.** The same post is dated August 17, 2026, and says the report was released "last month," which would be July 2026 (source: 3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md). This page says August 2026. That date came from the PDF's file name; a search of the report's text on 2026-12-21 found no publication date. The release month needs verification.
+
 ## Related pages
 
 - [[applied-co-intelligence-model]]
@@ -67,3 +78,6 @@ In this report, Digital Technology appears as one of three ordinary clusters *wi
 - [[cte-and-ai]]
 - [[perkins-v-and-clna]]
 - [[ai-literacy]]
+- [[national-career-clusters-framework]]
+- [[career-clusters-overview]]
+- [[advance-cte-congressional-briefing-cte-ai]]

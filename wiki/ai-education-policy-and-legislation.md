@@ -2,9 +2,9 @@
 
 **Summary**: A concept page tracking concrete governmental and legislative instruments — state-level guidance frameworks, procurement standards, and proposed federal/state legislation — addressing AI in K-12 education, as distinct from the wiki's research findings and practitioner accounts.
 
-**Sources**: `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`
+**Sources**: `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md`, `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/blog/How employment is changing at Anthropic.md`, `raw/PDF/DOL AI Litreacy Framework.pdf`, `raw/blog/3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md`, `raw/blog/AI Changes the Game for CTE - National School Boards Association.md`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-21
 
 ---
 
@@ -78,6 +78,20 @@ These are advocacy proposals, not enacted policy. Nebraska's first dedicated CTE
 
 [[employment-at-anthropic]] describes three employer-side responses to AI disruption at Anthropic: broad stock ownership, an early warning system for at-risk roles, and internal redeployment. It concedes they "will not benefit those not hired to begin with," and calls for "farsighted government policy around retraining and income support" (source: How employment is changing at Anthropic.md). These are a company's own practices and recommendations, not enacted public policy.
 
+## A House CTE Caucus Briefing and a Grant-Rule Watch Item (July–August 2026)
+
+Advance CTE's summary of a July 2026 House CTE Caucus briefing adds three policy points (source: 3 Takeaways from Our Congressional Briefing on Career Technical Education and AI.md; see [[advance-cte-congressional-briefing-cte-ai]]):
+
+- **A forthcoming framework.** Rep. Suzanne Bonamici (D-OR), the caucus co-chair, described a framework meant to keep AI policy human-centered and focused on students, access and workforce needs. She called for more teacher support, including shared curricula and AI literacy training. The summary does not name the framework or give a date.
+- **Define quality early.** Cameron Sublett compared AI to early online learning, where fear crowded out the work of saying what good programs looked like. His advice: demystify the technology without downplaying risks, define high-quality AI-integrated learning, and develop tools responsibly.
+- **Uniform Grant Guidance.** Michael Tinsley flagged the Office of Management and Budget's proposed revisions to 2 CFR Part 200 as something for CTE to watch. He said some changes could make it harder for programs to move quickly. ACTE and Advance CTE filed joint comments, among nearly 500,000 received. Implementation was proposed for October 1, 2026.
+
+⚠ **Needs verification.** The wiki has no source on whether the grant rule was finalized or what it changed.
+
+At the district level, a September 2025 school-board magazine feature advises boards to involve CTE staff and industry partners in writing policies on responsible AI use, data and privacy (source: AI Changes the Game for CTE - National School Boards Association.md; see [[nsba-ai-changes-game-cte]]).
+
+Both sources are advocacy or interview journalism from within the CTE field, like the hearing testimony this page is built on.
+
 ## Related pages
 
 - [[senate-hearing-ai-k12-education]]
@@ -92,3 +106,5 @@ These are advocacy proposals, not enacted policy. Nebraska's first dedicated CTE
 - [[education-to-workforce-data-systems]]
 - [[dol-ai-literacy-framework]]
 - [[ai-literacy]]
+- [[advance-cte-congressional-briefing-cte-ai]]
+- [[nsba-ai-changes-game-cte]]

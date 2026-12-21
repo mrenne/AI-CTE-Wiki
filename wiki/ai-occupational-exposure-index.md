@@ -4,7 +4,7 @@
 
 **Sources**: `raw/PDF/Fostering-AI-Ready-Building-and-Moving-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Cultivating-Resources-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Caring-for-Communities-CTE-Pipelines.pdf`, `raw/PDF/Fostering-AI-Ready-Creating-and-Experiencing-CTE-Pipelines.pdf`, `raw/PDF/Responsive_By_Design_August_26_FINAL.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-21
 
 ---
 
@@ -69,3 +69,5 @@ As of August 2026, [[responsive-by-design-career-clusters]] (Advance CTE) provid
 - [[fostering-ai-ready-creating-experiencing]]
 - [[responsive-by-design-career-clusters]]
 - [[career-clusters-financial-business-digital]]
+- [[career-clusters-overview]]
+- [[national-career-clusters-framework]]
