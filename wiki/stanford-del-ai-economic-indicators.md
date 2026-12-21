@@ -1,8 +1,8 @@
 # Stanford DEL AI Economic Indicators (June 2026 Note and Monthly Updates)
 
-**Summary**: Covers the series' June 2026 research note and its November 2026 monthly update (data through October 2026, below). Research Note #1 from Stanford Digital Economy Lab (Brynjolfsson et al., June 2026) — three components tracking AI's actual labor market and macroeconomic impact with live ADP data on 4.6 million workers across 730+ occupations. Key finding: automation-type AI usage predicts employment decline for early-career workers; augmentation-type usage does not.
+**Summary**: Stanford Digital Economy Lab's series tracking AI's effects on jobs, adoption and the wider economy, covering the June 2026 research note and the November and December 2026 monthly updates. Employment of 22- to 25-year-olds in the most AI-exposed jobs is falling about 4% a year, and the decline is linked to automation-type AI use, not augmentation.
 
-**Sources**: `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`
+**Sources**: `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`, `raw/PDF/AIEI_MU_Dec26.pdf`
 
 **Last updated**: 2026-12-21
 
@@ -129,6 +129,8 @@ The capital share signal is consistent with the pattern that would precede a lab
 
 ## November 2026 Monthly Update (data through October 2026)
 
+*Superseded by the December update below, which revises some of these figures. Kept because comparing the two shows the revisions.*
+
 The November update is a one-page dashboard rather than a research note (source: AIEI_MU_Nov26.pdf). Its headline figures:
 
 | Component | November reading | Earlier readings |
@@ -146,7 +148,7 @@ The November update is a one-page dashboard rather than a research note (source:
 
 **A new measure of value outside GDP.** The GDP-B Surplus Observer estimates consumer value from free and low-cost AI tools, which "add little to GDP even when people value them highly" (source: AIEI_MU_Nov26.pdf). It offers one answer to why the productivity statistics look ordinary while use keeps growing ([[ai-economy-measurement-2026]]).
 
-**A change from the June note.** The June note described "some recent reversals in *workplace* AI adoption" (source: AIEI_RN01_Jun26.pdf). The November update shows steady growth in work use: 35% a year earlier, 43% three months earlier, 45% in May 2026 (source: AIEI_MU_Nov26.pdf). The two may describe different series; neither note reconciles them.
+**A change from the June note.** The June note described "some recent reversals in *workplace* AI adoption" (source: AIEI_RN01_Jun26.pdf). The November update shows steady growth in work use: 35% a year earlier, 43% three months earlier, 45% in May 2026 (source: AIEI_MU_Nov26.pdf). The two may describe different series; neither note reconciles them. The December update below shows the same survey falling to 40.5% in August.
 
 **The authors' caveats.** The pattern "alone does not show AI caused these declines"; exposure "may differ from actual AI adoption"; and ADP data "is not a measure of economy-wide employment, but it is an early-warning signal" (source: AIEI_MU_Nov26.pdf).
 
@@ -155,13 +157,57 @@ The November update is a one-page dashboard rather than a research note (source:
 1. **April 2026 early-career figure.** The June note reported **−4.2%** year-over-year for 22–25-year-olds in the most AI-exposed jobs as of April 2026 (source: AIEI_RN01_Jun26.pdf). The November update gives **−3.3%** for six months earlier, which is also April 2026 (source: AIEI_MU_Nov26.pdf). The difference may reflect data revision or a change in grouping (the November text refers to "the two most AI-exposed groups of jobs"); neither document explains it. Not resolved.
 2. **Dates inside the update.** The headline figure is labeled October 2026, while the chart is labeled October 2022 to September 2026 (source: AIEI_MU_Nov26.pdf). Minor.
 
-### Adoption figures in the wiki measure different things
+## December 2026 Monthly Update (data through November 2026)
 
-The 45% figure is the highest adoption estimate in the wiki. Most of the others measure different units (firms, establishments, a multi-survey estimate), so they are not contradictions. The exception is Microsoft's 31.3%: it counts a broader group (working-age adults using AI for anything), so it would be expected to be *higher* than 45%, not lower. ⚠ That gap is not explained by either source and is flagged, not resolved (see [[brad-smith-ai-jobs-next-generation]]).
+The December update leads with the value people place on AI, not jobs (source: AIEI_MU_Dec26.pdf). Its headline figures:
+
+| Component | December reading | Earlier readings, as given in December |
+|---|---|---|
+| **Canaries Dashboard**: employment change from a year earlier, ages 22–25, most AI-exposed jobs | **−4.2%** (November 2026) | −4.0% one month earlier; −3.9% six months earlier |
+| **Adoption Monitor**: employed US adults using generative AI for their job | **40.5%** (August 2026 survey) | 45% three months earlier; 37% a year earlier |
+| **GDP-B Surplus Observer**: what 127 million US users would need to be paid to give up generative AI | **$213B a year** (November 2026) | $181B four months earlier; $129B a year earlier |
+| **Transformation Tracker**: macro indicators well above pre-2020 trend | **3 of 12** (September 2026) | Unchanged |
+
+(source: AIEI_MU_Dec26.pdf)
+
+**Young workers' employment is still falling, at a roughly steady pace.** The November update showed the yearly decline growing from 3.3% to 4.2% in six months (source: AIEI_MU_Nov26.pdf). The December update puts October at −4.0%, not −4.2%, and shows −3.9% six months earlier (source: AIEI_MU_Dec26.pdf). On these figures the decline is about 4% a year and has changed little since May. Cite "about 4% a year" rather than one month's reading (wiki recommendation).
+
+**The weakness is broader than AI-exposed jobs.** Employment changes from a year earlier (source: AIEI_MU_Dec26.pdf):
+
+| Group | Change |
+|---|---|
+| Ages 22–25, all jobs | −3.1% |
+| Ages 22–25, most AI-exposed jobs | −4.2% |
+| Ages 22–25, least AI-exposed jobs | −1.3% |
+| Ages 26–30 | −2.5% |
+| Ages 31–34 | −2.2% |
+| Ages 35–40 | +0.2% |
+
+Because employment also fell in the least exposed jobs, AI exposure is unlikely to be the whole explanation (wiki inference). The gap between most and least exposed is 2.9 points.
+
+**Surveys disagree on whether AI use at work is growing.** The Bick survey's share fell from 45.2% in May to 40.5% in August. Gallup's measures, which count any AI tool, rose slightly from 52% to 53% (source: AIEI_MU_Dec26.pdf). The update does not explain the split. The Bick figure is still above its level a year earlier (37%).
+
+**Value rose for some users, not through more users.** The number of users did not grow. The average payment needed to give up generative AI for a month rose from $120 to $141, while the median held at about $12 (source: AIEI_MU_Dec26.pdf). An average so far above the median means a minority of users place a very high value on it (wiki inference). Of 10 goods surveyed, generative AI needed the smallest payment, just below eggs ($147 on average, $26 at the median) (source: AIEI_MU_Dec26.pdf).
+
+### ⚠ Past figures are revised between updates
+
+| Reading | November update | December update |
+|---|---|---|
+| Canaries, October 2026 | −4.2% | −4.0% |
+| GDP-B, July 2026 | $183B | $181B |
+
+(source: AIEI_MU_Nov26.pdf; AIEI_MU_Dec26.pdf)
+
+The December update does not mention these changes. They make revision a more plausible reason for the April 2026 mismatch flagged above, but do not confirm it.
+
+## Adoption Figures in the Wiki Measure Different Things
+
+The Bick survey (40.5% in August 2026, down from 45% in May) and Gallup (53%) give the highest adoption estimates in this comparison. Most of the others measure different units (firms, establishments, a multi-survey estimate), so they are not contradictions. The exception is Microsoft's 31.3%: it counts a broader group (working-age adults using AI for anything), so it would be expected to be *higher* than the Bick figure, not lower. ⚠ That gap is not explained by either source and is flagged, not resolved (see [[brad-smith-ai-jobs-next-generation]]).
 
 | Figure | What it counts | Source |
 |---|---|---|
-| 45% (May 2026) | Employed US adults who use generative AI for their job (Bick, Blandin & Deming survey) | AIEI_MU_Nov26.pdf |
+| 40.5% (August 2026); 45.2% (May 2026) | Employed US adults who use generative AI for their job (Bick, Blandin & Deming survey) | AIEI_MU_Dec26.pdf |
+| 53% (up from 52%) | Gallup's measures, which count any AI tool | AIEI_MU_Dec26.pdf |
 | 31.3% (Q1 2026) | Share of the US working-age population using generative AI, for any purpose (Microsoft AI Diffusion Report) | [[brad-smith-ai-jobs-next-generation]] |
 | 15–20% | Developed-market AI adoption, Goldman's combination of 11 surveys | [[goldman-sachs-ai-labor-squeeze]] |
 | 23% | US establishments with AI built into regular workflows | [[goldman-ai-displacement-cyclical]] |

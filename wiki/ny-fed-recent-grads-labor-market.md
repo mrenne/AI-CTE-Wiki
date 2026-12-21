@@ -2,7 +2,7 @@
 
 **Summary**: The New York Fed's quarterly tracker of recent college graduates (ages 22–27) and its data file. In 2026:Q3 unemployment fell to 5.2% while underemployment rose to 42.5%, and graduates' unemployment advantage over young workers generally is the smallest on record.
 
-**Sources**: `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`
+**Sources**: `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/AIEI_MU_Dec26.pdf`
 
 **Last updated**: 2026-12-21
 
@@ -110,7 +110,7 @@ Across 73 majors (overall: 4.2% unemployment, 39.4% underemployment, $58,000 ear
 | Recent-graduate unemployment figures | The wiki now has NY Fed 5.6% (Q2) and 5.2% (Q3), ages 22–27, and CESifo 7.3% (summer 2026), ages 22–25. Season, age range, and data source differ; they are not in conflict ([[cesifo-recent-grads-unemployment]]) |
 | Unemployment advantage | Same-age advantage over young workers at its smallest since 1990 (1.75 points in 2026), confirming [[no-country-young-grads-burning-glass]]'s 30-year-low finding with independent data |
 | Underemployment figures | Burning Glass reports 52% of the Class of 2023 underemployed a year after graduating ([[no-country-young-grads-burning-glass]]). The NY Fed's 42.5% covers all 22–27-year-old bachelor's-or-higher holders with its own definition. Different cohort and definition, so not a contradiction |
-| AI exposure ([[stanford-del-ai-economic-indicators]], [[entry-level-labor-market]]) | The series is not broken down by AI exposure. A better national rate is compatible with Stanford's −4.2% year-over-year for 22–25-year-olds in the most AI-exposed jobs |
+| AI exposure ([[stanford-del-ai-economic-indicators]], [[entry-level-labor-market]]) | The series is not broken down by AI exposure. A better national rate is compatible with Stanford's −4.2% year-over-year (November 2026) for 22–25-year-olds in the most AI-exposed jobs (source: AIEI_MU_Dec26.pdf) |
 | Data gaps ([[education-to-workforce-data-systems]]) | The most-cited public tracker of new-graduate outcomes excludes sub-baccalaureate completers, the group most CTE programs produce |
 
 ## Implications for CTE

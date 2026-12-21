@@ -1394,3 +1394,19 @@ The wiki had treated Hardman's "Zone 2 / Zone 3" reading of Wang & Zhang (2026) 
 **Open**: the Wang & Zhang paper is not in `raw/`; reviewing it would settle how strong the claim is
 
 **Total pages updated**: 5
+
+---
+
+## 2026-12-21 — Ingest: Stanford AI Economic Indicators, December 2026 update
+
+**Source**: `raw/PDF/AIEI_MU_Dec26.pdf` (one page, data through November 2026). The November PDF stays in `raw/` and its section is kept as history
+
+**Pages updated**: stanford-del-ai-economic-indicators (new December section, revisions table, adoption table, shorter summary), entry-level-labor-market (evidence row replaced, still twenty), cte-and-ai, canaries-coal-mine-brynjolfsson, ai-economy-measurement-2026, brad-smith-ai-jobs-next-generation, labor-market-polarization, ny-fed-recent-grads-labor-market; `wiki/index.md`; `README.md` (73 ingested, 72 distinct works)
+
+**Corrections**:
+1. "Still deepening" / "still getting worse" / "strengthening" changed to a continuing decline of about 4% a year. December puts October at −4.0% (November said −4.2%) and six months earlier at −3.9%
+2. Worker AI use no longer described as steadily growing: 45.2% in May, 40.5% in August, while Gallup rose from 52% to 53%
+
+**Flagged**: Stanford changes past figures between updates without comment. This may explain the April 2026 mismatch but does not settle it
+
+**Total pages created**: 0 | **Total pages updated**: 8
