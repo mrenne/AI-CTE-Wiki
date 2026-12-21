@@ -1,10 +1,10 @@
 # Pew: Young Adults Are Increasingly Wary of AI, Concerned It Will Take Jobs
 
-**Summary**: A Pew Research Center survey (August 2026, fielded June 22-28) finding that 52% of US adults are now more concerned than excited about AI (up from 37% in 2021), that 71% believe AI will lead to fewer jobs (up from 64% in 2024), and — most significantly for this wiki — that adults under 30 are the only age group whose AI concern is still climbing while other age groups' concern has plateaued since roughly 2023. The wiki's first direct attitudinal/sentiment data on AI and jobs, complementing its existing behavioral evidence.
+**Summary**: An August 2026 Pew Research Center survey finding that 52% of US adults are more concerned than excited about AI, and 71% expect it to mean fewer jobs. Adults under 30 are the only age group whose concern is still rising.
 
 **Sources**: `raw/misc/Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs.md`, `raw/blog/Microsoft's AI Education Lead Says Job Fear Is Real. Here's The Fix.md`, `raw/video/These Teens Are Choosing Trade Classes to AI-Proof Their Futures.md`
 
-**Last updated**: 2026-09-23
+**Last updated**: 2026-12-21
 
 ---
 

@@ -1,10 +1,10 @@
 # Experience Debt (Dayforce)
 
-**Summary**: An HCA Magazine report (October 2026) on Dayforce's 17th annual Pulse of Talent survey of nearly 7,000 respondents in six countries. It introduces "experience debt," the future capability cost when AI removes the learning-by-doing that builds expertise. Two-thirds of respondents say their people are losing the ability to do tasks AI now does for them. The idea names, at the scale of a whole organization, the training-ground erosion the wiki documents elsewhere; the evidence is self-reported perception from an interested vendor.
+**Summary**: An October 2026 HCA Magazine report on a Dayforce survey of nearly 7,000 people that introduces "experience debt": the future cost when AI removes the learning-by-doing that builds expertise. The evidence is self-reported and comes from an interested vendor.
 
 **Sources**: `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-21
 
 ---
 

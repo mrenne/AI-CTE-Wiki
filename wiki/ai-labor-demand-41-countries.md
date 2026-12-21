@@ -1,6 +1,6 @@
 # How Does AI Change Labor Demand? Evidence from 41 Countries
 
-**Summary**: A September 2026 working paper (Chandar & Klein Teeselink, Stanford/King's College London) that measures actual company AI adoption from 1.25 billion job postings and 154 million employment records across 41 countries. Adopting firms shift their workforce from juniors to seniors: the junior share falls 1.9 points, driven mainly by 6.7% senior growth rather than junior cuts. The shift appears in 23 of 31 countries, with no significant fall in total employment anywhere. AI so far *recomposes* workforces more than it *resizes* them.
+**Summary**: A September 2026 working paper (Chandar & Klein Teeselink) measuring actual company AI adoption in 41 countries. At adopting firms the junior share of employment falls 1.9 points, mainly because senior employment grows, with no significant fall in total employment.
 
 **Sources**: `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/A.I. Is Slowing the Hiring of Young Workers.md`
 
@@ -15,7 +15,7 @@ Working paper by Bharat Chandar (Stanford University) and Bouke Klein Teeselink 
 **What makes it different.** Most labor-market sources in the wiki rank occupations by how much AI *could* do (exposure). This paper measures which companies actually **adopted** generative AI, using job ads that involve generative AI, verified by an LLM classifier: 1.36 million postings, 99% of them after ChatGPT's launch. It then compares adopters with similar non-adopters (source: HowDoesAIChangeLaborDemand.pdf). It is the wiki's first adoption-based study, as opposed to exposure-based.
 
 **Data and design** (source: HowDoesAIChangeLaborDemand.pdf):
-- Revelio Labs data (the same provider used by [[broken-ladder]]): LinkedIn profiles and job postings, 395,638 affiliates in 41 countries, monthly from January 2021 to March 2026.
+- Revelio Labs data (the same provider used by [[broken-ladder]]): LinkedIn profiles and job postings, 1.25 billion job postings, 154 million employment records and 395,638 affiliates in 41 countries, monthly from January 2021 to March 2026.
 - The estimation sample is 100,813 **foreign affiliates** of multinationals, meaning a company's operations in a country other than its parent's home country.
 - Each adopting affiliate is matched to up to five non-adopters in the same country and sector, on size, AI exposure, and junior share.
 - **Instrument**: adoption is predicted by the AI adoption rate among *other* multinational parents headquartered in the same metropolitan area as the affiliate's parent. The idea is that AI spreads through corporate networks, from neighbors of the headquarters to its affiliates abroad. The first stage is strong (F = 104).

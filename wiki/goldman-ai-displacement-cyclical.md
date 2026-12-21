@@ -1,10 +1,10 @@
 # Goldman Sachs: AI Displacement Will Track the Business Cycle
 
-**Summary**: A Fortune report (October 2026) on a Goldman Sachs research note by economist Joseph Briggs. It forecasts that up to 9% of US workers could be displaced during the AI transition, but argues the timing will follow the business cycle: historically, technology-driven job losses are small in healthy economies and concentrated in recessions. This offers a strong explanation for why AI's labor effects look modest so far, and points to the next downturn as the real test.
+**Summary**: An October 2026 Fortune report on a Goldman Sachs note forecasting that up to 9% of US workers could be displaced during the AI transition. It argues that technology-driven job losses concentrate in recessions, so the next downturn is the real test.
 
 **Sources**: `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/AI-driven layoffs are creating a new class of boomerang employees—companies are realizing they 'pulled the plug too quickly'.md`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-21
 
 ---
 

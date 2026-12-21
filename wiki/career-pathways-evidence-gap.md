@@ -1,10 +1,10 @@
 # Career Pathways Are Growing but Evidence Isn't
 
-**Summary**: A Fast Company op-ed (August 2026) by the executive director of the Alliance for Learning Innovation, arguing that states are rapidly building career-connected learning pathways without the data infrastructure to know whether they work. It contributes the wiki's strongest CTE-specific outcome evidence: a Nebraska/South Dakota evaluation showing CTE pathway completers graduated and enrolled in postsecondary education at higher rates. It also documents why that study couldn't measure earnings, and proposes three federal fixes.
+**Summary**: An August 2026 Fast Company op-ed arguing that states are expanding career-connected learning without the data to know whether it works. It cites a Nebraska/South Dakota evaluation in which CTE pathway completers graduated and enrolled in postsecondary education at higher rates.
 
 **Sources**: `raw/misc/Career pathways are growing but evidence isn’t.md`, `raw/PDF/Gradiating into Disruption.pdf`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-21
 
 ---
 

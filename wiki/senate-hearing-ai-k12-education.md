@@ -1,10 +1,10 @@
 # Senate Hearing on Artificial Intelligence and K-12 Education
 
-**Summary**: A June 16, 2026 hearing of the Senate Health, Education, Labor and Pensions subcommittee (chaired by Sen. Tommy Tuberville, ranking member Sen. Lisa Blunt Rochester) examining AI's impact on K-12 education. Witnesses Joshua Jones (CEO, QuantHub), Erin Mote (CEO, InnovateEDU / Ed Safe AI Alliance), and Cindy Marten (Delaware Secretary of Education, former US Deputy Secretary of Education) testified on cognitive-surrender risk, the absence of long-term causal research, and concrete state-level policy frameworks (Delaware's AI Assurance Lab, Alabama's Data Scholars program).
+**Summary**: A June 2026 Senate subcommittee hearing on AI in K-12 education, with testimony from Joshua Jones (QuantHub), Erin Mote (InnovateEDU) and Delaware education secretary Cindy Marten. It covered cognitive surrender, the lack of long-term causal research, and state policy models in Delaware and Alabama.
 
 **Sources**: `raw/misc/Senate Hearing on Artificial Intelligence and K-12 Education.md` (C-SPAN, event date June 16, 2026; auto-generated closed-captioning transcript), `raw/PDF/One Click Away.pdf`
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-21
 
 ---
 
@@ -13,6 +13,8 @@
 This transcript was compiled from uncorrected closed captioning and contains real transcription errors — garbled words, dropped punctuation, and at least two clear speaker misattributions (several statements late in the hearing, evidently spoken by Senators Kaine and Murphy, are mislabeled under witness names "Joshua Jones" and "Erin Mote" in the source file). Quotes below have been attributed based on context and content rather than the raw speaker labels where those conflict. This is the wiki's first congressional hearing source — a different genre from its research papers, journalism, and webinar transcripts, and its claims (particularly witness-cited statistics without an academic citation) should be read as testimony, not peer-reviewed findings, per the wiki's citation rules.
 
 ## The Witnesses
+
+The June 16, 2026 hearing was held by a subcommittee of the Senate Health, Education, Labor and Pensions Committee, chaired by Sen. Tommy Tuberville with Sen. Lisa Blunt Rochester as ranking member (source: Senate Hearing on Artificial Intelligence and K-12 Education.md).
 
 - **Joshua Jones**, CEO of QuantHub (Birmingham, AL), which builds AI/data literacy curriculum for Alabama's K-12 and postsecondary systems in partnership with the state Department of Education.
 - **Erin Mote**, CEO of InnovateEDU, founder of Project Unicorn, and leader of the Ed Safe AI Alliance — a charter school founder and self-described "technologist" with two decades at the intersection of technology, policy, and systemic change.

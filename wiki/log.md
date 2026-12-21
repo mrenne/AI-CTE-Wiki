@@ -1370,3 +1370,15 @@ The two PDFs were read in full as text; figures shown only in charts were not ex
 **Not done**: thin citations on two pages, 13 long summaries, five older pages, five files with a byte-order mark
 
 **Total pages updated**: 9
+
+---
+
+## 2026-12-21 — Lint fixes: thin citations and long summaries
+
+1. **Citations** added to `wiki/llms-workplace-social-skills.md` and `wiki/hardman-cognitive-offloading-paradox.md` after re-reading both sources
+2. **Corrections found while citing**:
+   - llms-workplace-social-skills: the trial compared two groups, not three; a paraphrase shown as a direct quotation was removed; "directly validates" Agentivism and "RCT-validated" for CTE learners softened, since neither was tested; one unsupported example removed
+   - hardman-cognitive-offloading-paradox: now states that Wang & Zhang is a survey rather than an experiment, that the U-curve was a post-hoc analysis, and that the three zones are Hardman's interpretation; the claim that all earlier negative studies measured "Zone 2" is marked as interpretation
+3. **Summaries** on 13 pages cut to one or two sentences; facts that appeared only in a summary were moved into the page body. In cems-augmented-leadership, "surveyed" corrected to "held in-depth discussions with"
+
+**Total pages updated**: 15

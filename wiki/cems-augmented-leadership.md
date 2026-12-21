@@ -1,16 +1,18 @@
 # Augmented Leadership: Navigating the New Age of Intelligence (CEMS)
 
-**Summary**: A 2026 report from CEMS — The Global Alliance in Management Education (33 business schools, 70+ corporate partners) — synthesizing interviews with corporate and academic leaders into ten workplace takeaways and thirty role-specific insights on AI-age leadership, business education, and early-career work. Not K-12/CTE-specific, but its findings on cognitive offloading, the widening early-career expertise gap, and "copilot not autopilot" closely corroborate the wiki's existing K-12 and CTE evidence base from the corporate/graduate-education side.
+**Summary**: A 2026 report from the CEMS business-school alliance on leadership, business education and early-career work in the AI era, based on discussions and interviews with corporate and academic leaders. Its findings on cognitive offloading and the early-career expertise gap echo the wiki's K-12 and CTE evidence.
 
 **Sources**: `raw/PDF/CEMS AI Report_ Augmented leadership_2026.pdf`, `raw/blog/How employment is changing at Anthropic.md`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-21
 
 ---
 
 ## Overview
 
-CEMS surveyed 20 multinational corporate partners and conducted in-depth interviews with seven contributors — corporate HR/strategy leaders (ABB, Beko, tesa), business school deans and professors (American University in Cairo, University of Sydney, Université Catholique de Louvain), and an AI strategist/entrepreneur — to define what "next-level digital fluency" means for business leaders, educators, and early-career professionals in 2030 and beyond. (source: CEMS AI Report_ Augmented leadership_2026.pdf)
+CEMS, The Global Alliance in Management Education, links 33 business schools with 70+ corporate partners. The report offers ten workplace takeaways and thirty role-specific insights (source: CEMS AI Report_ Augmented leadership_2026.pdf).
+
+CEMS held in-depth discussions with 20 multinational partners, then conducted interviews with seven contributors — corporate HR/strategy leaders (ABB, Beko, tesa), business school deans and professors (American University in Cairo, University of Sydney, Université Catholique de Louvain), and an AI strategist/entrepreneur — to define what "next-level digital fluency" means for business leaders, educators, and early-career professionals in 2030 and beyond. (source: CEMS AI Report_ Augmented leadership_2026.pdf)
 
 The report is aimed at graduate business education and corporate leadership development, not K-12. It is included in this wiki because its conclusions — reached independently, from the employer/business-school side of the pipeline rather than the K-12 research side — substantially reproduce findings already established elsewhere in the wiki, providing cross-sector corroboration.
 

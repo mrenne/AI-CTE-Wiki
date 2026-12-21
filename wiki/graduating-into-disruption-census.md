@@ -1,10 +1,10 @@
 # Graduating into Disruption: Labor Market Outcomes for AI-Exposed College Majors
 
-**Summary**: A September 2026 U.S. Census Bureau working paper (Orr, Tucker & Warren, CES 26-56) linking 6.7 million bachelor's graduates to administrative earnings records. Graduates in the most AI-exposed decile of majors saw a 5-percentage-point drop in initial employment and a 13% drop in initial earnings after ChatGPT — recession-scale — with about half the earnings loss coming from displacement into lower-paying sectors like retail and food service. The result is robust to the work-from-home confound and to graduate-supply explanations.
+**Summary**: A September 2026 U.S. Census Bureau working paper linking 6.7 million bachelor's graduates to earnings records. After ChatGPT, graduates in the most AI-exposed tenth of majors saw initial employment fall 5 percentage points and initial earnings fall about 13%, comparable to graduating into a recession.
 
 **Sources**: `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`
 
-**Last updated**: 2026-12-18
+**Last updated**: 2026-12-21
 
 ---
 

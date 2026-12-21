@@ -1,10 +1,10 @@
 # How Employment Is Changing at Anthropic
 
-**Summary**: An October 2026 Anthropic Institute report (Wilmers, Catipon, Massenkoff & McCrory) on how deep AI-agent adoption has reshaped work inside Anthropic. The junior share of technical hires fell from 27% to 9%. Agent hours outnumber employee hours 6 to 1. Output per person rose sharply, human attention became the bottleneck, and hiring managers now prize autonomy and judgment over domain expertise. It is the wiki's most detailed single-firm case study, and an interested source, since it is Anthropic studying itself.
+**Summary**: An October 2026 Anthropic report on how AI agents have changed work inside the company: the junior share of technical hires fell from 27% to 9%, and managers now prize autonomy and judgment over domain expertise. It is a detailed single-firm study by an interested source.
 
 **Sources**: `raw/blog/How employment is changing at Anthropic.md`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/blog/Is your organisation at risk of 'experience debt' from AI_.md`, `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`
 
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-21
 
 ---
 

@@ -1,14 +1,16 @@
 # One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment
 
-**Summary**: An NBER working paper (Oreopoulos & Low, August 2026) reporting the largest and longest randomized controlled trial of an AI tutor in public schools to date — two years, 18 Tennessee middle schools, 53 randomized clusters. Khanmigo raised math achievement by 0.06-0.08 SD/year, statistically indistinguishable from Khan Academy's effect *without* AI assistance, because engagement with the AI tutor — not access to it — was the binding constraint: the median student sent Khanmigo no messages on two-thirds of the days they practiced.
+**Summary**: An August 2026 NBER working paper on a two-year randomized trial of Khanmigo in 18 Tennessee middle schools. Math gains (0.06–0.08 SD a year) were no different from Khan Academy without AI, because most students rarely used the tutor.
 
 **Sources**: `raw/PDF/One Click Away.pdf` (Oreopoulos & Low, NBER Working Paper 35620, August 2026), `raw/blog/Applied Co-Intelligence_ How Three CTE Programs Keep Humans at the Center of AI.md`, `raw/blog/The education of Sal Khan and the limits of his chatbot.md`
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-21
 
 ---
 
 ## About this study
+
+The authors believe this is the largest and longest experimental evaluation of an AI tutoring program in public schools to date; it randomized 53 grade-within-school clusters (source: One Click Away.pdf).
 
 Philip Oreopoulos (University of Toronto/NBER) and Nina Low (Charles River Associates) conducted a cluster-randomized trial across the 2024-25 and 2025-26 school years in Hamilton County, Tennessee. Within 18 middle schools, one or two grades per school were randomly assigned to use Khan Academy with Khanmigo (Khan Academy's GPT-4-based AI tutor, configured to coach via guiding questions rather than give direct answers) during the district's existing daily Response to Intervention (RTI) remedial mathematics sessions; control grades continued business-as-usual remediation (a mix of teacher-led practice and non-conversational adaptive software). Because delivery was embedded in mandatory session time rather than offered as an opt-in resource, the study avoids the selective-takeup problem that limits most educational-technology evaluations — this is the wiki's first randomized, large-scale evidence on what happens when an AI tutor is simply made available to *ordinary* students within *routine* instruction, rather than to a self-selected or lab-recruited sample. (source: One Click Away.pdf)
 

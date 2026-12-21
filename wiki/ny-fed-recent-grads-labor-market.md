@@ -1,10 +1,10 @@
 # NY Fed: The Labor Market for Recent College Graduates
 
-**Summary**: The Federal Reserve Bank of New York's quarterly tracker of recent college graduates (ages 22–27, bachelor's or higher) and its underlying data file: in 2026:Q3 unemployment fell to 5.2% while underemployment rose to 42.5%. The data, which run back to 1990, show recent graduates' unemployment advantage over young workers at its smallest on record, flat real pay, and computer science and computer engineering combining some of the highest unemployment with the highest starting pay.
+**Summary**: The New York Fed's quarterly tracker of recent college graduates (ages 22–27) and its data file. In 2026:Q3 unemployment fell to 5.2% while underemployment rose to 42.5%, and graduates' unemployment advantage over young workers generally is the smallest on record.
 
 **Sources**: `raw/misc/The Labor Market for Recent College Graduates.md`, `raw/misc/College-labor-data.xlsx`
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-21
 
 ---
 
