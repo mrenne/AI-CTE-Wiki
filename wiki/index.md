@@ -117,7 +117,7 @@ A structured knowledge base on generative AI and its impact on K-12 education, w
 | [[wef-future-of-jobs-2027]] | Source summary: WEF employer expectations for 2027–2032 — jobs, skills, job-transition pathways, workforce strategies; employer survey, not outcomes |
 | [[ai-hiring-signal-erosion-mit]] | Source summary: breakdown of hiring signals as a third explanation for the entry-level decline; which occupations are protected; tension with WEF on credentials |
 | [[nyt-ai-slowing-young-worker-hiring]] | Source summary: shift in expert opinion; Raymond & Dillon secondhand; what the article leaves out |
-| [[cleveland-fed-job-finding-ai]] | Source summary: job finding vs. separations by AI exposure; conflicts with CESifo and Anthropic on unemployment |
+| [[cleveland-fed-job-finding-ai]] | Source summary: job finding vs. separations by AI exposure; conflicts with CESifo on young workers' unemployment, possibly compatible with Anthropic |
 | [[fewer-rungs-new-bridges-burning-glass]] | Source summary: AI "tilt," skills-gap types, career routes for workers without degrees; CTE implications |
 
 ### Labor Market Analysis

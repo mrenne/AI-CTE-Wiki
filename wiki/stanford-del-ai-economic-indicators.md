@@ -2,9 +2,9 @@
 
 **Summary**: Covers the series' June 2026 research note and its November 2026 monthly update (data through October 2026, below). Research Note #1 from Stanford Digital Economy Lab (Brynjolfsson et al., June 2026) — three components tracking AI's actual labor market and macroeconomic impact with live ADP data on 4.6 million workers across 730+ occupations. Key finding: automation-type AI usage predicts employment decline for early-career workers; augmentation-type usage does not.
 
-**Sources**: `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`
+**Sources**: `raw/PDF/AIEI_RN01_Jun26.pdf`, `raw/PDF/CanariesintheCoalMine_Nov25.pdf`, `raw/PDF/Canaries_August2026.pdf`, `raw/PDF/Gradiating into Disruption.pdf`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`
 
-**Last updated**: 2026-11-19
+**Last updated**: 2026-12-21
 
 ---
 
@@ -168,6 +168,10 @@ The 45% figure is the highest adoption estimate in the wiki. Most of the others 
 
 Individual workers adopt faster than organizations build AI into their workflows, so worker-use figures run well above firm figures (wiki inference).
 
+## A Similar Automation Split in Federal Job Data (December 2026)
+
+Burning Glass finds that highly exposed occupations leaning toward automation lost about 820,000 jobs between 2023 and 2025, while those leaning toward augmentation gained 1.4 million (source: 6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf; see [[fewer-rungs-new-bridges-burning-glass]]). That fits Finding 2 above, with one difference: Stanford finds no clear relationship for augmentation among young workers, while Burning Glass finds growth among workers of all ages. The measures differ too, since Burning Glass rates what AI could do rather than how it is used.
+
 ---
 
 ## Related pages
@@ -188,3 +192,4 @@ Individual workers adopt faster than organizations build AI into their workflows
 - [[goldman-sachs-ai-labor-squeeze]]
 - [[goldman-ai-displacement-cyclical]]
 - [[ai-labor-demand-41-countries]]
+- [[fewer-rungs-new-bridges-burning-glass]]

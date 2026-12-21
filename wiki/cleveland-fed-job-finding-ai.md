@@ -2,7 +2,7 @@
 
 **Summary**: A November 2026 Federal Reserve Bank of Cleveland commentary finding that unemployment has risen about 1 percentage point more in the most AI-exposed occupations than in the least exposed since the pre-AI years, and about 2 points more for workers aged 23–30. The cause is slower job finding, not more job loss.
 
-**Sources**: `raw/PDF/ec 202626 Job Finding and Unemployment in the Age of AI.pdf`, `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`
+**Sources**: `raw/PDF/ec 202626 Job Finding and Unemployment in the Age of AI.pdf`, `raw/misc/Labor market impacts of AI A new measure and early evidence.md`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/Canaries_August2026.pdf`
 
 **Last updated**: 2026-12-21
 
@@ -34,11 +34,13 @@ The authors describe this as a "no hire, no fire" pattern: firms cut back on hir
 - **People may search in a different field** from their last job. The authors expect this makes their estimates too small (source: ec 202626 Job Finding and Unemployment in the Age of AI.pdf).
 - **Remote work is not tested.** The commentary does not address work-from-home as an alternative explanation. Because its baseline predates the pandemic, it cannot separate AI from other changes that hit the same occupations after 2019 (wiki observation; see [[broken-ladder]]).
 - **It is an early look.** The authors say long-run effects may differ from these short-run ones (source: ec 202626 Job Finding and Unemployment in the Age of AI.pdf).
+- **The survey is noisy for young workers.** The Canaries authors found high noise in this same survey, the Current Population Survey, when splitting workers finely by age and occupation (source: Canaries_August2026.pdf; see [[canaries-coal-mine-brynjolfsson]]). The Cleveland study uses broader groups (20 exposure groups, ages 23–30) and pools a year of data, which helps, but its text gives no margin of error for the young-worker estimate. Treat the 2-point figure as approximate (wiki observation).
 
 ## How it fits the wiki's evidence
 
 - **Agrees on mechanism** with [[canaries-coal-mine-brynjolfsson]] and [[anthropic-labor-market-index]]: slower hiring, not layoffs.
-- **⚠ Contradiction on unemployment.** [[anthropic-labor-market-index]] found no detectable unemployment effect (source: Labor market impacts of AI A new measure and early evidence.md), and [[cesifo-recent-grads-unemployment]] found no significant gap by AI exposure among recent graduates (source: AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md). All three use the Current Population Survey. They differ in ages, baseline years and exposure measures, and the Cleveland study leaves out first-time job seekers. The wiki flags this rather than resolving it.
+- **Unemployment: possibly compatible with Anthropic.** [[anthropic-labor-market-index]] found no detectable unemployment effect, but its authors say their method could detect only a rise of about 1 point (source: Labor market impacts of AI A new measure and early evidence.md). The Cleveland estimate is about that size, and its data run later, so the two may agree.
+- **⚠ Contradiction with CESifo.** [[cesifo-recent-grads-unemployment]] found no significant gap by AI exposure among recent graduates aged 22–25 (source: AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md), while this study finds a 2-point gap at ages 23–30. They differ in ages, education, baseline years and first-time job seekers, whom only the Cleveland study leaves out. The wiki flags this rather than resolving it.
 
 ## Implications for CTE
 

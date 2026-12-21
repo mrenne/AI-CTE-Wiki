@@ -135,9 +135,9 @@ This finding also provides a partial response to the [[broken-ladder]] WFH confo
 
 Massenkoff and McCrory, authors of this paper, co-wrote [[employment-at-anthropic]], which turns the lens on Anthropic's own workforce. Where this paper found only a tentative 14% drop in young workers' job-finding rate in exposed occupations economy-wide, the internal study finds the junior share of Anthropic's technical hires falling from 27% to 9% (source: How employment is changing at Anthropic.md). The gap fits the view that effects show up first and largest at the heaviest AI adopters.
 
-## The Cleveland Fed Finds an Unemployment Effect (December 2026)
+## The Cleveland Fed's Unemployment Estimate (December 2026)
 
-A Cleveland Fed study supports this page's main signal, slower job finding without a consistent rise in separations. **⚠ It differs on unemployment**: it finds a rise of about 1 point more in the most exposed occupations than in the least, where this source found no detectable effect (source: ec 202626 Job Finding and Unemployment in the Age of AI.pdf; see [[cleveland-fed-job-finding-ai]]). One of its three exposure measures is based on Anthropic's Claude usage data, and that one gave a weaker pattern than the measures of what AI could do (source: ec 202626 Job Finding and Unemployment in the Age of AI.pdf; see [[cleveland-fed-job-finding-ai]]).
+A Cleveland Fed study supports this page's main signal, slower job finding without a consistent rise in separations. On unemployment, it finds a rise of about 1 point more in the most exposed occupations than in the least. This source found no detectable effect, but could detect only a rise of about 1 point, so the two results may be compatible (source: ec 202626 Job Finding and Unemployment in the Age of AI.pdf; see [[cleveland-fed-job-finding-ai]]). One of its three exposure measures is based on Anthropic's Claude usage data, and that one gave a weaker pattern than the measures of what AI could do (source: ec 202626 Job Finding and Unemployment in the Age of AI.pdf; see [[cleveland-fed-job-finding-ai]]).
 
 ## Related pages
 

@@ -1354,3 +1354,19 @@ The two PDFs were read in full as text; figures shown only in charts were not ex
 **Contradictions flagged**: Cleveland Fed vs. CESifo and Anthropic on unemployment; Burning Glass developer growth vs. declines for young workers in exposed jobs
 
 **Total pages created**: 3 | **Total pages updated**: 10
+
+---
+
+## 2026-12-21 — Lint fixes (items 1-7)
+
+1. **Correction**: the Cleveland Fed and Anthropic were recorded as contradicting each other on unemployment. Anthropic could detect only a rise of about 1 point, roughly Cleveland's estimate, so the two may be compatible. Fixed in cleveland-fed-job-finding-ai, anthropic-labor-market-index, entry-level-labor-market, `wiki/index.md` and `README.md`. The conflict with CESifo stands
+2. Survey-noise caution (from the Canaries paper) added to cleveland-fed-job-finding-ai and cesifo-recent-grads-unemployment
+3. `wiki/entry-level-labor-market.md` — "every source acknowledges" collinearity limited to the studies that test both causes
+4. `wiki/jevons-paradox.md` — Burning Glass developer and programmer figures added to the software debate
+5. `wiki/cesifo-recent-grads-unemployment.md` — Qualifier on "job quality, not joblessness"
+6. Burning Glass findings added to canaries-coal-mine-brynjolfsson, stanford-del-ai-economic-indicators, transferable-skills and wef-future-of-jobs-2027
+7. `README.md` — All three uncounted `raw/` files now listed
+
+**Not done**: thin citations on two pages, 13 long summaries, five older pages, five files with a byte-order mark
+
+**Total pages updated**: 9

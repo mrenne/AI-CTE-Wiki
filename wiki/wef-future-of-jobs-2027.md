@@ -2,9 +2,9 @@
 
 **Summary**: The World Economic Forum's sixth employer survey (December 2026; 1,568 large employers, 55 economies, fielded May–September 2026) on expected job, skill, and workforce changes for 2027–2032. Employers expect net growth of 89 million jobs, with AI the largest driver of churn but nearly zero net effect; AI literacy now tops core skills; degrees are losing ground as hiring signals while apprenticeships and vocational pathways gain.
 
-**Sources**: `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/misc/The most in-demand jobs in North Carolina for 2027.md`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`
+**Sources**: `raw/PDF/WEF_Future_of_Jobs_Report_2027.pdf`, `raw/misc/The most in-demand jobs in North Carolina for 2027.md`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`
 
-**Last updated**: 2026-12-18
+**Last updated**: 2026-12-21
 
 ---
 
@@ -103,6 +103,13 @@ This report finds employers giving university degrees less weight in assessing s
 
 State projections for 2024–2034 show similar leaders: nurse practitioners and solar installers (45% growth each), data scientists (33%), and information security analysts (28%). Solar installation amounts to only about 110 openings a year, against about 6,930 for registered nurses (source: The most in-demand jobs in North Carolina for 2027.md; see [[north-carolina-in-demand-jobs-2027]]).
 
+## US Career Routes: A Comparison (December 2026)
+
+Burning Glass studies the same question as the job-transitions chapter, using US career histories rather than employer expectations (source: 6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf; see [[fewer-rungs-new-bridges-burning-glass]]):
+- **Agreement**: routine clerical and customer service jobs are declining, and human skills make some moves easier. Burning Glass names communication and collaboration; the WEF names analytical thinking, curiosity and creative thinking.
+- **What it adds**: a credential barrier. Of 1,431 upward moves from jobs needing no degree, 1,202 lead to jobs that typically ask for one.
+- **Tension with degrees losing weight**: WEF employers say they rely less on degrees, yet most US routes upward still lead to jobs that typically ask for one. About 40% of people who cross that line had no degree when they moved, so practice may be looser than the stated requirement.
+
 ## Related pages
 
 - [[entry-level-labor-market]]
@@ -122,3 +129,4 @@ State projections for 2024–2034 show similar leaders: nurse practitioners and 
 - [[cte-and-ai]]
 - [[ai-hiring-signal-erosion-mit]]
 - [[north-carolina-in-demand-jobs-2027]]
+- [[fewer-rungs-new-bridges-burning-glass]]

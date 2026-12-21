@@ -2,9 +2,9 @@
 
 **Summary**: A Stanford/NBER working paper by Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen using high-frequency ADP payroll data (now through June 2026) to document six facts about AI's labor-market effects: early-career workers (22–25) in AI-exposed occupations now stand 19% below where they'd be had they kept pace with less-exposed peers — a gap that has widened every month since first documented in August 2025 — concentrated in occupations where AI automates rather than augments work, and robust across most (not all) alternative explanations including work-from-home amenability.
 
-**Sources**: `raw/PDF/Canaries_August2026.pdf` (Brynjolfsson, Chandar & Chen, Stanford Digital Economy Lab / NBER, August 2026 — updates and extends the August 2025 original with data through June 2026); `raw/PDF/CanariesintheCoalMine_Nov25.pdf` (November 2025 version, superseded by this update but retained as a prior data vintage), `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`
+**Sources**: `raw/PDF/Canaries_August2026.pdf` (Brynjolfsson, Chandar & Chen, Stanford Digital Economy Lab / NBER, August 2026 — updates and extends the August 2025 original with data through June 2026); `raw/PDF/CanariesintheCoalMine_Nov25.pdf` (November 2025 version, superseded by this update but retained as a prior data vintage), `raw/PDF/Gradiating into Disruption.pdf`, `raw/misc/AI was supposed to hit new grads hard. So far, unemployment data says otherwise..md`, `raw/PDF/HowDoesAIChangeLaborDemand.pdf`, `raw/misc/AI could displace one in 11 workers, Goldman says, but the layoffs ar….md`, `raw/PDF/AIEI_MU_Nov26.pdf`, `raw/PDF/Whitney Zhang - MIT Econ - JMP.pdf`, `raw/PDF/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf`
 
-**Last updated**: 2026-12-18
+**Last updated**: 2026-12-21
 
 ---
 
@@ -127,6 +127,10 @@ The Stanford dashboard built on this paper's ADP data reports that employment of
 
 This paper finds the early-career decline runs through reduced hiring. An MIT working paper identifies another reason hiring falls: AI-generated applications erode the signals firms rely on. It estimates this explains about one-fifth of the relative entry-level decline, and the result holds when AI task exposure is controlled for (source: Whitney Zhang - MIT Econ - JMP.pdf; see [[ai-hiring-signal-erosion-mit]]). That leaves room for this paper's automation mechanism alongside it (wiki inference).
 
+## Automation and Augmentation in Federal Job Data (December 2026)
+
+Burning Glass finds a similar split across workers of all ages. Among the most AI-exposed occupations, those where AI could do much of the work lost about 820,000 jobs between 2023 and 2025, while those where AI could assist gained 1.4 million (source: 6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf; see [[fewer-rungs-new-bridges-burning-glass]]). This is consistent with this paper's finding that only automation-type use predicts decline, but not a replication: Burning Glass rates what AI *could* do, where this paper uses observed Claude usage, and it does not separate AI from other causes.
+
 ## Related pages
 
 - [[stanford-del-ai-economic-indicators]]
@@ -146,3 +150,4 @@ This paper finds the early-career decline runs through reduced hiring. An MIT wo
 - [[cesifo-recent-grads-unemployment]]
 - [[goldman-ai-displacement-cyclical]]
 - [[ai-hiring-signal-erosion-mit]]
+- [[fewer-rungs-new-bridges-burning-glass]]
